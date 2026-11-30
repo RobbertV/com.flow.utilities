@@ -13,9 +13,9 @@
     "no": "Start sammenligning med [[value]] for [[variable]]"
   },
   "hint": {
-    "en": "Set the start value for comparison so you can use it in the end card.",
-    "nl": "Zet de beginwaarde voor de vergelijking, zodat je deze kunt gebruiken in de eindkaart.",
-    "de": "Lege den Startwert für den Vergleich fest, damit es in der Endwertkarte verwendet werden kannst.",
+    "en": "Set the start value for the comparison in the end card.",
+    "nl": "Zet de beginwaarde, voor de vergelijking in de eindkaart.",
+    "de": "Speichere den Startwert für den vergleich in der Endwertkarte.",
     "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet."
   },
   "args": [

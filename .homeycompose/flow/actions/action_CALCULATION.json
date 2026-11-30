@@ -13,8 +13,8 @@
     "no": "Kalkuler [[value1]] [[calctype]] [[value2]], legg til [[variable]]"
   },
   "hint": {
-    "en": "For example use the difference of energy device and multiply with kWh price. Will be stored in \"{variable} calculation\".",
-    "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met kWh stroom kosten. Resultaat wordt opgeslagen in \"{variable} berekening\".",
+    "en": "For example use the difference of energy device and multiply with kWh price. The result will be stored in \"{variable} calculation\".",
+    "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met kWh stroom kosten. Het resultaat wordt opgeslagen in \"{variable} berekening\".",
     "de": "Verwende z.B. die Differenz eines Energiegeräts und multiplizieren diese mit den Stromkosten pro kWh. Das Ergebnis wird gespeichert in \"{variable} Berechnung\".",
     "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Blir lagret i \"{variable} kalkulering\"."
   },

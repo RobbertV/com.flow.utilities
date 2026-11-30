@@ -2,20 +2,20 @@
   "id": "action_CREATE_NUM-CURR_TAG",
   "title": {
     "en": "Convert number to currency",
-    "nl": "Zet nummer naar valuta",
+    "nl": "Converteer getal naar valuta",
     "de": "Zahl in Währung umrechnen",
     "no": "Konverter nummer til valuta"
   },
   "titleFormatted": {
     "en": "Convert [[numberInput]] to [[currency]] notation",
-    "nl": "Zet [[numberInput]] om in [[currency]] notatie",
-    "de": "Wandle [[numberInput]] in [[currency]]",
+    "nl": "Converteer [[numberInput]] naar [[currency]]-notatie",
+    "de": "Konvertiere [[numberInput]] in [[currency]]",
     "no": "Konverter [[numberInput]] til [[currency]] notering"
   },
   "hint": {
-    "en": "Convert a number value to selected currency notation.",
-    "nl": "Zet een nummer waarde om in geselecteerde valuta notatie.",
-    "de": "Berechnet einen Zahlenwert in die ausgewählte Währung um.",
+    "en": "Convert a number value to the selected currency notation.",
+    "nl": "Converteer een getalswaarde naar de geselecteerde valutanotatie.",
+    "de": "Konvertiere einen Zahlenwert in die ausgewählte Währungsnotation.",
     "no": "Konverter en nummerverdi til valgt valutanotering."
   },
   "args": [
@@ -24,7 +24,7 @@
       "type": "number",
       "placeholder": {
         "en": "number",
-        "nl": "nummer",
+        "nl": "getal",
         "de": "Zahl",
         "no": "nummer"
       }
@@ -83,7 +83,7 @@
       "name": "currencyOutcome",
       "title": {
         "en": "Number in currency",
-        "nl": "Nummer in valuta",
+        "nl": "Getal in valuta",
         "de": "Zahl in Währung",
         "no": "Nummer in valuta"
       },

@@ -3,20 +3,20 @@
   "title": {
     "en": "Start duration for variable",
     "nl": "Start looptijd voor variabele",
-    "de": "Start Laufzeit für Variable",
+    "de": "Laufzeit für Variable starten",
     "no": "Start varighet for variabel"
   },
   "titleFormatted": {
     "en": "Start duration for [[variable]]",
-    "nl": "Start looptijd voor [[variable]]",
-    "de": "Start Laufzeit für [[variable]]",
+    "nl": "Start looptijdmeting voor [[variable]]",
+    "de": "Laufzeit für [[variable]] starten",
     "no": "Start varighet for [[variable]]"
   },
   "hint": {
-    "en": "Set the begin value for the duration comparison",
-    "nl": "Sla begin tijd op voor de looptijd in de eind kaart",
-    "de": "Anfangswert für den Laufzeitvergleich festlegen",
-    "no": "Sett startverdi for varighet sammenligning"
+    "en": "Store the start value for the duration comparison in the end card.",
+    "nl": "Sla de begintijd op voor de looptijdvergelijking in de eindkaart.",
+    "de": "Speichere den Anfangswert für den Laufzeitvergleich in der Endwertkarte.",
+    "no": "Sett startverdi for varighet sammenligning i endekortet."
   },
   "args": [
     {

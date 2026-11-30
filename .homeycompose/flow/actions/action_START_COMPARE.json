@@ -2,21 +2,21 @@
   "id": "action_START_COMPARE",
   "title": {
     "en": "Set start value for comparison",
-    "nl": "Maak begin waarde voor vergelijking",
-    "de": "Startwert für den Vergleich festlegen.",
+    "nl": "Zet beginwaarde voor vergelijking",
+    "de": "Startwert für den Vergleich festlegen",
     "no": "Sett startverdi for sammenligning"
   },
   "titleFormatted": {
     "en": "Start comparison with [[value]] for [[variable]]",
-    "nl": "Begin vergelijking met [[value]] voor [[variable]]",
+    "nl": "Start vergelijking met [[value]] voor [[variable]]",
     "de": "Start Vergleich mit [[value]] für [[variable]]",
     "no": "Start sammenligning med [[value]] for [[variable]]"
   },
   "hint": {
-    "en": "Set Start value for comparison, this can be used in the end card",
-    "nl": "Zet begin waarde voor vergelijking, deze kan gebruikt worden in de eind kaart",
-    "de": "Startwert für Vergleich festlegen, dieser kann in der Endwertkarte verwendet werden.",
-    "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet"
+    "en": "Set the start value for comparison so you can use it in the end card.",
+    "nl": "Zet de beginwaarde voor de vergelijking, zodat je deze kunt gebruiken in de eindkaart.",
+    "de": "Lege den Startwert für den Vergleich fest, damit es in der Endwertkarte verwendet werden kannst.",
+    "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet."
   },
   "args": [
     {
@@ -24,7 +24,7 @@
       "type": "number",
       "placeholder": {
         "en": "start value",
-        "nl": "begin waarde",
+        "nl": "beginwaarde",
         "de": "Startwert",
         "no": "startverdi"
       }

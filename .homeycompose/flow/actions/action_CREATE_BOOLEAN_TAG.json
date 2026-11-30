@@ -1,16 +1,16 @@
 {
   "id": "action_CREATE_BOOLEAN_TAG",
   "title": {
-    "en": "Add Yes/No flow tag",
-    "nl": "Maak Ja/Nee flow tag",
-    "de": "Erstellen Sie Ja/Nein flow tag",
-    "no": "Oppret Ja/Nei flow tag"
+    "en": "Convert boolean to Yes/No flow tag",
+    "nl": "Converteer boolean naar Ja/Nee flow tag",
+    "de": "Boolean in Ja/Nein flow tag umrechnen",
+    "no": "Konverter boolean til Ja/Nei flow tag"
   },
   "titleFormatted": {
-    "en": "Create [[booleanInput]] as yes/no flow tag",
-    "nl": "Maak [[booleanInput]] aan als ja/nee flow tag",
-    "de": "Erstellen Sie [[booleanInput]] als ja/nein flow tag",
-    "no": "Opprett [[booleanInput]] som ja/nei flow tag"
+    "en": "Convert [[booleanInput]] to yes/no flow tag",
+    "nl": "Converteer [[booleanInput]] naar ja/nee flow tag",
+    "de": "Konvertiere [[booleanInput]] in ja/nein flow tag",
+    "no": "Konverter [[booleanInput]] til ja/nei flow tag"
   },
   "args": [
     {
@@ -49,7 +49,7 @@
       "name": "booleanVal",
       "title": {
         "en": "Yes/No flow value",
-        "nl": "Ja/Nee flow waarde",
+        "nl": "Ja/Nee flowwaarde",
         "de": "Yes/No flow Wert",
         "no": "Ja/Nei flow verdi"
       },

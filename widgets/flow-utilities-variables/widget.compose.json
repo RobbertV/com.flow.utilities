@@ -103,7 +103,7 @@
       "value": false,
       "title": {
         "en": "Show formatted text",
-        "nl": "Toon geformateerde tekst"
+        "nl": "Toon geformatteerde tekst"
       },
       "hint": {
         "en": "Shows the value for this variable",

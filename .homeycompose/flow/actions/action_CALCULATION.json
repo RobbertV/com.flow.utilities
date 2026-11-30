@@ -7,10 +7,10 @@
     "no": "Kalkuler 2 verdier"
   },
   "titleFormatted": {
-    "en": "Calculate [[value1]] [[calctype]] [[value2]] add to [[variable]]",
-    "nl": "Bereken [[value1]] [[calctype]] [[value2]] voeg in [[variable]]",
-    "de": "Berechne [[value1]] [[calctype]] [[value2]] und füge ein in [[variable]]",
-    "no": "Kalkuler [[value1]] [[calctype]] [[value2]] legg til [[variable]]"
+    "en": "Calculate [[value1]] [[calctype]] [[value2]], store in [[variable]]",
+    "nl": "Bereken [[value1]] [[calctype]] [[value2]], sla op in [[variable]]",
+    "de": "Berechne [[value1]] [[calctype]] [[value2]], speichere in [[variable]]",
+    "no": "Kalkuler [[value1]] [[calctype]] [[value2]], legg til [[variable]]"
   },
   "hint": {
     "en": "For example use the difference of energy device and multiply with kWh price. Will be stored in \"{variable} calculation\".",

@@ -2,20 +2,20 @@
   "id": "action_SET_CURRENCY",
   "title": {
     "en": "Convert number to currency",
-    "nl": "Zet nummer naar valuta",
+    "nl": "Converteer getal naar valuta",
     "de": "Zahl in Währung umrechnen",
     "no": "Konverter nummer til valuta"
   },
   "titleFormatted": {
-    "en": "Convert [[value]] to [[currency]] notation, add to [[variable]]",
-    "nl": "Zet [[value]] om in [[currency]] notatie, voeg in [[variable]]",
-    "de": "Wandle [[value]] in [[currency]] um und füge ein in [[variable]]",
+    "en": "Convert [[value]] to [[currency]] notation, store in [[variable]]",
+    "nl": "Converteer [[value]] naar [[currency]]-notatie, sla op in [[variable]]",
+    "de": "Konvertiere [[value]] in [[currency]], speichere in [[variable]]",
     "no": "Konverter [[value]] til [[currency]] notering, legg til [[variable]]"
   },
   "hint": {
-    "en": "Convert a number value to selected currency notation. Outcome will be stored in \"{variable} currency\".",
-    "nl": "Conventeer een nummer waarde in geselecteerde valuta notatie. Resultaat wordt opgeslagen in \"{variable} valuta\".",
-    "de": "Berechnet einen Zahlenwert in die ausgewählte Währung um. Ergebnis wird gespeichert in \"{variable} Währung\".",
+    "en": "Convert a number value to the selected currency notation and store the result in \"{variable} currency\".",
+    "nl": "Converteer een getalswaarde naar de geselecteerde valutanotatie en sla het resultaat op in \"{variable} valuta\".",
+    "de": "Wandle einen Zahlenwert in die ausgewählte Währungsnotation um und speichere das Ergebnis in \"{variable} Währung\".",
     "no": "Konverter en nummerverdi til valgt valutanotering. Utfallet blir lagret i \"{variable} valuta\"."
   },
   "args": [
@@ -24,7 +24,7 @@
       "type": "number",
       "placeholder": {
         "en": "number",
-        "nl": "nummer",
+        "nl": "getal",
         "de": "Zahl",
         "no": "nummer"
       }

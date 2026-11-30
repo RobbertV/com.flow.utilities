@@ -7,16 +7,16 @@
     "no": "Konverter nummer til nummer med desimaler"
   },
   "titleFormatted": {
-    "en": "Convert [[number]] to number with [[decimals]] decimals and add to [[variable]]",
-    "nl": "Converteer [[number]] naar nummer met [[decimals]] decimalen en voeg in [[variable]]",
-    "de": "Konvertiere [[number]] in Zahl mit [[decimals]] Dezimalstellen und füge ein in [[variable]]",
-    "no": "Konverter [[number]] til nummer med [[decimals]] desimaler og legg til [[variable]]"
+    "en": "Convert [[number]] to number with [[decimals]] decimals, store in [[variable]]",
+    "nl": "Converteer [[number]] naar nummer met [[decimals]] decimalen, sla op in [[variable]]",
+    "de": "Konvertiere [[number]] in Zahl mit [[decimals]] Dezimalstellen, speichere in [[variable]]",
+    "no": "Konverter [[number]] til nummer med [[decimals]] desimaler, legg til [[variable]]"
   },
   "hint": {
-    "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals",
+    "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals.",
     "nl": "Bijv. om een nummer met 4 decimalen te converteren naar een nummer met 2 decimalen.",
-    "de": "Z.B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln.",
-    "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler"
+    "de": ".B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln.",
+    "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler."
   },
   "args": [
     {
@@ -24,7 +24,7 @@
       "type": "number",
       "placeholder": {
         "en": "number",
-        "nl": "nummer",
+        "nl": "getal",
         "de": "Zahl",
         "no": "nummer"
       }

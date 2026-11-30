@@ -3,31 +3,34 @@
   "title": {
     "en": "Transform text",
     "nl": "Tekst transformeren",
-    "de": "Texte verwandeln",
+    "de": "Text transformieren",
     "no": "Transformere tekst"
   },
   "titleFormatted": {
-    "en": "Transform [[text]] to [[type]] add to [[variable]]",
-    "nl": "Transformeer [[text]] naar [[type]] voeg in [[variable]]",
-    "de": "Verwandeln [[text]] zu [[type]] und füge ein in [[variable]]",
-    "no": "Transformer [[text]] til [[type]] legg til [[variable]]"
+    "en": "Transform [[text]] to [[type]], store in [[variable]]",
+    "nl": "Transformeer [[text]] naar [[type]], sla op in [[variable]]",
+    "de": "Wandele [[text]] in [[type]] um, speichere in [[variable]]",
+    "no": "Transformer [[text]] til [[type]], legg til [[variable]]"
   },
   "args": [
     {
       "name": "text",
       "type": "text",
       "placeholder": {
-        "en": "Text",
-        "nl": "Tekst",
-        "de": "Texte",
-        "no": "Tekst"
+        "en": "text",
+        "nl": "tekst",
+        "de": "Text",
+        "no": "tekst"
       }
     },
     {
       "name": "type",
       "type": "dropdown",
       "title": {
-        "en": "Type"
+        "en": "capitalization",
+        "nl": "hoofdlettergebruik",
+        "de": "Großschreibung",
+        "no": "bruk av store bokstavar"
       },
       "values": [
         {

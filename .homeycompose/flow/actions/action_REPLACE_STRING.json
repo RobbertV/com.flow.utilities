@@ -3,44 +3,44 @@
   "title": {
     "en": "Replace string content",
     "nl": "Vervang tekst",
-    "de": "Ersetzen Sie den String-Inhalt",
+    "de": "Text ersetzen",
     "no": "Erstatt strenginnhold"
   },
   "titleFormatted": {
-    "en": "Replace [[stringContains]] for [[replacementString]] in [[inputString]] and add to [[variable]]",
-    "nl": "Vervang [[stringContains]] voor [[replacementString]] in [[inputString]] daarna voeg in [[variable]]",
-    "de": "Ersetzen Sie [[stringContains]] durch [[replacementString]] in [[inputString]] und fügen Sie es zu [[variable]] hinzu.",
-    "no": "Erstatt [[stringContains]] for [[replacementString]] i [[inputString]] og legg til [[variable]]"
+    "en": "Replace [[stringContains]] for [[replacementString]] in [[inputString]], store in [[variable]]",
+    "nl": "Vervang [[stringContains]] door [[replacementString]] in [[inputString]], sla op in [[variable]]",
+    "de": "Ersetze [[stringContains]] durch [[replacementString]] in [[inputString]], speichere in [[variable]]",
+    "no": "Erstatt [[stringContains]] for [[replacementString]] i [[inputString]], legg til [[variable]]"
   },
   "args": [
     {
       "name": "stringContains",
       "type": "text",
       "placeholder": {
-        "en": "Search text",
-        "nl": "Zoek tekst",
+        "en": "search text",
+        "nl": "zoektekst",
         "de": "Suchtext",
-        "no": "Søk etter tekst"
+        "no": "søk etter tekst"
       }
     },
     {
       "name": "replacementString",
       "type": "text",
       "placeholder": {
-        "en": "Sentence",
-        "nl": "Zin",
+        "en": "sentence",
+        "nl": "zin",
         "de": "Satz",
-        "no": "Setning"
+        "no": "setning"
       }
     },
     {
       "name": "inputString",
       "type": "text",
       "placeholder": {
-        "en": "Replacement text",
-        "nl": "Vervangende tekst",
+        "en": "replacement text",
+        "nl": "vervangende tekst",
         "de": "Ersatztext",
-        "no": "Erstatningstekst"
+        "no": "erstatningstekst"
       }
     },
     {

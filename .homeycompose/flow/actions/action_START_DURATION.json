@@ -15,7 +15,7 @@
   "hint": {
     "en": "Set the start value for the duration comparison in the end card.",
     "nl": "Zet de begintijd van de looptijd, voor de vergelijking in de eindkaart.",
-    "de": "Speichere den Anfangswert für den Laufzeitvergleich in der Endwertkarte.",
+    "de": "Speichere den Startwert für den Laufzeitvergleich in der Endwertkarte.",
     "no": "Sett startverdi for varighet sammenligning i endekortet."
   },
   "args": [
@@ -23,10 +23,10 @@
       "name": "variable",
       "type": "autocomplete",
       "placeholder": {
-        "en": "variable",
-        "nl": "variabele",
+        "en": "Variable",
+        "nl": "Variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "Variabel"
       }
     }
   ]

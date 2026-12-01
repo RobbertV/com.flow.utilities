@@ -7,10 +7,10 @@
     "no": "Erstatt strenginnhold"
   },
   "titleFormatted": {
-    "en": "Replace [[stringContains]] for [[replacementString]] in [[inputString]], store in [[variable]]",
-    "nl": "Vervang [[stringContains]] door [[replacementString]] in [[inputString]], sla op in [[variable]]",
-    "de": "Ersetze [[stringContains]] durch [[replacementString]] in [[inputString]], speichere in [[variable]]",
-    "no": "Erstatt [[stringContains]] for [[replacementString]] i [[inputString]], legg til [[variable]]"
+    "en": "Set [[variable]], replacing [[stringContains]] for [[replacementString]] in [[inputString]]",
+    "nl": "Zet [[variable]], vervang [[stringContains]] door [[replacementString]] in [[inputString]]",
+    "de": "[[variable]] als [[stringContains]] durch [[replacementString]] in [[inputString]] setzen",
+    "no": "Sett [[variable]] til [[stringContains]] for [[replacementString]] i [[inputString]]"
   },
   "hint": {
     "en": "Replace string content and and store the result in \"{variable} replacement text\".",
@@ -23,40 +23,40 @@
       "name": "stringContains",
       "type": "text",
       "placeholder": {
-        "en": "search text",
-        "nl": "zoektekst",
+        "en": "Search text",
+        "nl": "Zoektekst",
         "de": "Suchtext",
-        "no": "søk etter tekst"
+        "no": "Søk etter tekst"
       }
     },
     {
       "name": "replacementString",
       "type": "text",
       "placeholder": {
-        "en": "sentence",
-        "nl": "zin",
+        "en": "Sentence",
+        "nl": "Zin",
         "de": "Satz",
-        "no": "setning"
+        "no": "Setning"
       }
     },
     {
       "name": "inputString",
       "type": "text",
       "placeholder": {
-        "en": "replacement text",
-        "nl": "vervangende tekst",
+        "en": "Replacement text",
+        "nl": "Vervangende tekst",
         "de": "Ersatztext",
-        "no": "erstatningstekst"
+        "no": "Erstatningstekst"
       }
     },
     {
       "name": "variable",
       "type": "autocomplete",
       "title": {
-        "en": "variable",
-        "nl": "variabele",
-        "de": "Variable",
-        "no": "variabel"
+        "en": "Variable replaced text",
+        "nl": "Variabele vervangen tekst",
+        "de": "Variable Text ersetzt",
+        "no": "Variabel erstattet tekst"
       }
     }
   ]

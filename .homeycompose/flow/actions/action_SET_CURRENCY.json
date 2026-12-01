@@ -7,10 +7,10 @@
     "no": "Konverter nummer til valuta"
   },
   "titleFormatted": {
-    "en": "Convert [[value]] to [[currency]] notation, store in [[variable]]",
-    "nl": "Converteer [[value]] naar [[currency]]-notatie, sla op in [[variable]]",
-    "de": "Konvertiere [[value]] in [[currency]], speichere in [[variable]]",
-    "no": "Konverter [[value]] til [[currency]] notering, legg til [[variable]]"
+    "en": "Set [[variable]] to [[value]] with [[currency]] notation",
+    "nl": "Zet [[variable]] naar [[value]] met [[currency]]-notatie",
+    "de": "[[variable]] auf [[value]] mit [[currency]] Notierung",
+    "no": "Sett [[variable]] til [[value]] med [[currency]] notering"
   },
   "hint": {
     "en": "Convert a number value to the selected currency notation and store the result in \"{variable} currency\".",
@@ -23,20 +23,20 @@
       "name": "value",
       "type": "number",
       "placeholder": {
-        "en": "number",
-        "nl": "getal",
-        "de": "Zahl",
-        "no": "nummer"
+        "en": "Number",
+        "nl": "Nummer",
+        "de": "Nummer",
+        "no": "Nummer"
       }
     },
     {
       "name": "currency",
       "type": "dropdown",
       "title": {
-        "en": "currency",
-        "nl": "valuta",
+        "en": "Currency",
+        "nl": "Valuta",
         "de": "Währung",
-        "no": "valuta"
+        "no": "Valuta"
       },
       "values": [
         {
@@ -81,10 +81,10 @@
       "name": "variable",
       "type": "autocomplete",
       "title": {
-        "en": "variable",
-        "nl": "variabele",
+        "en": "Variable",
+        "nl": "Variabele valuta",
         "de": "Variable",
-        "no": "variabel"
+        "no": "Variabel"
       }
     }
   ]

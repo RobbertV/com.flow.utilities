@@ -1,32 +1,32 @@
 {
   "id": "action_END_DURATION",
   "title": {
-    "en": "Stop duration time and compare with start value",
-    "nl": "Stop looptijd en vergelijk met beginwaarde",
-    "de": "Laufzeit stoppen und mit Startwert vergleichen",
-    "no": "Stopp varighetstid og sammenlign med startverdi"
+    "en": "Measure the duration time and compare with start value",
+    "nl": "Meet looptijd en vergelijk met beginwaarde",
+    "de": "Laufzeit messen und mit Startwert vergleichen",
+    "no": "Mål varighetstid og sammenlign med startverdi"
   },
   "titleFormatted": {
-    "en": "Stop duration for [[variable]]",
-    "nl": "Stop looptijdmeting voor [[variable]]",
-    "de": "Laufzeit für [[variable]] stoppen",
-    "no": "Stopp varighet for [[variable]]"
+    "en": "Measure duration for [[variable]]",
+    "nl": "Meet looptijd voor [[variable]]",
+    "de": "Laufzeit für [[variable]] messen",
+    "no": "Mål varighet for [[variable]]"
   },
   "hint": {
-    "en": "Compare with the start value set earlier and store the result in \"{variable} duration\".",
-    "nl": "Vergelijk met de eerder gezette beginwaarde en sla het resultaat op in \"{variable} looptijd\".",
-    "de": "Vergleiche mit dem zuvor festgelegten Startwert und speichere das Ergebnis in \"{variable} Laufzeit\".",
-    "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\"."
+    "en": "Compare with the start value set earlier and store the result in \"{variable} duration\". Run the start value card before this card.",
+    "nl": "Vergelijk met de eerder gezette beginwaarde en sla het resultaat op in \"{variable} looptijd\". Voer eerst de kaart voor de beginwaarde uit.",
+    "de": "Vergleiche mit dem zuvor festgelegten Startwert und speichere das Ergebnis in \"{variable} Laufzeit\". Führe zuerst die Startwertkarte aus.",
+    "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\". Sørg for at startverdikortet har blitt satt tidligere."
   },
   "args": [
     {
       "name": "variable",
       "type": "autocomplete",
       "placeholder": {
-        "en": "variable",
-        "nl": "variabele",
+        "en": "Variable",
+        "nl": "Variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "Variabel"
       }
     }
   ]

@@ -7,36 +7,36 @@
     "no": "Sett sluttverdi og sammenlign"
   },
   "titleFormatted": {
-    "en": "Compare with end value [[value]] for [[variable]]",
-    "nl": "Vergelijk met eindwaarde [[value]] voor [[variable]]",
-    "de": "Vergleiche mit Endwert [[value]] für [[variable]]",
-    "no": "Sammenlign med sluttverdi [[value]] for [[variable]]"
+    "en": "Compare [[value]] with start value for [[variable]]",
+    "nl": "Vergelijk [[value]] met beginwaarde voor [[variable]]",
+    "de": "Vergleiche [[value]] mit Startwert für [[variable]]",
+    "no": "Sammenlign [[value]] med startverdi for [[variable]]"
   },
   "hint": {
-    "en": "Run the start value card before this card. Calculate the difference with the end value and store the result in \"{variable} difference\".",
-    "nl": "Voer eerst de kaart voor de beginwaarde uit. Bereken het verschil met de eindwaarde en sla het resultaat op in \"{variable} verschil\".",
-    "de": "Führe zuerst die Startwertkarte aus. Berechne die Differenz mit dem Endwert und speichere das Ergebnis in \"{variable} Differenz\".",
-    "no": "Sørg for at startverdikortet har blitt satt tidligere, med endeverdien forskjellen blir skapt og lagret i \"{variable} difference\"."
+    "en": "Calculate the difference value and store the result in \"{variable} difference\". Run the start value card before this card.",
+    "nl": "Bereken het verschil en sla het resultaat op in \"{variable} verschil\". Voer eerst de kaart voor de beginwaarde uit.",
+    "de": "Berechne die Differenz und speichere das Ergebnis in \"{variable} Differenz\". Führe zuerst die Startwertkarte aus.",
+    "no": "Beregn forskjellen og lagre utfallet i \"{variable} difference\". Sørg for at startverdikortet har blitt satt tidligere."
   },
   "args": [
     {
       "name": "value",
       "type": "number",
       "placeholder": {
-        "en": "end value",
-        "nl": "eindwaarde",
+        "en": "End value",
+        "nl": "Eindwaarde",
         "de": "Endwert",
-        "no": "endeverdi"
+        "no": "Endeverdi"
       }
     },
     {
       "name": "variable",
       "type": "autocomplete",
       "placeholder": {
-        "en": "variable",
-        "nl": "variabele",
+        "en": "Variable",
+        "nl": "Variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "Variabel"
       }
     }
   ]

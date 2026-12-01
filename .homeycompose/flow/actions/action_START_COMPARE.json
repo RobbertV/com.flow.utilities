@@ -23,18 +23,18 @@
       "name": "value",
       "type": "number",
       "placeholder": {
-        "en": "start value",
-        "nl": "beginwaarde",
+        "en": "Start value",
+        "nl": "Beginwaarde",
         "de": "Startwert",
-        "no": "startverdi"
+        "no": "Startverdi"
       }
     },
     {
       "name": "variable",
       "type": "autocomplete",
       "placeholder": {
-        "en": "variable",
-        "nl": "variabele",
+        "en": "Variable",
+        "nl": "Variabele",
         "de": "Variable",
         "no": "variabel"
       }

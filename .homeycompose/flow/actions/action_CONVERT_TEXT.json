@@ -7,30 +7,36 @@
     "no": "Transformere tekst"
   },
   "titleFormatted": {
-    "en": "Transform [[text]] to [[type]], store in [[variable]]",
-    "nl": "Transformeer [[text]] naar [[type]], sla op in [[variable]]",
-    "de": "Wandele [[text]] in [[type]] um, speichere in [[variable]]",
-    "no": "Transformer [[text]] til [[type]], legg til [[variable]]"
+    "en": "Set [[variable]] to [[text]] with [[type]]",
+    "nl": "Zet [[variable]] naar [[text]] met [[type]]",
+    "de": "Setze [[variable]] als [[text]] mit [[type]]",
+    "no": "Sett [[variable]] til [[text]] med [[type]]"
+  },
+  "hint": {
+    "en": "Standardise capitalisation and store the result in \"{variable} formatted text\".",
+    "nl": "Uniformeer hoofdlettergebruik en sla het resultaat op in \"{variable} geformatteerde tekst\".",
+    "de": "Vereinheitliche die Großschreibung und speichere das Ergebnis in \"{variable} formatierte Text\".",
+    "no": "Uniformer bruken av store bokstaver. Utfallet blir lagret i \"{variable} formatert tekst\"."
   },
   "args": [
     {
       "name": "text",
       "type": "text",
       "placeholder": {
-        "en": "text",
-        "nl": "tekst",
+        "en": "Text",
+        "nl": "Tekst",
         "de": "Text",
-        "no": "tekst"
+        "no": "Tekst"
       }
     },
     {
       "name": "type",
       "type": "dropdown",
       "title": {
-        "en": "capitalization",
-        "nl": "hoofdlettergebruik",
+        "en": "Capitalization",
+        "nl": "Hoofdlettergebruik",
         "de": "Großschreibung",
-        "no": "bruk av store bokstavar"
+        "no": "Bruk av store bokstavar"
       },
       "values": [
         {
@@ -75,10 +81,10 @@
       "name": "variable",
       "type": "autocomplete",
       "title": {
-        "en": "variable",
-        "nl": "variabele",
-        "de": "Variable",
-        "no": "variabel"
+        "en": "Variable formatted text",
+        "nl": "Variabele geformatteerde tekst",
+        "de": "Variable formatierter Text",
+        "no": "Variabel formatert tekst"
       }
     }
   ]

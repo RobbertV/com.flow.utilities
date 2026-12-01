@@ -7,36 +7,36 @@
     "no": "Kalkuler 2 verdier"
   },
   "titleFormatted": {
-    "en": "Calculate [[value1]] [[calctype]] [[value2]], store in [[variable]]",
-    "nl": "Bereken [[value1]] [[calctype]] [[value2]], sla op in [[variable]]",
-    "de": "Berechne [[value1]] [[calctype]] [[value2]], speichere in [[variable]]",
-    "no": "Kalkuler [[value1]] [[calctype]] [[value2]], legg til [[variable]]"
+    "en": "Set [[variable]] to [[value1]] [[calctype]] [[value2]]",
+    "nl": "Zet [[variable]] naar [[value1]] [[calctype]] [[value2]]",
+    "de": "[[variable]] als [[value1]] [[calctype]] [[value2]] setzen",
+    "no": "Sett [[variable]] til [[value1]] [[calctype]] [[value2]]"
   },
   "hint": {
     "en": "For example use the difference of energy device and multiply with kWh price. The result will be stored in \"{variable} calculation\".",
-    "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met kWh stroom kosten. Het resultaat wordt opgeslagen in \"{variable} berekening\".",
+    "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met stroomprijs per kWh. Het resultaat wordt opgeslagen in \"{variable} berekening\".",
     "de": "Verwende z.B. die Differenz eines Energiegeräts und multiplizieren diese mit den Stromkosten pro kWh. Das Ergebnis wird gespeichert in \"{variable} Berechnung\".",
-    "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Blir lagret i \"{variable} kalkulering\"."
+    "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Utfallet blir lagret i \"{variable} kalkulering\"."
   },
   "args": [
     {
       "name": "value1",
       "type": "number",
       "placeholder": {
-        "en": "number 1",
-        "nl": "nummer 1",
-        "de": "Zahl 1",
-        "no": "nummer 1"
+        "en": "Number 1",
+        "nl": "Nummer 1",
+        "de": "Nummer 1",
+        "no": "Nummer 1"
       }
     },
     {
       "name": "calctype",
       "type": "dropdown",
       "title": {
-        "en": "select calculation",
-        "nl": "kies berekening",
-        "de": "Art der Berechnung wählen",
-        "no": "velg kalkulering"
+        "en": "Operator",
+        "nl": "Operator",
+        "de": "Berechnungsart",
+        "no": "kalkulering"
       },
       "values": [
         {
@@ -69,20 +69,20 @@
       "name": "value2",
       "type": "number",
       "placeholder": {
-        "en": "number 2",
-        "nl": "nummer 2",
-        "de": "Zahl 2",
-        "no": "nummer 2"
+        "en": "Number 2",
+        "nl": "Nummer 2",
+        "de": "Nummer 2",
+        "no": "Nummer 2"
       }
     },
     {
       "name": "variable",
       "type": "autocomplete",
       "title": {
-        "en": "variable",
-        "nl": "variabele",
-        "de": "Variable",
-        "no": "variabel"
+        "en": "Variable calculation",
+        "nl": "Variabele berekening",
+        "de": "Variable Berechnung",
+        "no": "Variabel kalkulering"
       }
     }
   ]

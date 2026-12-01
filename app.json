@@ -218,36 +218,36 @@
           "no": "Kalkuler 2 verdier"
         },
         "titleFormatted": {
-          "en": "Calculate [[value1]] [[calctype]] [[value2]], store in [[variable]]",
-          "nl": "Bereken [[value1]] [[calctype]] [[value2]], sla op in [[variable]]",
-          "de": "Berechne [[value1]] [[calctype]] [[value2]], speichere in [[variable]]",
-          "no": "Kalkuler [[value1]] [[calctype]] [[value2]], legg til [[variable]]"
+          "en": "Set [[variable]] to [[value1]] [[calctype]] [[value2]]",
+          "nl": "Zet [[variable]] naar [[value1]] [[calctype]] [[value2]]",
+          "de": "[[variable]] als [[value1]] [[calctype]] [[value2]] setzen",
+          "no": "Sett [[variable]] til [[value1]] [[calctype]] [[value2]]"
         },
         "hint": {
-          "en": "For example use the difference of energy device and multiply with kWh price. Will be stored in \"{variable} calculation\".",
-          "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met kWh stroom kosten. Resultaat wordt opgeslagen in \"{variable} berekening\".",
+          "en": "For example use the difference of energy device and multiply with kWh price. The result will be stored in \"{variable} calculation\".",
+          "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met stroomprijs per kWh. Het resultaat wordt opgeslagen in \"{variable} berekening\".",
           "de": "Verwende z.B. die Differenz eines Energiegeräts und multiplizieren diese mit den Stromkosten pro kWh. Das Ergebnis wird gespeichert in \"{variable} Berechnung\".",
-          "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Blir lagret i \"{variable} kalkulering\"."
+          "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Utfallet blir lagret i \"{variable} kalkulering\"."
         },
         "args": [
           {
             "name": "value1",
             "type": "number",
             "placeholder": {
-              "en": "number 1",
-              "nl": "nummer 1",
-              "de": "Zahl 1",
-              "no": "nummer 1"
+              "en": "Number 1",
+              "nl": "Nummer 1",
+              "de": "Nummer 1",
+              "no": "Nummer 1"
             }
           },
           {
             "name": "calctype",
             "type": "dropdown",
             "title": {
-              "en": "select calculation",
-              "nl": "kies berekening",
-              "de": "Art der Berechnung wählen",
-              "no": "velg kalkulering"
+              "en": "Operator",
+              "nl": "Operator",
+              "de": "Berechnungsart",
+              "no": "kalkulering"
             },
             "values": [
               {
@@ -280,20 +280,20 @@
             "name": "value2",
             "type": "number",
             "placeholder": {
-              "en": "number 2",
-              "nl": "nummer 2",
-              "de": "Zahl 2",
-              "no": "nummer 2"
+              "en": "Number 2",
+              "nl": "Nummer 2",
+              "de": "Nummer 2",
+              "no": "Nummer 2"
             }
           },
           {
             "name": "variable",
             "type": "autocomplete",
             "title": {
-              "en": "variable",
-              "nl": "variabele",
-              "de": "Variable",
-              "no": "variabel"
+              "en": "Variable calculation",
+              "nl": "Variabele berekening",
+              "de": "Variable Berechnung",
+              "no": "Variabel kalkulering"
             }
           }
         ]
@@ -307,46 +307,46 @@
           "no": "Konverter nummer til nummer med desimaler"
         },
         "titleFormatted": {
-          "en": "Convert [[number]] to number with [[decimals]] decimals, store in [[variable]]",
-          "nl": "Converteer [[number]] naar nummer met [[decimals]] decimalen, sla op in [[variable]]",
-          "de": "Konvertiere [[number]] in Zahl mit [[decimals]] Dezimalstellen, speichere in [[variable]]",
-          "no": "Konverter [[number]] til nummer med [[decimals]] desimaler, legg til [[variable]]"
+          "en": "Set [[variable]] to [[number]] number with [[decimals]] of decimals",
+          "nl": "Zet [[variable]] naar [[number]] met [[decimals]] decimalen",
+          "de": "[[variable]] auf Zahl [[number]] mit [[decimals]] von Dezimalstellen setzen",
+          "no": "Sett [[variable]] til nummer [[number]] med [[decimals]] desimaler"
         },
         "hint": {
-          "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals.",
-          "nl": "Bijv. om een nummer met 4 decimalen te converteren naar een nummer met 2 decimalen.",
-          "de": ".B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln.",
-          "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler."
+          "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
+          "nl": "Bijv. om een nummer met 4 decimalen te converteren naar een nummer met 2 decimalen. Sla het resultaat op in \"{variable} decimalen\".",
+          "de": "Z.B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln. Speichere das Ergebnis in \"{variable} Dezimalstellen\".",
+          "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler. Utfallet blir lagret i \"{variable} desimaler\"."
         },
         "args": [
           {
             "name": "number",
             "type": "number",
             "placeholder": {
-              "en": "number",
-              "nl": "getal",
-              "de": "Zahl",
-              "no": "nummer"
+              "en": "Number",
+              "nl": "Nummer",
+              "de": "Nummer",
+              "no": "Nummer"
             }
           },
           {
             "name": "decimals",
             "type": "number",
             "placeholder": {
-              "en": "decimals",
-              "nl": "decimalen",
-              "de": "Dezimalstellen",
-              "no": "desimaler"
+              "en": "Amount",
+              "nl": "Aantal",
+              "de": "Anzahl",
+              "no": "Antall"
             }
           },
           {
             "name": "variable",
             "type": "autocomplete",
             "title": {
-              "en": "variable",
-              "nl": "variabele",
-              "de": "Variable",
-              "no": "variabel"
+              "en": "Variable decimals",
+              "nl": "Variabele decimalen",
+              "de": "Variable Dezimalstellen",
+              "no": "Variabel desimaler"
             }
           }
         ]
@@ -360,30 +360,36 @@
           "no": "Transformere tekst"
         },
         "titleFormatted": {
-          "en": "Transform [[text]] to [[type]], store in [[variable]]",
-          "nl": "Transformeer [[text]] naar [[type]], sla op in [[variable]]",
-          "de": "Wandele [[text]] in [[type]] um, speichere in [[variable]]",
-          "no": "Transformer [[text]] til [[type]], legg til [[variable]]"
+          "en": "Set [[variable]] to [[text]] with [[type]]",
+          "nl": "Zet [[variable]] naar [[text]] met [[type]]",
+          "de": "Setze [[variable]] als [[text]] mit [[type]]",
+          "no": "Sett [[variable]] til [[text]] med [[type]]"
+        },
+        "hint": {
+          "en": "Standardise capitalisation and store the result in \"{variable} formatted text\".",
+          "nl": "Uniformeer hoofdlettergebruik en sla het resultaat op in \"{variable} geformatteerde tekst\".",
+          "de": "Vereinheitliche die Großschreibung und speichere das Ergebnis in \"{variable} formatierte Text\".",
+          "no": "Uniformer bruken av store bokstaver. Utfallet blir lagret i \"{variable} formatert tekst\"."
         },
         "args": [
           {
             "name": "text",
             "type": "text",
             "placeholder": {
-              "en": "text",
-              "nl": "tekst",
+              "en": "Text",
+              "nl": "Tekst",
               "de": "Text",
-              "no": "tekst"
+              "no": "Tekst"
             }
           },
           {
             "name": "type",
             "type": "dropdown",
             "title": {
-              "en": "capitalization",
-              "nl": "hoofdlettergebruik",
+              "en": "Capitalization",
+              "nl": "Hoofdlettergebruik",
               "de": "Großschreibung",
-              "no": "bruk av store bokstavar"
+              "no": "Bruk av store bokstavar"
             },
             "values": [
               {
@@ -428,10 +434,10 @@
             "name": "variable",
             "type": "autocomplete",
             "title": {
-              "en": "variable",
-              "nl": "variabele",
-              "de": "Variable",
-              "no": "variabel"
+              "en": "Variable formatted text",
+              "nl": "Variabele geformatteerde tekst",
+              "de": "Variable formatierter Text",
+              "no": "Variabel formatert tekst"
             }
           }
         ]
@@ -649,36 +655,36 @@
           "no": "Sett sluttverdi og sammenlign"
         },
         "titleFormatted": {
-          "en": "Compare with end value [[value]] for [[variable]]",
-          "nl": "Vergelijk met eindwaarde [[value]] voor [[variable]]",
-          "de": "Vergleiche mit Endwert [[value]] für [[variable]]",
-          "no": "Sammenlign med sluttverdi [[value]] for [[variable]]"
+          "en": "Compare [[value]] with start value for [[variable]]",
+          "nl": "Vergelijk [[value]] met beginwaarde voor [[variable]]",
+          "de": "Vergleiche [[value]] mit Startwert für [[variable]]",
+          "no": "Sammenlign [[value]] med startverdi for [[variable]]"
         },
         "hint": {
-          "en": "Run the start value card before this card. Calculate the difference with the end value and store the result in \"{variable} difference\".",
-          "nl": "Voer eerst de kaart voor de beginwaarde uit. Bereken het verschil met de eindwaarde en sla het resultaat op in \"{variable} verschil\".",
-          "de": "Führe zuerst die Startwertkarte aus. Berechne die Differenz mit dem Endwert und speichere das Ergebnis in \"{variable} Differenz\".",
-          "no": "Sørg for at startverdikortet har blitt satt tidligere, med endeverdien forskjellen blir skapt og lagret i \"{variable} difference\"."
+          "en": "Calculate the difference value and store the result in \"{variable} difference\". Run the start value card before this card.",
+          "nl": "Bereken het verschil en sla het resultaat op in \"{variable} verschil\". Voer eerst de kaart voor de beginwaarde uit.",
+          "de": "Berechne die Differenz und speichere das Ergebnis in \"{variable} Differenz\". Führe zuerst die Startwertkarte aus.",
+          "no": "Beregn forskjellen og lagre utfallet i \"{variable} difference\". Sørg for at startverdikortet har blitt satt tidligere."
         },
         "args": [
           {
             "name": "value",
             "type": "number",
             "placeholder": {
-              "en": "end value",
-              "nl": "eindwaarde",
+              "en": "End value",
+              "nl": "Eindwaarde",
               "de": "Endwert",
-              "no": "endeverdi"
+              "no": "Endeverdi"
             }
           },
           {
             "name": "variable",
             "type": "autocomplete",
             "placeholder": {
-              "en": "variable",
-              "nl": "variabele",
+              "en": "Variable",
+              "nl": "Variabele",
               "de": "Variable",
-              "no": "variabel"
+              "no": "Variabel"
             }
           }
         ]
@@ -686,32 +692,32 @@
       {
         "id": "action_END_DURATION",
         "title": {
-          "en": "Stop duration time and compare with start value",
-          "nl": "Stop looptijd en vergelijk met beginwaarde",
-          "de": "Laufzeit stoppen und mit Startwert vergleichen",
-          "no": "Stopp varighetstid og sammenlign med startverdi"
+          "en": "Measure the duration time and compare with start value",
+          "nl": "Meet looptijd en vergelijk met beginwaarde",
+          "de": "Laufzeit messen und mit Startwert vergleichen",
+          "no": "Mål varighetstid og sammenlign med startverdi"
         },
         "titleFormatted": {
-          "en": "Stop duration for [[variable]]",
-          "nl": "Stop looptijdmeting voor [[variable]]",
-          "de": "Laufzeit für [[variable]] stoppen",
-          "no": "Stopp varighet for [[variable]]"
+          "en": "Measure duration for [[variable]]",
+          "nl": "Meet looptijd voor [[variable]]",
+          "de": "Laufzeit für [[variable]] messen",
+          "no": "Mål varighet for [[variable]]"
         },
         "hint": {
-          "en": "Compare with the start value set earlier and store the result in \"{variable} duration\".",
-          "nl": "Vergelijk met de eerder gezette beginwaarde en sla het resultaat op in \"{variable} looptijd\".",
-          "de": "Vergleiche mit dem zuvor festgelegten Startwert und speichere das Ergebnis in \"{variable} Laufzeit\".",
-          "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\"."
+          "en": "Compare with the start value set earlier and store the result in \"{variable} duration\". Run the start value card before this card.",
+          "nl": "Vergelijk met de eerder gezette beginwaarde en sla het resultaat op in \"{variable} looptijd\". Voer eerst de kaart voor de beginwaarde uit.",
+          "de": "Vergleiche mit dem zuvor festgelegten Startwert und speichere das Ergebnis in \"{variable} Laufzeit\". Führe zuerst die Startwertkarte aus.",
+          "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\". Sørg for at startverdikortet har blitt satt tidligere."
         },
         "args": [
           {
             "name": "variable",
             "type": "autocomplete",
             "placeholder": {
-              "en": "variable",
-              "nl": "variabele",
+              "en": "Variable",
+              "nl": "Variabele",
               "de": "Variable",
-              "no": "variabel"
+              "no": "Variabel"
             }
           }
         ]
@@ -725,50 +731,56 @@
           "no": "Erstatt strenginnhold"
         },
         "titleFormatted": {
-          "en": "Replace [[stringContains]] for [[replacementString]] in [[inputString]], store in [[variable]]",
-          "nl": "Vervang [[stringContains]] door [[replacementString]] in [[inputString]], sla op in [[variable]]",
-          "de": "Ersetze [[stringContains]] durch [[replacementString]] in [[inputString]], speichere in [[variable]]",
-          "no": "Erstatt [[stringContains]] for [[replacementString]] i [[inputString]], legg til [[variable]]"
+          "en": "Set [[variable]], replacing [[stringContains]] for [[replacementString]] in [[inputString]]",
+          "nl": "Zet [[variable]], vervang [[stringContains]] door [[replacementString]] in [[inputString]]",
+          "de": "[[variable]] als [[stringContains]] durch [[replacementString]] in [[inputString]] setzen",
+          "no": "Sett [[variable]] til [[stringContains]] for [[replacementString]] i [[inputString]]"
+        },
+        "hint": {
+          "en": "Replace string content and and store the result in \"{variable} replacement text\".",
+          "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangende tekst\".",
+          "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Ersatztext\".",
+          "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstatningstekst\"."
         },
         "args": [
           {
             "name": "stringContains",
             "type": "text",
             "placeholder": {
-              "en": "search text",
-              "nl": "zoektekst",
+              "en": "Search text",
+              "nl": "Zoektekst",
               "de": "Suchtext",
-              "no": "søk etter tekst"
+              "no": "Søk etter tekst"
             }
           },
           {
             "name": "replacementString",
             "type": "text",
             "placeholder": {
-              "en": "sentence",
-              "nl": "zin",
+              "en": "Sentence",
+              "nl": "Zin",
               "de": "Satz",
-              "no": "setning"
+              "no": "Setning"
             }
           },
           {
             "name": "inputString",
             "type": "text",
             "placeholder": {
-              "en": "replacement text",
-              "nl": "vervangende tekst",
+              "en": "Replacement text",
+              "nl": "Vervangende tekst",
               "de": "Ersatztext",
-              "no": "erstatningstekst"
+              "no": "Erstatningstekst"
             }
           },
           {
             "name": "variable",
             "type": "autocomplete",
             "title": {
-              "en": "variable",
-              "nl": "variabele",
-              "de": "Variable",
-              "no": "variabel"
+              "en": "Variable replaced text",
+              "nl": "Variabele vervangen tekst",
+              "de": "Variable Text ersetzt",
+              "no": "Variabel erstattet tekst"
             }
           }
         ]
@@ -782,10 +794,10 @@
           "no": "Konverter nummer til valuta"
         },
         "titleFormatted": {
-          "en": "Convert [[value]] to [[currency]] notation, store in [[variable]]",
-          "nl": "Converteer [[value]] naar [[currency]]-notatie, sla op in [[variable]]",
-          "de": "Konvertiere [[value]] in [[currency]], speichere in [[variable]]",
-          "no": "Konverter [[value]] til [[currency]] notering, legg til [[variable]]"
+          "en": "Set [[variable]] to [[value]] with [[currency]] notation",
+          "nl": "Zet [[variable]] naar [[value]] met [[currency]]-notatie",
+          "de": "[[variable]] auf [[value]] mit [[currency]] Notierung",
+          "no": "Sett [[variable]] til [[value]] med [[currency]] notering"
         },
         "hint": {
           "en": "Convert a number value to the selected currency notation and store the result in \"{variable} currency\".",
@@ -798,20 +810,20 @@
             "name": "value",
             "type": "number",
             "placeholder": {
-              "en": "number",
-              "nl": "getal",
-              "de": "Zahl",
-              "no": "nummer"
+              "en": "Number",
+              "nl": "Nummer",
+              "de": "Nummer",
+              "no": "Nummer"
             }
           },
           {
             "name": "currency",
             "type": "dropdown",
             "title": {
-              "en": "currency",
-              "nl": "valuta",
+              "en": "Currency",
+              "nl": "Valuta",
               "de": "Währung",
-              "no": "valuta"
+              "no": "Valuta"
             },
             "values": [
               {
@@ -856,10 +868,10 @@
             "name": "variable",
             "type": "autocomplete",
             "title": {
-              "en": "variable",
-              "nl": "variabele",
+              "en": "Variable",
+              "nl": "Variabele valuta",
               "de": "Variable",
-              "no": "variabel"
+              "no": "Variabel"
             }
           }
         ]
@@ -879,9 +891,9 @@
           "no": "Start sammenligning med [[value]] for [[variable]]"
         },
         "hint": {
-          "en": "Set the start value for comparison so you can use it in the end card.",
-          "nl": "Zet de beginwaarde voor de vergelijking, zodat je deze kunt gebruiken in de eindkaart.",
-          "de": "Lege den Startwert für den Vergleich fest, damit es in der Endwertkarte verwendet werden kannst.",
+          "en": "Set the start value for the comparison in the end card.",
+          "nl": "Zet de beginwaarde, voor de vergelijking in de eindkaart.",
+          "de": "Speichere den Startwert für den vergleich in der Endwertkarte.",
           "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet."
         },
         "args": [
@@ -889,18 +901,18 @@
             "name": "value",
             "type": "number",
             "placeholder": {
-              "en": "start value",
-              "nl": "beginwaarde",
+              "en": "Start value",
+              "nl": "Beginwaarde",
               "de": "Startwert",
-              "no": "startverdi"
+              "no": "Startverdi"
             }
           },
           {
             "name": "variable",
             "type": "autocomplete",
             "placeholder": {
-              "en": "variable",
-              "nl": "variabele",
+              "en": "Variable",
+              "nl": "Variabele",
               "de": "Variable",
               "no": "variabel"
             }
@@ -922,9 +934,9 @@
           "no": "Start varighet for [[variable]]"
         },
         "hint": {
-          "en": "Store the start value for the duration comparison in the end card.",
-          "nl": "Sla de begintijd op voor de looptijdvergelijking in de eindkaart.",
-          "de": "Speichere den Anfangswert für den Laufzeitvergleich in der Endwertkarte.",
+          "en": "Set the start value for the duration comparison in the end card.",
+          "nl": "Zet de begintijd van de looptijd, voor de vergelijking in de eindkaart.",
+          "de": "Speichere den Startwert für den Laufzeitvergleich in der Endwertkarte.",
           "no": "Sett startverdi for varighet sammenligning i endekortet."
         },
         "args": [
@@ -932,10 +944,10 @@
             "name": "variable",
             "type": "autocomplete",
             "placeholder": {
-              "en": "variable",
-              "nl": "variabele",
+              "en": "Variable",
+              "nl": "Variabele",
               "de": "Variable",
-              "no": "variabel"
+              "no": "Variabel"
             }
           }
         ]

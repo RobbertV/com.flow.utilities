@@ -301,16 +301,16 @@
       {
         "id": "action_CONVERT_NUMBER",
         "title": {
-          "en": "Convert number to number with decimals",
-          "nl": "Converteer nummer naar nummer met decimalen",
-          "de": "Konvertiere Zahl in Zahl mit Dezimalstellen",
-          "no": "Konverter nummer til nummer med desimaler"
+          "en": "Round to number with decimals",
+          "nl": "Rond af naar nummer met decimalen",
+          "de": "Zahl in Zahl mit Dezimalstellen abrunden",
+          "no": "Rund av til nummer med desimaler"
         },
         "titleFormatted": {
-          "en": "Set [[variable]] to [[number]] number with [[decimals]] of decimals",
-          "nl": "Zet [[variable]] naar [[number]] met [[decimals]] decimalen",
-          "de": "[[variable]] auf Zahl [[number]] mit [[decimals]] von Dezimalstellen setzen",
-          "no": "Sett [[variable]] til nummer [[number]] med [[decimals]] desimaler"
+          "en": "Round [[variable]] to [[number]] with [[decimals]] decimals",
+          "nl": "Rond [[variable]] af naar [[number]] met [[decimals]] decimalen",
+          "de": "[[variable]] auf [[number]] mit [[decimals]] Dezimalstellen abrunden",
+          "no": "Rund [[variable]] av til [[number]] med [[decimals]] desimaler"
         },
         "hint": {
           "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
@@ -333,9 +333,9 @@
             "name": "decimals",
             "type": "number",
             "placeholder": {
-              "en": "Amount",
+              "en": "Number of",
               "nl": "Aantal",
-              "de": "Anzahl",
+              "de": "Anzahl von",
               "no": "Antall"
             }
           },
@@ -447,7 +447,7 @@
         "title": {
           "en": "Convert boolean to Yes/No flow tag",
           "nl": "Converteer boolean naar Ja/Nee flow tag",
-          "de": "Boolean in Ja/Nein flow tag umrechnen",
+          "de": "Boolean in Ja/Nein Flow-Tag umrechnen",
           "no": "Konverter boolean til Ja/Nei flow tag"
         },
         "titleFormatted": {
@@ -504,10 +504,10 @@
       {
         "id": "action_CREATE_NUM-CURR_TAG",
         "title": {
-          "en": "Convert number to currency",
-          "nl": "Converteer getal naar valuta",
-          "de": "Zahl in Währung umrechnen",
-          "no": "Konverter nummer til valuta"
+          "en": "Convert number to currency flow tag",
+          "nl": "Converteer getal naar valuta flow tag",
+          "de": "Zahl in Währung Flow-Tag umrechnen",
+          "no": "Konverter nummer til valuta flow tag"
         },
         "titleFormatted": {
           "en": "Convert [[numberInput]] to [[currency]] notation",
@@ -526,20 +526,20 @@
             "name": "numberInput",
             "type": "number",
             "placeholder": {
-              "en": "number",
-              "nl": "getal",
-              "de": "Zahl",
-              "no": "nummer"
+              "en": "Number",
+              "nl": "Nummer",
+              "de": "Nummer",
+              "no": "Nummer"
             }
           },
           {
             "name": "currency",
             "type": "dropdown",
             "title": {
-              "en": "currency",
-              "nl": "valuta",
+              "en": "Currency",
+              "nl": "Valuta",
               "de": "Währung",
-              "no": "valuta"
+              "no": "Valuta"
             },
             "values": [
               {
@@ -599,7 +599,7 @@
         "id": "action_CREATE_NUMBER_TAG",
         "title": {
           "en": "Convert number to numeric flow tag with decimals",
-          "nl": "Converteer getal naar numerieke Flowtag met decimalen",
+          "nl": "Converteer getal naar numerieke flow tag met decimalen",
           "de": "Zahl in numerischen Flow-Tag mit Dezimalstellen umrechnen",
           "no": "Konverter nummer til nummer flow tag med desimaler"
         },
@@ -615,8 +615,8 @@
             "type": "number",
             "placeholder": {
               "en": "Number",
-              "nl": "Getal",
-              "de": "Zahl",
+              "nl": "Nummer",
+              "de": "Nummer",
               "no": "Nummer"
             }
           },
@@ -625,10 +625,10 @@
             "type": "number",
             "required": false,
             "placeholder": {
-              "en": "decimals (optional)",
-              "nl": "decimalen (optioneel)",
-              "de": "Dezimalstellen",
-              "no": "desimaler"
+              "en": "Amount",
+              "nl": "Aantal",
+              "de": "Anzahl von",
+              "no": "Antall"
             }
           }
         ],

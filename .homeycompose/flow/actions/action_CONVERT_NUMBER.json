@@ -1,16 +1,16 @@
 {
   "id": "action_CONVERT_NUMBER",
   "title": {
-    "en": "Convert number to number with decimals",
-    "nl": "Converteer nummer naar nummer met decimalen",
-    "de": "Konvertiere Zahl in Zahl mit Dezimalstellen",
-    "no": "Konverter nummer til nummer med desimaler"
+    "en": "Round to number with decimals",
+    "nl": "Rond af naar nummer met decimalen",
+    "de": "Zahl in Zahl mit Dezimalstellen abrunden",
+    "no": "Rund av til nummer med desimaler"
   },
   "titleFormatted": {
-    "en": "Set [[variable]] to [[number]] number with [[decimals]] of decimals",
-    "nl": "Zet [[variable]] naar [[number]] met [[decimals]] decimalen",
-    "de": "[[variable]] auf Zahl [[number]] mit [[decimals]] von Dezimalstellen setzen",
-    "no": "Sett [[variable]] til nummer [[number]] med [[decimals]] desimaler"
+    "en": "Round [[variable]] to [[number]] with [[decimals]] decimals",
+    "nl": "Rond [[variable]] af naar [[number]] met [[decimals]] decimalen",
+    "de": "[[variable]] auf [[number]] mit [[decimals]] Dezimalstellen abrunden",
+    "no": "Rund [[variable]] av til [[number]] med [[decimals]] desimaler"
   },
   "hint": {
     "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
@@ -33,9 +33,9 @@
       "name": "decimals",
       "type": "number",
       "placeholder": {
-        "en": "Amount",
+        "en": "Number of",
         "nl": "Aantal",
-        "de": "Anzahl",
+        "de": "Anzahl von",
         "no": "Antall"
       }
     },

@@ -2,7 +2,7 @@
   "id": "action_CREATE_NUMBER_TAG",
   "title": {
     "en": "Convert number to numeric flow tag with decimals",
-    "nl": "Converteer getal naar numerieke Flowtag met decimalen",
+    "nl": "Converteer getal naar numerieke flow tag met decimalen",
     "de": "Zahl in numerischen Flow-Tag mit Dezimalstellen umrechnen",
     "no": "Konverter nummer til nummer flow tag med desimaler"
   },
@@ -18,8 +18,8 @@
       "type": "number",
       "placeholder": {
         "en": "Number",
-        "nl": "Getal",
-        "de": "Zahl",
+        "nl": "Nummer",
+        "de": "Nummer",
         "no": "Nummer"
       }
     },
@@ -28,10 +28,10 @@
       "type": "number",
       "required": false,
       "placeholder": {
-        "en": "decimals (optional)",
-        "nl": "decimalen (optioneel)",
-        "de": "Dezimalstellen",
-        "no": "desimaler"
+        "en": "Amount",
+        "nl": "Aantal",
+        "de": "Anzahl von",
+        "no": "Antall"
       }
     }
   ],

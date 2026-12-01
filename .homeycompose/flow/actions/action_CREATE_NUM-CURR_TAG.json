@@ -1,10 +1,10 @@
 {
   "id": "action_CREATE_NUM-CURR_TAG",
   "title": {
-    "en": "Convert number to currency",
-    "nl": "Converteer getal naar valuta",
-    "de": "Zahl in Währung umrechnen",
-    "no": "Konverter nummer til valuta"
+    "en": "Convert number to currency flow tag",
+    "nl": "Converteer getal naar valuta flow tag",
+    "de": "Zahl in Währung Flow-Tag umrechnen",
+    "no": "Konverter nummer til valuta flow tag"
   },
   "titleFormatted": {
     "en": "Convert [[numberInput]] to [[currency]] notation",
@@ -23,20 +23,20 @@
       "name": "numberInput",
       "type": "number",
       "placeholder": {
-        "en": "number",
-        "nl": "getal",
-        "de": "Zahl",
-        "no": "nummer"
+        "en": "Number",
+        "nl": "Nummer",
+        "de": "Nummer",
+        "no": "Nummer"
       }
     },
     {
       "name": "currency",
       "type": "dropdown",
       "title": {
-        "en": "currency",
-        "nl": "valuta",
+        "en": "Currency",
+        "nl": "Valuta",
         "de": "Währung",
-        "no": "valuta"
+        "no": "Valuta"
       },
       "values": [
         {

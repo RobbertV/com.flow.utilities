@@ -8,7 +8,7 @@
   },
   "titleFormatted": {
     "en": "Convert [[numberInput]] to number flow tag with [[decimals]] decimals",
-    "nl": "Converteer [[numberInput]] naar numerieke flowtag met [[decimals]] decimalen",
+    "nl": "Converteer [[numberInput]] naar numerieke flow tag met [[decimals]] decimalen",
     "de": "Konvertiere [[numberInput]] in einen numerischen Flow-Tag mit [[decimals]] Dezimalstellen",
     "no": "Konverter [[numberInput]] til nummer flow tag med [[decimals]] desimaler"
   },
@@ -18,8 +18,8 @@
       "type": "number",
       "placeholder": {
         "en": "Number",
-        "nl": "Nummer",
-        "de": "Nummer",
+        "nl": "Getal",
+        "de": "Zahl",
         "no": "Nummer"
       }
     },

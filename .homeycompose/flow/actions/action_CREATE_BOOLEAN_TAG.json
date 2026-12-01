@@ -9,7 +9,7 @@
   "titleFormatted": {
     "en": "Convert [[booleanInput]] to yes/no flow tag",
     "nl": "Converteer [[booleanInput]] naar ja/nee flow tag",
-    "de": "Konvertiere [[booleanInput]] in ja/nein flow tag",
+    "de": "Konvertiere [[booleanInput]] in ja/nein Flow-Tag",
     "no": "Konverter [[booleanInput]] til ja/nei flow tag"
   },
   "args": [

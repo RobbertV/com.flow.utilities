@@ -13,7 +13,7 @@
     "no": "Sett [[variable]] til [[stringContains]] for [[replacementString]] i [[inputString]]"
   },
   "hint": {
-    "en": "Replace string content and and store the result in \"{variable} replacement text\".",
+    "en": "Replace string content and store the result in \"{variable} replacement text\".",
     "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangende tekst\".",
     "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Ersatztext\".",
     "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstatningstekst\"."

@@ -301,16 +301,16 @@
       {
         "id": "action_CONVERT_NUMBER",
         "title": {
-          "en": "Round to number with decimals",
-          "nl": "Rond af naar nummer met decimalen",
-          "de": "Zahl in Zahl mit Dezimalstellen abrunden",
-          "no": "Rund av til nummer med desimaler"
+          "en": "Convert number to number with decimals",
+          "nl": "Converteer nummer naar nummer met decimalen",
+          "de": "Konvertiere Zahl in Zahl mit Dezimalstellen",
+          "no": "Konverter nummer til nummer med desimaler"
         },
         "titleFormatted": {
-          "en": "Round [[variable]] to [[number]] with [[decimals]] decimals",
-          "nl": "Rond [[variable]] af naar [[number]] met [[decimals]] decimalen",
-          "de": "[[variable]] auf [[number]] mit [[decimals]] Dezimalstellen abrunden",
-          "no": "Rund [[variable]] av til [[number]] med [[decimals]] desimaler"
+          "en": "Convert [[number]] to number with [[decimals]] decimals and add to [[variable]]",
+          "nl": "Converteer [[number]] naar nummer met [[decimals]] decimalen en voeg in [[variable]]",
+          "de": "Konvertiere [[number]] in Zahl mit [[decimals]] Dezimalstellen und füge ein in [[variable]]",
+          "no": "Konverter [[number]] til nummer med [[decimals]] desimaler og legg til [[variable]]"
         },
         "hint": {
           "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
@@ -333,7 +333,7 @@
             "name": "decimals",
             "type": "number",
             "placeholder": {
-              "en": "Number of",
+              "en": "Amount",
               "nl": "Aantal",
               "de": "Anzahl von",
               "no": "Antall"
@@ -453,7 +453,7 @@
         "titleFormatted": {
           "en": "Convert [[booleanInput]] to yes/no flow tag",
           "nl": "Converteer [[booleanInput]] naar ja/nee flow tag",
-          "de": "Konvertiere [[booleanInput]] in ja/nein flow tag",
+          "de": "Konvertiere [[booleanInput]] in ja/nein Flow-Tag",
           "no": "Konverter [[booleanInput]] til ja/nei flow tag"
         },
         "args": [
@@ -605,7 +605,7 @@
         },
         "titleFormatted": {
           "en": "Convert [[numberInput]] to number flow tag with [[decimals]] decimals",
-          "nl": "Converteer [[numberInput]] naar numerieke flowtag met [[decimals]] decimalen",
+          "nl": "Converteer [[numberInput]] naar numerieke flow tag met [[decimals]] decimalen",
           "de": "Konvertiere [[numberInput]] in einen numerischen Flow-Tag mit [[decimals]] Dezimalstellen",
           "no": "Konverter [[numberInput]] til nummer flow tag med [[decimals]] desimaler"
         },
@@ -615,8 +615,8 @@
             "type": "number",
             "placeholder": {
               "en": "Number",
-              "nl": "Nummer",
-              "de": "Nummer",
+              "nl": "Getal",
+              "de": "Zahl",
               "no": "Nummer"
             }
           },
@@ -737,7 +737,7 @@
           "no": "Sett [[variable]] til [[stringContains]] for [[replacementString]] i [[inputString]]"
         },
         "hint": {
-          "en": "Replace string content and and store the result in \"{variable} replacement text\".",
+          "en": "Replace string content and store the result in \"{variable} replacement text\".",
           "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangende tekst\".",
           "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Ersatztext\".",
           "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstatningstekst\"."

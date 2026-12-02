@@ -9,13 +9,13 @@
   "titleFormatted": {
     "en": "Set [[variable]] to [[value1]] [[calctype]] [[value2]]",
     "nl": "Zet [[variable]] naar [[value1]] [[calctype]] [[value2]]",
-    "de": "[[variable]] als [[value1]] [[calctype]] [[value2]] setzen",
+    "de": "[[variable]] auf [[value1]] [[calctype]] [[value2]] setzen",
     "no": "Sett [[variable]] til [[value1]] [[calctype]] [[value2]]"
   },
   "hint": {
-    "en": "For example use the difference of energy device and multiply with kWh price. The result will be stored in \"{variable} calculation\".",
-    "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met stroomprijs per kWh. Het resultaat wordt opgeslagen in \"{variable} berekening\".",
-    "de": "Verwende z.B. die Differenz eines Energiegeräts und multiplizieren diese mit den Stromkosten pro kWh. Das Ergebnis wird gespeichert in \"{variable} Berechnung\".",
+    "en": "For example use the difference of energy device and multiply with kWh price. Store the result in \"{variable} calculation\".",
+    "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met stroomprijs per kWh. Sla het resultaat op in \"{variable} berekening\".",
+    "de": "Verwende z.B. die Differenz eines Energiegeräts und multiplizieren diese mit den Stromkosten pro kWh. Speichere das Ergebnis in \"{variable} Berechnung\".",
     "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Utfallet blir lagret i \"{variable} kalkulering\"."
   },
   "args": [
@@ -24,8 +24,8 @@
       "type": "number",
       "placeholder": {
         "en": "Number 1",
-        "nl": "Nummer 1",
-        "de": "Nummer 1",
+        "nl": "Getal 1",
+        "de": "Zahl 1",
         "no": "Nummer 1"
       }
     },
@@ -36,7 +36,7 @@
         "en": "Operator",
         "nl": "Operator",
         "de": "Berechnungsart",
-        "no": "kalkulering"
+        "no": "Kalkulering"
       },
       "values": [
         {
@@ -70,8 +70,8 @@
       "type": "number",
       "placeholder": {
         "en": "Number 2",
-        "nl": "Nummer 2",
-        "de": "Nummer 2",
+        "nl": "Getal 2",
+        "de": "Zahl 2",
         "no": "Nummer 2"
       }
     },

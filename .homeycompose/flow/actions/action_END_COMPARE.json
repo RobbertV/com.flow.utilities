@@ -16,7 +16,7 @@
     "en": "Calculate the difference value and store the result in \"{variable} difference\". Run the start value card before this card.",
     "nl": "Bereken het verschil en sla het resultaat op in \"{variable} verschil\". Voer eerst de kaart voor de beginwaarde uit.",
     "de": "Berechne die Differenz und speichere das Ergebnis in \"{variable} Differenz\". Führe zuerst die Startwertkarte aus.",
-    "no": "Beregn forskjellen og lagre utfallet i \"{variable} difference\". Sørg for at startverdikortet har blitt satt tidligere."
+    "no": "Beregn forskjellen og lagre utfallet i \"{variable} forskjell\". Sørg for at startverdikortet har blitt satt tidligere."
   },
   "args": [
     {

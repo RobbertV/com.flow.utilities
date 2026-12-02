@@ -9,7 +9,7 @@
   "titleFormatted": {
     "en": "Set [[variable]] to [[value]] with [[currency]] notation",
     "nl": "Zet [[variable]] naar [[value]] met [[currency]]-notatie",
-    "de": "[[variable]] auf [[value]] mit [[currency]] Notierung",
+    "de": "[[variable]] auf [[value]] in [[currency]]-Notation setzen",
     "no": "Sett [[variable]] til [[value]] med [[currency]] notering"
   },
   "hint": {
@@ -24,8 +24,8 @@
       "type": "number",
       "placeholder": {
         "en": "Number",
-        "nl": "Nummer",
-        "de": "Nummer",
+        "nl": "Getal",
+        "de": "Zahl",
         "no": "Nummer"
       }
     },
@@ -81,10 +81,10 @@
       "name": "variable",
       "type": "autocomplete",
       "title": {
-        "en": "Variable",
+        "en": "Variable currency",
         "nl": "Variabele valuta",
-        "de": "Variable",
-        "no": "Variabel"
+        "de": "Variable Währung",
+        "no": "Variabel valuta"
       }
     }
   ]

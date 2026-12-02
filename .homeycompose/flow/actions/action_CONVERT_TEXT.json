@@ -15,7 +15,7 @@
   "hint": {
     "en": "Standardise capitalisation and store the result in \"{variable} formatted text\".",
     "nl": "Uniformeer hoofdlettergebruik en sla het resultaat op in \"{variable} geformatteerde tekst\".",
-    "de": "Vereinheitliche die Großschreibung und speichere das Ergebnis in \"{variable} formatierte Text\".",
+    "de": "Vereinheitliche die Großschreibung und speichere das Ergebnis in \"{variable} formatierter Text\".",
     "no": "Uniformer bruken av store bokstaver. Utfallet blir lagret i \"{variable} formatert tekst\"."
   },
   "args": [
@@ -36,7 +36,7 @@
         "en": "Capitalization",
         "nl": "Hoofdlettergebruik",
         "de": "Großschreibung",
-        "no": "Bruk av store bokstavar"
+        "no": "Bruk av store bokstaver"
       },
       "values": [
         {

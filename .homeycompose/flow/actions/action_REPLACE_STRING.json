@@ -7,16 +7,16 @@
     "no": "Erstatt strenginnhold"
   },
   "titleFormatted": {
-    "en": "Set [[variable]], replacing [[stringContains]] for [[replacementString]] in [[inputString]]",
-    "nl": "Zet [[variable]], vervang [[stringContains]] door [[replacementString]] in [[inputString]]",
-    "de": "[[variable]] als [[stringContains]] durch [[replacementString]] in [[inputString]] setzen",
-    "no": "Sett [[variable]] til [[stringContains]] for [[replacementString]] i [[inputString]]"
+    "en": "Set [[variable]] to [[inputString]] with [[stringContains]] replaced by [[replacementString]]",
+    "nl": "Zet [[variable]] naar [[inputString]] met [[stringContains]] vervangen door [[replacementString]]",
+    "de": "[[variable]] auf [[inputString]] setzen, mit [[stringContains]] ersetzt durch [[replacementString]]",
+    "no": "Sett [[variable]] til [[inputString]] med [[stringContains]] erstattet av [[replacementString]]"
   },
   "hint": {
-    "en": "Replace string content and store the result in \"{variable} replacement text\".",
-    "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangende tekst\".",
-    "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Ersatztext\".",
-    "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstatningstekst\"."
+    "en": "Replace string content and store the result in \"{variable} replaced text\".",
+    "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangen tekst\".",
+    "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Text ersetzt\".",
+    "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstattet tekst\"."
   },
   "args": [
     {

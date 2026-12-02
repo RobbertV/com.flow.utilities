@@ -2,19 +2,19 @@
   "id": "action_CONVERT_NUMBER",
   "title": {
     "en": "Convert number to number with decimals",
-    "nl": "Converteer nummer naar nummer met decimalen",
+    "nl": "Converteer getal naar getal met decimalen",
     "de": "Konvertiere Zahl in Zahl mit Dezimalstellen",
     "no": "Konverter nummer til nummer med desimaler"
   },
   "titleFormatted": {
-    "en": "Convert [[number]] to number with [[decimals]] decimals and add to [[variable]]",
-    "nl": "Converteer [[number]] naar nummer met [[decimals]] decimalen en voeg in [[variable]]",
-    "de": "Konvertiere [[number]] in Zahl mit [[decimals]] Dezimalstellen und füge ein in [[variable]]",
-    "no": "Konverter [[number]] til nummer med [[decimals]] desimaler og legg til [[variable]]"
+    "en": "Set [[variable]] to [[number]] with [[decimals]] decimals",
+    "nl": "Zet [[variable]] naar [[number]] met [[decimals]] decimalen",
+    "de": "[[variable]] auf [[number]] mit [[decimals]] Dezimalstellen setzen",
+    "no": "Sett [[variable]] til [[number]] med [[decimals]] desimaler"
   },
   "hint": {
     "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
-    "nl": "Bijv. om een nummer met 4 decimalen te converteren naar een nummer met 2 decimalen. Sla het resultaat op in \"{variable} decimalen\".",
+    "nl": "Bijv. om een getal met 4 decimalen te converteren naar een getal met 2 decimalen. Sla het resultaat op in \"{variable} decimalen\".",
     "de": "Z.B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln. Speichere das Ergebnis in \"{variable} Dezimalstellen\".",
     "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler. Utfallet blir lagret i \"{variable} desimaler\"."
   },
@@ -24,8 +24,8 @@
       "type": "number",
       "placeholder": {
         "en": "Number",
-        "nl": "Nummer",
-        "de": "Nummer",
+        "nl": "Getal",
+        "de": "Zahl",
         "no": "Nummer"
       }
     },
@@ -33,10 +33,10 @@
       "name": "decimals",
       "type": "number",
       "placeholder": {
-        "en": "Amount",
-        "nl": "Aantal",
-        "de": "Anzahl von",
-        "no": "Antall"
+        "en": "Decimals",
+        "nl": "Decimalen",
+        "de": "Dezimalstellen",
+        "no": "Desimaler"
       }
     },
     {

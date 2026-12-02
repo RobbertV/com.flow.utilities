@@ -187,5 +187,8 @@
   },
   "2.0.0": {
     "en": "BREAK: Remove zone action & trigger cards"
+  },
+  "2.0.1": {
+    "en": "OPT: Adjust flowcard descriptions"
   }
 }

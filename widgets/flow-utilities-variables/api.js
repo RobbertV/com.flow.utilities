@@ -2,7 +2,7 @@
 
 module.exports = {
     async getSettings({ homey }) {
-        const _settingsKey = `com.flow.utilities.settings`;
-        return homey.settings.get(_settingsKey);
+        // Use the app's validated in-memory copy instead of the raw stored value.
+        return homey.app.appSettings;
     }
 };

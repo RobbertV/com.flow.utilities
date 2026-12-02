@@ -2,41 +2,41 @@
   "id": "action_END_COMPARE",
   "title": {
     "en": "Set end value and compare",
-    "nl": "Maak eind waarde en vergelijk",
+    "nl": "Zet eindwaarde en vergelijk",
     "de": "Endwert festlegen und vergleichen",
     "no": "Sett sluttverdi og sammenlign"
   },
   "titleFormatted": {
-    "en": "Compare with end value [[value]] for [[variable]]",
-    "nl": "Vergelijk met eind waarde [[value]] voor [[variable]]",
-    "de": "Vergleiche mit Endwert [[value]] für [[variable]]",
-    "no": "Sammenlign med sluttverdi [[value]] for [[variable]]"
+    "en": "Compare [[value]] with start value for [[variable]]",
+    "nl": "Vergelijk [[value]] met beginwaarde voor [[variable]]",
+    "de": "Vergleiche [[value]] mit Startwert für [[variable]]",
+    "no": "Sammenlign [[value]] med startverdi for [[variable]]"
   },
   "hint": {
-    "en": "Make sure the start value card has been set before, with the end value the difference is made and stored in \"{variable} difference\".",
-    "nl": "Zorg dat de begin waarde kaart is gezet, met de eind waarde wordt het verschil gemaakt en gezet in \"{variable} verschil\".",
-    "de": "Stellen Sie sicher, dass die Startwertkarte vorher ausgeführt wurde. Mit dem Endwert wird die Differenz gebildet und gespeichert in \"{variable} Differenz\".",
-    "no": "Sørg for at startverdikortet har blitt satt tidligere, med endeverdien forskjellen blir skapt og lagret i \"{variable} difference\"."
+    "en": "Calculate the difference value and store the result in \"{variable} difference\". Run the start value card before this card.",
+    "nl": "Bereken het verschil en sla het resultaat op in \"{variable} verschil\". Voer eerst de kaart voor de beginwaarde uit.",
+    "de": "Berechne die Differenz und speichere das Ergebnis in \"{variable} Differenz\". Führe zuerst die Startwertkarte aus.",
+    "no": "Beregn forskjellen og lagre utfallet i \"{variable} difference\". Sørg for at startverdikortet har blitt satt tidligere."
   },
   "args": [
     {
       "name": "value",
       "type": "number",
       "placeholder": {
-        "en": "end value",
-        "nl": "eind waarde",
+        "en": "End value",
+        "nl": "Eindwaarde",
         "de": "Endwert",
-        "no": "endeverdi"
+        "no": "Endeverdi"
       }
     },
     {
       "name": "variable",
       "type": "autocomplete",
       "placeholder": {
-        "en": "variable",
-        "nl": "variabele",
+        "en": "Variable",
+        "nl": "Variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "Variabel"
       }
     }
   ]

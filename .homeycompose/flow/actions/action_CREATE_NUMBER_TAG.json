@@ -1,16 +1,16 @@
 {
   "id": "action_CREATE_NUMBER_TAG",
   "title": {
-    "en": "Add number flow tag",
-    "nl": "Maak nummer flow tag",
-    "de": "Nummer hinzufügen flow tag",
-    "no": "Legg til nummer flow tag"
+    "en": "Convert number to numeric flow tag with decimals",
+    "nl": "Converteer getal naar numerieke flow tag met decimalen",
+    "de": "Zahl in numerischen Flow-Tag mit Dezimalstellen umrechnen",
+    "no": "Konverter nummer til nummer flow tag med desimaler"
   },
   "titleFormatted": {
-    "en": "Create [[numberInput]] with [[decimals]] decimals as number flow tag",
-    "nl": "Maak [[numberInput]] met [[decimals]] decimalen aan als nummer flow tag",
-    "de": "Erstellen Sie [[numberInput]] mit [[decimals]] Dezimalstellen als nummer flow tag",
-    "no": "Opprett [[numberInput]] med [[decimals]] desimaler som nummer flow tag"
+    "en": "Convert [[numberInput]] to number flow tag with [[decimals]] decimals",
+    "nl": "Converteer [[numberInput]] naar numerieke flow tag met [[decimals]] decimalen",
+    "de": "Konvertiere [[numberInput]] in einen numerischen Flow-Tag mit [[decimals]] Dezimalstellen",
+    "no": "Konverter [[numberInput]] til nummer flow tag med [[decimals]] desimaler"
   },
   "args": [
     {
@@ -18,8 +18,8 @@
       "type": "number",
       "placeholder": {
         "en": "Number",
-        "nl": "Nummer",
-        "de": "Nummer",
+        "nl": "Getal",
+        "de": "Zahl",
         "no": "Nummer"
       }
     },
@@ -28,10 +28,10 @@
       "type": "number",
       "required": false,
       "placeholder": {
-        "en": "decimals (optional)",
-        "nl": "decimalen (optioneel)",
-        "de": "Dezimalstellen",
-        "no": "desimaler"
+        "en": "Amount",
+        "nl": "Aantal",
+        "de": "Anzahl von",
+        "no": "Antall"
       }
     }
   ],
@@ -40,8 +40,8 @@
       "name": "numberVal",
       "title": {
         "en": "Number flow value",
-        "nl": "Nummer flow waarde",
-        "de": "Nummer flow Wert",
+        "nl": "Numerieke flowwaarde",
+        "de": "Numerischer Flow-Wert",
         "no": "Nummer flow verdi"
       },
       "type": "number",

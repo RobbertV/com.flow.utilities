@@ -13,40 +13,40 @@
     "no": "Konverter [[number]] til nummer med [[decimals]] desimaler og legg til [[variable]]"
   },
   "hint": {
-    "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals",
-    "nl": "Bijv. om een nummer met 4 decimalen te converteren naar een nummer met 2 decimalen.",
-    "de": "Z.B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln.",
-    "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler"
+    "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
+    "nl": "Bijv. om een nummer met 4 decimalen te converteren naar een nummer met 2 decimalen. Sla het resultaat op in \"{variable} decimalen\".",
+    "de": "Z.B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln. Speichere das Ergebnis in \"{variable} Dezimalstellen\".",
+    "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler. Utfallet blir lagret i \"{variable} desimaler\"."
   },
   "args": [
     {
       "name": "number",
       "type": "number",
       "placeholder": {
-        "en": "number",
-        "nl": "nummer",
-        "de": "Zahl",
-        "no": "nummer"
+        "en": "Number",
+        "nl": "Nummer",
+        "de": "Nummer",
+        "no": "Nummer"
       }
     },
     {
       "name": "decimals",
       "type": "number",
       "placeholder": {
-        "en": "decimals",
-        "nl": "decimalen",
-        "de": "Dezimalstellen",
-        "no": "desimaler"
+        "en": "Amount",
+        "nl": "Aantal",
+        "de": "Anzahl von",
+        "no": "Antall"
       }
     },
     {
       "name": "variable",
       "type": "autocomplete",
       "title": {
-        "en": "variable",
-        "nl": "variabele",
-        "de": "Variable",
-        "no": "variabel"
+        "en": "Variable decimals",
+        "nl": "Variabele decimalen",
+        "de": "Variable Dezimalstellen",
+        "no": "Variabel desimaler"
       }
     }
   ]

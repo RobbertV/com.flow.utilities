@@ -3,14 +3,20 @@
   "title": {
     "en": "Replace string content",
     "nl": "Vervang tekst",
-    "de": "Ersetzen Sie den String-Inhalt",
+    "de": "Text ersetzen",
     "no": "Erstatt strenginnhold"
   },
   "titleFormatted": {
-    "en": "Replace [[stringContains]] for [[replacementString]] in [[inputString]] and add to [[variable]]",
-    "nl": "Vervang [[stringContains]] voor [[replacementString]] in [[inputString]] daarna voeg in [[variable]]",
-    "de": "Ersetzen Sie [[stringContains]] durch [[replacementString]] in [[inputString]] und fügen Sie es zu [[variable]] hinzu.",
-    "no": "Erstatt [[stringContains]] for [[replacementString]] i [[inputString]] og legg til [[variable]]"
+    "en": "Set [[variable]], replacing [[stringContains]] for [[replacementString]] in [[inputString]]",
+    "nl": "Zet [[variable]], vervang [[stringContains]] door [[replacementString]] in [[inputString]]",
+    "de": "[[variable]] als [[stringContains]] durch [[replacementString]] in [[inputString]] setzen",
+    "no": "Sett [[variable]] til [[stringContains]] for [[replacementString]] i [[inputString]]"
+  },
+  "hint": {
+    "en": "Replace string content and store the result in \"{variable} replacement text\".",
+    "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangende tekst\".",
+    "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Ersatztext\".",
+    "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstatningstekst\"."
   },
   "args": [
     {
@@ -18,7 +24,7 @@
       "type": "text",
       "placeholder": {
         "en": "Search text",
-        "nl": "Zoek tekst",
+        "nl": "Zoektekst",
         "de": "Suchtext",
         "no": "Søk etter tekst"
       }
@@ -47,10 +53,10 @@
       "name": "variable",
       "type": "autocomplete",
       "title": {
-        "en": "variable",
-        "nl": "variabele",
-        "de": "Variable",
-        "no": "variabel"
+        "en": "Variable replaced text",
+        "nl": "Variabele vervangen tekst",
+        "de": "Variable Text ersetzt",
+        "no": "Variabel erstattet tekst"
       }
     }
   ]

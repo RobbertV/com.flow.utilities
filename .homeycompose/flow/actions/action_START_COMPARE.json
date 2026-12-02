@@ -2,39 +2,39 @@
   "id": "action_START_COMPARE",
   "title": {
     "en": "Set start value for comparison",
-    "nl": "Maak begin waarde voor vergelijking",
-    "de": "Startwert für den Vergleich festlegen.",
+    "nl": "Zet beginwaarde voor vergelijking",
+    "de": "Startwert für den Vergleich festlegen",
     "no": "Sett startverdi for sammenligning"
   },
   "titleFormatted": {
     "en": "Start comparison with [[value]] for [[variable]]",
-    "nl": "Begin vergelijking met [[value]] voor [[variable]]",
+    "nl": "Start vergelijking met [[value]] voor [[variable]]",
     "de": "Start Vergleich mit [[value]] für [[variable]]",
     "no": "Start sammenligning med [[value]] for [[variable]]"
   },
   "hint": {
-    "en": "Set Start value for comparison, this can be used in the end card",
-    "nl": "Zet begin waarde voor vergelijking, deze kan gebruikt worden in de eind kaart",
-    "de": "Startwert für Vergleich festlegen, dieser kann in der Endwertkarte verwendet werden.",
-    "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet"
+    "en": "Set the start value for the comparison in the end card.",
+    "nl": "Zet de beginwaarde, voor de vergelijking in de eindkaart.",
+    "de": "Speichere den Startwert für den vergleich in der Endwertkarte.",
+    "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet."
   },
   "args": [
     {
       "name": "value",
       "type": "number",
       "placeholder": {
-        "en": "start value",
-        "nl": "begin waarde",
+        "en": "Start value",
+        "nl": "Beginwaarde",
         "de": "Startwert",
-        "no": "startverdi"
+        "no": "Startverdi"
       }
     },
     {
       "name": "variable",
       "type": "autocomplete",
       "placeholder": {
-        "en": "variable",
-        "nl": "variabele",
+        "en": "Variable",
+        "nl": "Variabele",
         "de": "Variable",
         "no": "variabel"
       }

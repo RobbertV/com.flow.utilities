@@ -190,5 +190,8 @@
   },
   "2.0.1": {
     "en": "OPT: Adjust flowcard descriptions"
+  },
+  "2.0.2": {
+    "en": "OPT: Migrate variable and token storage key from 'string' to 'text' with backwards compatibility & FIX: Add input validation, error handling, and robust data normalization"
   }
 }

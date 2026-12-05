@@ -3,7 +3,7 @@
 const Homey = require('homey');
 const flowActions = require('./lib/flows/actions');
 const flowTriggers = require('./lib/flows/triggers');
-const { calculateDuration, calculateComparison, formatToken, calculationType, convertNumber, convertText } = require('./lib/helpers');
+const { calculateDuration, calculateComparison, formatToken, calculationType, convertNumber, convertText, normalizeSettings, toFiniteNumber } = require('./lib/helpers');
 
 const _settingsKey = `${Homey.manifest.id}.settings`;
 
@@ -71,7 +71,13 @@ class App extends Homey.App {
 
         if (settingsInitialized) {
             this.log('[initSettings] - Found settings key', _settingsKey);
-            this.appSettings = this.homey.settings.get(_settingsKey);
+            let storedSettings = null;
+            try {
+                storedSettings = this.homey.settings.get(_settingsKey);
+            } catch (err) {
+                this.error('[initSettings] - Stored settings could not be read, falling back to defaults', err);
+            }
+            this.appSettings = normalizeSettings(storedSettings);
 
             // Temporary fix for remmoval of ZONE functions
             if (this.appSettings?.ZONES) {
@@ -113,13 +119,13 @@ class App extends Homey.App {
     async updateSettings(settings, update = false) {
         try {
             this.log('[updateSettings] - New settings:', settings);
-            const oldSettings = this.appSettings;
-            this.appSettings = settings;
+            const oldSettings = normalizeSettings(this.appSettings);
+            this.appSettings = normalizeSettings(settings);
 
             await this.homey.settings.set(_settingsKey, this.appSettings);
 
             if (update) {
-                await this.setTokens(settings.VARIABLES, oldSettings.VARIABLES);
+                await this.setTokens(this.appSettings.VARIABLES, oldSettings.VARIABLES);
             }
         } catch (err) {
             this.error('[updateSettings]', err);
@@ -274,18 +280,20 @@ class App extends Homey.App {
             comparison: null
         };
         const options = { ...defaultOptions, ...paramOptions };
-        const { dateStart, comparison } = options;
+        const { dateStart } = options;
+        const comparison = options.comparison === null ? null : toFiniteNumber(options.comparison, 'value');
         const date = dateStart ? new Date() : dateStart;
         const newSettings = this.appSettings.COMPARISONS.filter((setting) => setting.token !== token);
         const existing_comparison = this.appSettings.COMPARISONS.find((x) => x.token === token);
 
         await this.updateSettings({
             ...this.appSettings,
-            COMPARISONS: [...newSettings, { ...existing_comparison, token, ...(date && { date }), ...(comparison && { comparison }) }]
+            COMPARISONS: [...newSettings, { ...existing_comparison, token, ...(date && { date }), ...(comparison !== null && { comparison }) }]
         });
     }
 
     async action_END(token, src, value = null) {
+        if (value !== null) value = toFiniteNumber(value, 'value');
         this.homey.app.log('[action_END] -', token);
         const existing_comparison = this.appSettings.COMPARISONS.find((x) => x.token === token);
 
@@ -298,7 +306,7 @@ class App extends Homey.App {
         const existingDate = typeof existing_comparison.date === 'string' ? new Date(existing_comparison.date) : existing_comparison.date;
         const duration = date ? calculateDuration(existingDate, date, false, this.homey.__, this.homey.app.log) : null;
         const durationInSeconds = date ? calculateDuration(existingDate, date, true, this.homey.__, this.homey.app.log) : null;
-        const comparison = value ? calculateComparison(existing_comparison.comparison, value) : null;
+        const comparison = value !== null ? calculateComparison(existing_comparison.comparison, value) : null;
 
         const totals = this.appSettings.TOTALS.filter((total) => total.token !== token);
 
@@ -324,7 +332,7 @@ class App extends Homey.App {
     }
 
     async action_SET_CURRENCY(token, number, currency) {
-        const setLocalCurrency = number.toLocaleString(this.homey.__('helpers.locale'), { style: 'currency', currency: currency });
+        const setLocalCurrency = toFiniteNumber(number, 'number').toLocaleString(this.homey.__('helpers.locale'), { style: 'currency', currency: currency });
         this.homey.app.log('[action_SET_CURRENCY] - args', token, number, currency, setLocalCurrency);
 
         await this.updateTotals(token, { currency: setLocalCurrency });
@@ -360,7 +368,7 @@ class App extends Homey.App {
     }
 
     async action_REPLACE_STRING(token, stringContains, replacementString, inputString) {
-        if (typeof stringContains === 'string' && typeof replacementString === 'string' && typeof inputString === 'string') {
+        if (typeof stringContains === 'string' && stringContains !== '' && typeof replacementString === 'string' && typeof inputString === 'string') {
             const result = inputString.replaceAll(stringContains, replacementString);
             this.homey.app.log('[action_REPLACE_STRING] - args', token, result);
 
@@ -372,7 +380,7 @@ class App extends Homey.App {
                 this.error('[action_REPLACE_STRING]', error);
             }
         } else {
-            this.error('Input format not string type');
+            throw new Error('Invalid input: expected text values');
         }
     }
 
@@ -388,7 +396,8 @@ class App extends Homey.App {
                 };
             });
 
-            return variables.filter((item) => item.name.toLowerCase().includes(query.toLowerCase()));
+            const search = typeof query === 'string' ? query.toLowerCase() : '';
+            return variables.filter((item) => item.name.toLowerCase().includes(search));
         });
     }
 }

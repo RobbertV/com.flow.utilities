@@ -27,10 +27,15 @@ function initializeSettings(err, data) {
         return;
     }
 
-    document.getElementById('variables_overview').innerHTML = variableMapper(data['VARIABLES']);
+    const variables = sanitizeVariables(data['VARIABLES']);
+    document.getElementById('variables_overview').innerHTML = variableMapper(variables);
 
-    window.VARIABLES = data['VARIABLES'];
-    settingsStore = data;
+    window.VARIABLES = variables;
+    settingsStore = {
+        VARIABLES: variables,
+        COMPARISONS: Array.isArray(data['COMPARISONS']) ? data['COMPARISONS'] : [],
+        TOTALS: Array.isArray(data['TOTALS']) ? data['TOTALS'] : []
+    };
 
     init();
     initClear();
@@ -134,6 +139,12 @@ function saveSettings(settings, notification) {
             document.getElementById('set_variable').value = '';
         }
     });
+}
+
+function sanitizeVariables(variables) {
+    if (!Array.isArray(variables)) return [];
+    const names = variables.filter((v) => typeof v === 'string').map((v) => v.trim()).filter((v) => v.length);
+    return [...new Set(names)];
 }
 
 function capitalize(value) {

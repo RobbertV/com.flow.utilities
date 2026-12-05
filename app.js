@@ -237,8 +237,25 @@ class App extends Homey.App {
             const id = formatToken(title);
             const fallbackValue = src.type === 'string' ? '' : 0;
 
+            // Formatted text was previously stored under the 'string' key
+            let stored = existingVariableData?.[src.name];
+            if (stored === undefined && src.name === 'text') {
+                stored = existingVariableData?.string;
+            }
+
+            // Coerce stored values to the token type; settings may contain values of the wrong type
+            let value = fallbackValue;
+            if (src.type === 'number') {
+                const number = Number(stored);
+                if (stored !== undefined && stored !== null && stored !== '' && Number.isFinite(number)) {
+                    value = number;
+                }
+            } else if (stored !== undefined && stored !== null) {
+                value = String(stored);
+            }
+
             if (!this.TOKENS[id]) {
-                this.createToken(tokenID, { src: src.name, type: src.type, value: (existingVariableData && existingVariableData[src.name]) || fallbackValue });
+                this.createToken(tokenID, { src: src.name, type: src.type, value });
             }
         });
     }
@@ -337,7 +354,7 @@ class App extends Homey.App {
         const result = convertText(type, text);
         this.homey.app.log('[action_CONVERT_TEXT] - args', token, type, text);
 
-        await this.updateTotals(token, { string: result });
+        await this.updateTotals(token, { text: result });
 
         await this.createToken(token, { src: 'text', value: result });
     }

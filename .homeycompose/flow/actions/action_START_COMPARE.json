@@ -4,19 +4,34 @@
     "en": "Set start value for comparison",
     "nl": "Zet beginwaarde voor vergelijking",
     "de": "Startwert für den Vergleich festlegen",
-    "no": "Sett startverdi for sammenligning"
+    "no": "Sett startverdi for sammenligning",
+    "sv": "Sätt startvärde för jämförelse",
+    "da": "Sæt startværdi for sammenligning",
+    "es": "Establecer valor inicial para la comparación",
+    "fr": "Définir la valeur de départ pour la comparaison",
+    "it": "Imposta valore iniziale per il confronto"
   },
   "titleFormatted": {
     "en": "Start comparison with [[value]] for [[variable]]",
     "nl": "Start vergelijking met [[value]] voor [[variable]]",
     "de": "Start Vergleich mit [[value]] für [[variable]]",
-    "no": "Start sammenligning med [[value]] for [[variable]]"
+    "no": "Start sammenligning med [[value]] for [[variable]]",
+    "sv": "Starta jämförelse med [[value]] för [[variable]]",
+    "da": "Start sammenligning med [[value]] for [[variable]]",
+    "es": "Iniciar comparación con [[value]] para [[variable]]",
+    "fr": "Démarrer la comparaison avec [[value]] pour [[variable]]",
+    "it": "Avvia confronto con [[value]] per [[variable]]"
   },
   "hint": {
     "en": "Set the start value for the comparison in the end card.",
     "nl": "Zet de beginwaarde, voor de vergelijking in de eindkaart.",
     "de": "Speichere den Startwert für den Vergleich in der Endwertkarte.",
-    "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet."
+    "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet.",
+    "sv": "Sätter startvärdet för jämförelsen i slutkortet.",
+    "da": "Sætter startværdien for sammenligningen i slutkortet.",
+    "es": "Establece el valor inicial para la comparación en la tarjeta final.",
+    "fr": "Définit la valeur de départ pour la comparaison dans la carte de fin.",
+    "it": "Imposta il valore iniziale per il confronto nella scheda finale."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Start value",
         "nl": "Beginwaarde",
         "de": "Startwert",
-        "no": "Startverdi"
+        "no": "Startverdi",
+        "sv": "Startvärde",
+        "da": "Startværdi",
+        "es": "Valor inicial",
+        "fr": "Valeur de départ",
+        "it": "Valore iniziale"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Variable",
         "nl": "Variabele",
         "de": "Variable",
-        "no": "Variabel"
+        "no": "Variabel",
+        "sv": "Variabel",
+        "da": "Variabel",
+        "es": "Variable",
+        "fr": "Variable",
+        "it": "Variabile"
       }
     }
   ]

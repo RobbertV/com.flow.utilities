@@ -1,19 +1,19 @@
 {
   "settings": {
-    "intro": "For every added variable 8 tags will be made: <ul><li>{variable} duration</li><li>{variable} duration in seconds</li><li>{variable} difference</li><li>{variable} currency</li><li>{variable} calculation</li><li>{variable} decimals</li><li>{variable} text</li><li>{variable} replaced text</li></ul> These will be filled by the different flow cards and after that can be used inside flows.",
-    "variables": "Variables",
-    "set_variable": "Create variable",
-    "add": "Add",
-    "clear": "Remove all",
-    "delete-confirm": "Are you sure to execute this action?",
-    "delete-confirm-single": "Are you sure to execute this action? Delete '__var__'",
-    "loading": "Loading...",
-    "saved": "Saved",
-    "removed": "Removed",
-    "cleared": "Cleared & saved",
+    "intro": "For hver variabel som legges til, opprettes 8 tagger: <ul><li>{variabel} varighet</li><li>{variabel} varighet i sekunder</li><li>{variabel} forskjell</li><li>{variabel} valuta</li><li>{variabel} kalkulering</li><li>{variabel} desimaler</li><li>{variabel} formatert tekst</li><li>{variabel} erstattet tekst</li></ul> Disse fylles av de ulike flowkortene og kan deretter brukes i flows.",
+    "variables": "Variabler",
+    "set_variable": "Opprett variabel",
+    "add": "Legg til",
+    "clear": "Fjern alle",
+    "delete-confirm": "Er du sikker på at du vil utføre denne handlingen?",
+    "delete-confirm-single": "Er du sikker på at du vil slette '__var__'?",
+    "loading": "Laster...",
+    "saved": "Lagret",
+    "removed": "Fjernet",
+    "cleared": "Tømt og lagret",
     "errors": {
-      "empty": "Empty variable name",
-      "duplicate": "Variable name already exists"
+      "empty": "Tomt variabelnavn",
+      "duplicate": "Variabelnavnet finnes allerede"
     }
   },
   "helpers": {
@@ -34,6 +34,22 @@
     "decimals": "desimaler",
     "text": "formatert tekst",
     "replacementString": "erstattet tekst",
-    "all": "-Alle varabler-"
+    "all": "-Alle varabler-",
+    "noData": "Ingen data ennå..."
+  },
+  "errors": {
+    "invalidVariable": "Ugyldig variabel: velg en variabel fra listen",
+    "invalidNumber": "Ugyldig inndata for __label__: forventet et tall",
+    "notFinite": "Resultatet av beregningen er ikke et gyldig tall (for eksempel deling på null)",
+    "invalidText": "Ugyldig inndata: forventet tekst",
+    "emptySearch": "Teksten det skal søkes etter kan ikke være tom",
+    "noStart": "Ingenting er startet for __variable__: kjør startkortet først",
+    "invalidSettings": "Ugyldige innstillinger: forventet et objekt",
+    "labels": {
+      "value": "verdi",
+      "number": "tall",
+      "firstNumber": "første tall",
+      "secondNumber": "andre tall"
+    }
   }
 }

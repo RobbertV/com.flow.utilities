@@ -4,19 +4,34 @@
     "en": "Calculate 2 values",
     "nl": "Bereken 2 waardes",
     "de": "Berechne 2 Werte",
-    "no": "Kalkuler 2 verdier"
+    "no": "Kalkuler 2 verdier",
+    "sv": "Beräkna 2 värden",
+    "da": "Beregn 2 værdier",
+    "es": "Calcular 2 valores",
+    "fr": "Calculer 2 valeurs",
+    "it": "Calcola 2 valori"
   },
   "titleFormatted": {
     "en": "Set [[variable]] to [[value1]] [[calctype]] [[value2]]",
     "nl": "Zet [[variable]] naar [[value1]] [[calctype]] [[value2]]",
     "de": "[[variable]] auf [[value1]] [[calctype]] [[value2]] setzen",
-    "no": "Sett [[variable]] til [[value1]] [[calctype]] [[value2]]"
+    "no": "Sett [[variable]] til [[value1]] [[calctype]] [[value2]]",
+    "sv": "Sätt [[variable]] till [[value1]] [[calctype]] [[value2]]",
+    "da": "Sæt [[variable]] til [[value1]] [[calctype]] [[value2]]",
+    "es": "Establecer [[variable]] en [[value1]] [[calctype]] [[value2]]",
+    "fr": "Définir [[variable]] sur [[value1]] [[calctype]] [[value2]]",
+    "it": "Imposta [[variable]] su [[value1]] [[calctype]] [[value2]]"
   },
   "hint": {
     "en": "For example use the difference of energy device and multiply with kWh price. Store the result in \"{variable} calculation\".",
     "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met stroomprijs per kWh. Sla het resultaat op in \"{variable} berekening\".",
     "de": "Verwende z.B. die Differenz eines Energiegeräts und multiplizieren diese mit den Stromkosten pro kWh. Speichere das Ergebnis in \"{variable} Berechnung\".",
-    "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Utfallet blir lagret i \"{variable} kalkulering\"."
+    "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Utfallet blir lagret i \"{variable} kalkulering\".",
+    "sv": "Använd till exempel skillnaden från en energienhet och multiplicera med kWh-priset. Resultatet sparas i \"{variable} calculation\".",
+    "da": "Brug for eksempel forskellen fra en energienhed og gang med kWh-prisen. Resultatet gemmes i \"{variable} calculation\".",
+    "es": "Por ejemplo, usa la diferencia de un dispositivo de energía y multiplícala por el precio del kWh. El resultado se guarda en \"{variable} calculation\".",
+    "fr": "Par exemple, utilisez la différence d'un appareil d'énergie et multipliez-la par le prix du kWh. Le résultat est enregistré dans \"{variable} calculation\".",
+    "it": "Ad esempio, usa la differenza di un dispositivo energetico e moltiplicala per il prezzo del kWh. Il risultato viene salvato in \"{variable} calculation\"."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Number 1",
         "nl": "Getal 1",
         "de": "Zahl 1",
-        "no": "Nummer 1"
+        "no": "Nummer 1",
+        "sv": "Tal 1",
+        "da": "Tal 1",
+        "es": "Número 1",
+        "fr": "Nombre 1",
+        "it": "Numero 1"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Operator",
         "nl": "Operator",
         "de": "Berechnungsart",
-        "no": "Kalkulering"
+        "no": "Kalkulering",
+        "sv": "Operator",
+        "da": "Operator",
+        "es": "Operador",
+        "fr": "Opérateur",
+        "it": "Operatore"
       },
       "values": [
         {
@@ -72,7 +97,12 @@
         "en": "Number 2",
         "nl": "Getal 2",
         "de": "Zahl 2",
-        "no": "Nummer 2"
+        "no": "Nummer 2",
+        "sv": "Tal 2",
+        "da": "Tal 2",
+        "es": "Número 2",
+        "fr": "Nombre 2",
+        "it": "Numero 2"
       }
     },
     {
@@ -82,7 +112,12 @@
         "en": "Variable calculation",
         "nl": "Variabele berekening",
         "de": "Variable Berechnung",
-        "no": "Variabel kalkulering"
+        "no": "Variabel kalkulering",
+        "sv": "Variabel för beräkning",
+        "da": "Variabel for beregning",
+        "es": "Variable de cálculo",
+        "fr": "Variable de calcul",
+        "it": "Variabile di calcolo"
       }
     }
   ]

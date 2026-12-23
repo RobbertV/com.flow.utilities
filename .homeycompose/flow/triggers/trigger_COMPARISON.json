@@ -4,13 +4,23 @@
     "en": "Comparison is made",
     "nl": "Vergelijking is berekend",
     "de": "Vergleich wurde durchgeführt",
-    "no": "Sammenligning blir gjort"
+    "no": "Sammenligning blir gjort",
+    "sv": "Jämförelse har gjorts",
+    "da": "Sammenligning er foretaget",
+    "es": "Se ha realizado una comparación",
+    "fr": "Une comparaison a été effectuée",
+    "it": "È stato effettuato un confronto"
   },
   "titleFormatted": {
     "en": "Comparison is made for [[variable]]",
     "nl": "Vergelijking is berekend voor [[variable]]",
     "de": "Vergleich wird berechnet für [[variable]]",
-    "no": "Sammenligning blir gjort for [[variable]]"
+    "no": "Sammenligning blir gjort for [[variable]]",
+    "sv": "Jämförelse har gjorts för [[variable]]",
+    "da": "Sammenligning er foretaget for [[variable]]",
+    "es": "Se ha realizado una comparación para [[variable]]",
+    "fr": "Une comparaison a été effectuée pour [[variable]]",
+    "it": "È stato effettuato un confronto per [[variable]]"
   },
   "tokens": [
     {
@@ -20,7 +30,12 @@
         "en": "variable",
         "nl": "variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "variabel",
+        "sv": "variabel",
+        "da": "variabel",
+        "es": "variable",
+        "fr": "variable",
+        "it": "variabile"
       }
     },
     {
@@ -30,7 +45,12 @@
         "en": "Comparison",
         "nl": "Vergelijking",
         "de": "Vergleich",
-        "no": "Sammenligning"
+        "no": "Sammenligning",
+        "sv": "Jämförelse",
+        "da": "Sammenligning",
+        "es": "Comparación",
+        "fr": "Comparaison",
+        "it": "Confronto"
       }
     }
   ],
@@ -42,7 +62,12 @@
         "en": "variable",
         "nl": "variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "variabel",
+        "sv": "variabel",
+        "da": "variabel",
+        "es": "variable",
+        "fr": "variable",
+        "it": "variabile"
       }
     }
   ]

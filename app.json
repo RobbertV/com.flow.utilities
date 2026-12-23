@@ -13,13 +13,23 @@
     "en": "Flow Utilities",
     "nl": "Flow Utilities",
     "de": "Flow Utilities",
-    "no": "Flow Utilities"
+    "no": "Flow Utilities",
+    "sv": "Flow Utilities",
+    "da": "Flow Utilities",
+    "es": "Flow Utilities",
+    "fr": "Flow Utilities",
+    "it": "Flow Utilities"
   },
   "description": {
-    "en": "Get more out of data for in flows",
+    "en": "Get more out of your data in flows",
     "nl": "Haal meer uit data voor in flows",
     "de": "Holen Sie mehr aus Flow Daten heraus",
-    "no": "Get more out of data for in flows"
+    "no": "Få mer ut av dataene dine i flows",
+    "sv": "Få ut mer av dina data i Flows",
+    "da": "Få mere ud af dine data i Flows",
+    "es": "Saca más partido a tus datos en los Flows",
+    "fr": "Tirez davantage de vos données dans les Flows",
+    "it": "Ottieni di più dai tuoi dati nei Flow"
   },
   "tags": {
     "en": [
@@ -105,13 +115,23 @@
           "en": "Comparison is made",
           "nl": "Vergelijking is berekend",
           "de": "Vergleich wurde durchgeführt",
-          "no": "Sammenligning blir gjort"
+          "no": "Sammenligning blir gjort",
+          "sv": "Jämförelse har gjorts",
+          "da": "Sammenligning er foretaget",
+          "es": "Se ha realizado una comparación",
+          "fr": "Une comparaison a été effectuée",
+          "it": "È stato effettuato un confronto"
         },
         "titleFormatted": {
           "en": "Comparison is made for [[variable]]",
           "nl": "Vergelijking is berekend voor [[variable]]",
           "de": "Vergleich wird berechnet für [[variable]]",
-          "no": "Sammenligning blir gjort for [[variable]]"
+          "no": "Sammenligning blir gjort for [[variable]]",
+          "sv": "Jämförelse har gjorts för [[variable]]",
+          "da": "Sammenligning er foretaget for [[variable]]",
+          "es": "Se ha realizado una comparación para [[variable]]",
+          "fr": "Une comparaison a été effectuée pour [[variable]]",
+          "it": "È stato effettuato un confronto per [[variable]]"
         },
         "tokens": [
           {
@@ -121,7 +141,12 @@
               "en": "variable",
               "nl": "variabele",
               "de": "Variable",
-              "no": "variabel"
+              "no": "variabel",
+              "sv": "variabel",
+              "da": "variabel",
+              "es": "variable",
+              "fr": "variable",
+              "it": "variabile"
             }
           },
           {
@@ -131,7 +156,12 @@
               "en": "Comparison",
               "nl": "Vergelijking",
               "de": "Vergleich",
-              "no": "Sammenligning"
+              "no": "Sammenligning",
+              "sv": "Jämförelse",
+              "da": "Sammenligning",
+              "es": "Comparación",
+              "fr": "Comparaison",
+              "it": "Confronto"
             }
           }
         ],
@@ -143,7 +173,12 @@
               "en": "variable",
               "nl": "variabele",
               "de": "Variable",
-              "no": "variabel"
+              "no": "variabel",
+              "sv": "variabel",
+              "da": "variabel",
+              "es": "variable",
+              "fr": "variable",
+              "it": "variabile"
             }
           }
         ]
@@ -154,13 +189,23 @@
           "en": "Duration is set",
           "nl": "Looptijd is berekend",
           "de": "Laufzeit wird berechnet",
-          "no": "Varighet er innstilt"
+          "no": "Varighet er innstilt",
+          "sv": "Varaktighet har beräknats",
+          "da": "Varighed er beregnet",
+          "es": "Se ha calculado la duración",
+          "fr": "La durée a été calculée",
+          "it": "La durata è stata calcolata"
         },
         "titleFormatted": {
           "en": "Duration is set for [[variable]]",
           "nl": "Looptijd is berekend voor [[variable]]",
           "de": "Laufzeit wird berechnet für [[variable]]",
-          "no": "Varighet er innstilt for [[variable]]"
+          "no": "Varighet er innstilt for [[variable]]",
+          "sv": "Varaktighet har beräknats för [[variable]]",
+          "da": "Varighed er beregnet for [[variable]]",
+          "es": "Se ha calculado la duración para [[variable]]",
+          "fr": "La durée a été calculée pour [[variable]]",
+          "it": "La durata è stata calcolata per [[variable]]"
         },
         "tokens": [
           {
@@ -170,7 +215,12 @@
               "en": "variable",
               "nl": "variabele",
               "de": "Variable",
-              "no": "variabel"
+              "no": "variabel",
+              "sv": "variabel",
+              "da": "variabel",
+              "es": "variable",
+              "fr": "variable",
+              "it": "variabile"
             }
           },
           {
@@ -180,7 +230,12 @@
               "en": "Duration",
               "nl": "Looptijd",
               "de": "Laufzeit",
-              "no": "Varighet"
+              "no": "Varighet",
+              "sv": "Varaktighet",
+              "da": "Varighed",
+              "es": "Duración",
+              "fr": "Durée",
+              "it": "Durata"
             }
           },
           {
@@ -190,7 +245,12 @@
               "en": "Duration in seconds",
               "nl": "Looptijd in seconden",
               "de": "Laufzeit in Sekunde",
-              "no": "Varighet i sekunder"
+              "no": "Varighet i sekunder",
+              "sv": "Varaktighet i sekunder",
+              "da": "Varighed i sekunder",
+              "es": "Duración en segundos",
+              "fr": "Durée en secondes",
+              "it": "Durata in secondi"
             }
           }
         ],
@@ -202,7 +262,12 @@
               "en": "variable",
               "nl": "variabele",
               "de": "Variable",
-              "no": "variabel"
+              "no": "variabel",
+              "sv": "variabel",
+              "da": "variabel",
+              "es": "variable",
+              "fr": "variable",
+              "it": "variabile"
             }
           }
         ]
@@ -215,19 +280,34 @@
           "en": "Calculate 2 values",
           "nl": "Bereken 2 waardes",
           "de": "Berechne 2 Werte",
-          "no": "Kalkuler 2 verdier"
+          "no": "Kalkuler 2 verdier",
+          "sv": "Beräkna 2 värden",
+          "da": "Beregn 2 værdier",
+          "es": "Calcular 2 valores",
+          "fr": "Calculer 2 valeurs",
+          "it": "Calcola 2 valori"
         },
         "titleFormatted": {
           "en": "Set [[variable]] to [[value1]] [[calctype]] [[value2]]",
           "nl": "Zet [[variable]] naar [[value1]] [[calctype]] [[value2]]",
           "de": "[[variable]] auf [[value1]] [[calctype]] [[value2]] setzen",
-          "no": "Sett [[variable]] til [[value1]] [[calctype]] [[value2]]"
+          "no": "Sett [[variable]] til [[value1]] [[calctype]] [[value2]]",
+          "sv": "Sätt [[variable]] till [[value1]] [[calctype]] [[value2]]",
+          "da": "Sæt [[variable]] til [[value1]] [[calctype]] [[value2]]",
+          "es": "Establecer [[variable]] en [[value1]] [[calctype]] [[value2]]",
+          "fr": "Définir [[variable]] sur [[value1]] [[calctype]] [[value2]]",
+          "it": "Imposta [[variable]] su [[value1]] [[calctype]] [[value2]]"
         },
         "hint": {
           "en": "For example use the difference of energy device and multiply with kWh price. Store the result in \"{variable} calculation\".",
           "nl": "Bijv. gebruik het verschil van een energie apparaat en vermenigvuldig met stroomprijs per kWh. Sla het resultaat op in \"{variable} berekening\".",
           "de": "Verwende z.B. die Differenz eines Energiegeräts und multiplizieren diese mit den Stromkosten pro kWh. Speichere das Ergebnis in \"{variable} Berechnung\".",
-          "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Utfallet blir lagret i \"{variable} kalkulering\"."
+          "no": "For eksempel bruk forskjellen til en energienhet og multipliser med kWh pris. Utfallet blir lagret i \"{variable} kalkulering\".",
+          "sv": "Använd till exempel skillnaden från en energienhet och multiplicera med kWh-priset. Resultatet sparas i \"{variable} calculation\".",
+          "da": "Brug for eksempel forskellen fra en energienhed og gang med kWh-prisen. Resultatet gemmes i \"{variable} calculation\".",
+          "es": "Por ejemplo, usa la diferencia de un dispositivo de energía y multiplícala por el precio del kWh. El resultado se guarda en \"{variable} calculation\".",
+          "fr": "Par exemple, utilisez la différence d'un appareil d'énergie et multipliez-la par le prix du kWh. Le résultat est enregistré dans \"{variable} calculation\".",
+          "it": "Ad esempio, usa la differenza di un dispositivo energetico e moltiplicala per il prezzo del kWh. Il risultato viene salvato in \"{variable} calculation\"."
         },
         "args": [
           {
@@ -237,7 +317,12 @@
               "en": "Number 1",
               "nl": "Getal 1",
               "de": "Zahl 1",
-              "no": "Nummer 1"
+              "no": "Nummer 1",
+              "sv": "Tal 1",
+              "da": "Tal 1",
+              "es": "Número 1",
+              "fr": "Nombre 1",
+              "it": "Numero 1"
             }
           },
           {
@@ -247,7 +332,12 @@
               "en": "Operator",
               "nl": "Operator",
               "de": "Berechnungsart",
-              "no": "Kalkulering"
+              "no": "Kalkulering",
+              "sv": "Operator",
+              "da": "Operator",
+              "es": "Operador",
+              "fr": "Opérateur",
+              "it": "Operatore"
             },
             "values": [
               {
@@ -283,7 +373,12 @@
               "en": "Number 2",
               "nl": "Getal 2",
               "de": "Zahl 2",
-              "no": "Nummer 2"
+              "no": "Nummer 2",
+              "sv": "Tal 2",
+              "da": "Tal 2",
+              "es": "Número 2",
+              "fr": "Nombre 2",
+              "it": "Numero 2"
             }
           },
           {
@@ -293,7 +388,12 @@
               "en": "Variable calculation",
               "nl": "Variabele berekening",
               "de": "Variable Berechnung",
-              "no": "Variabel kalkulering"
+              "no": "Variabel kalkulering",
+              "sv": "Variabel för beräkning",
+              "da": "Variabel for beregning",
+              "es": "Variable de cálculo",
+              "fr": "Variable de calcul",
+              "it": "Variabile di calcolo"
             }
           }
         ]
@@ -304,19 +404,34 @@
           "en": "Convert number to number with decimals",
           "nl": "Converteer getal naar getal met decimalen",
           "de": "Konvertiere Zahl in Zahl mit Dezimalstellen",
-          "no": "Konverter nummer til nummer med desimaler"
+          "no": "Konverter nummer til nummer med desimaler",
+          "sv": "Konvertera tal till tal med decimaler",
+          "da": "Konverter tal til tal med decimaler",
+          "es": "Convertir número en número con decimales",
+          "fr": "Convertir un nombre en nombre avec décimales",
+          "it": "Converti numero in numero con decimali"
         },
         "titleFormatted": {
           "en": "Set [[variable]] to [[number]] with [[decimals]] decimals",
           "nl": "Zet [[variable]] naar [[number]] met [[decimals]] decimalen",
           "de": "[[variable]] auf [[number]] mit [[decimals]] Dezimalstellen setzen",
-          "no": "Sett [[variable]] til [[number]] med [[decimals]] desimaler"
+          "no": "Sett [[variable]] til [[number]] med [[decimals]] desimaler",
+          "sv": "Sätt [[variable]] till [[number]] med [[decimals]] decimaler",
+          "da": "Sæt [[variable]] til [[number]] med [[decimals]] decimaler",
+          "es": "Establecer [[variable]] en [[number]] con [[decimals]] decimales",
+          "fr": "Définir [[variable]] sur [[number]] avec [[decimals]] décimales",
+          "it": "Imposta [[variable]] su [[number]] con [[decimals]] decimali"
         },
         "hint": {
           "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
           "nl": "Bijv. om een getal met 4 decimalen te converteren naar een getal met 2 decimalen. Sla het resultaat op in \"{variable} decimalen\".",
           "de": "Z.B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln. Speichere das Ergebnis in \"{variable} Dezimalstellen\".",
-          "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler. Utfallet blir lagret i \"{variable} desimaler\"."
+          "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler. Utfallet blir lagret i \"{variable} desimaler\".",
+          "sv": "Till exempel för att konvertera tal med 4 decimaler till ett tal med bara 2 decimaler. Resultatet sparas i \"{variable} decimals\".",
+          "da": "For eksempel til at konvertere tal med 4 decimaler til et tal med kun 2 decimaler. Resultatet gemmes i \"{variable} decimals\".",
+          "es": "Por ejemplo, para convertir números con 4 decimales en un número con solo 2 decimales. El resultado se guarda en \"{variable} decimals\".",
+          "fr": "Par exemple, pour convertir des nombres à 4 décimales en un nombre à seulement 2 décimales. Le résultat est enregistré dans \"{variable} decimals\".",
+          "it": "Ad esempio, per convertire numeri con 4 decimali in un numero con solo 2 decimali. Il risultato viene salvato in \"{variable} decimals\"."
         },
         "args": [
           {
@@ -326,7 +441,12 @@
               "en": "Number",
               "nl": "Getal",
               "de": "Zahl",
-              "no": "Nummer"
+              "no": "Nummer",
+              "sv": "Tal",
+              "da": "Tal",
+              "es": "Número",
+              "fr": "Nombre",
+              "it": "Numero"
             }
           },
           {
@@ -336,7 +456,12 @@
               "en": "Decimals",
               "nl": "Decimalen",
               "de": "Dezimalstellen",
-              "no": "Desimaler"
+              "no": "Desimaler",
+              "sv": "Decimaler",
+              "da": "Decimaler",
+              "es": "Decimales",
+              "fr": "Décimales",
+              "it": "Decimali"
             }
           },
           {
@@ -346,7 +471,12 @@
               "en": "Variable decimals",
               "nl": "Variabele decimalen",
               "de": "Variable Dezimalstellen",
-              "no": "Variabel desimaler"
+              "no": "Variabel desimaler",
+              "sv": "Variabel för decimaler",
+              "da": "Variabel for decimaler",
+              "es": "Variable de decimales",
+              "fr": "Variable de décimales",
+              "it": "Variabile dei decimali"
             }
           }
         ]
@@ -357,19 +487,34 @@
           "en": "Transform text",
           "nl": "Tekst transformeren",
           "de": "Text transformieren",
-          "no": "Transformere tekst"
+          "no": "Transformere tekst",
+          "sv": "Omvandla text",
+          "da": "Omform tekst",
+          "es": "Transformar texto",
+          "fr": "Transformer le texte",
+          "it": "Trasforma testo"
         },
         "titleFormatted": {
           "en": "Set [[variable]] to [[text]] with [[type]]",
           "nl": "Zet [[variable]] naar [[text]] met [[type]]",
           "de": "Setze [[variable]] als [[text]] mit [[type]]",
-          "no": "Sett [[variable]] til [[text]] med [[type]]"
+          "no": "Sett [[variable]] til [[text]] med [[type]]",
+          "sv": "Sätt [[variable]] till [[text]] med [[type]]",
+          "da": "Sæt [[variable]] til [[text]] med [[type]]",
+          "es": "Establecer [[variable]] en [[text]] con [[type]]",
+          "fr": "Définir [[variable]] sur [[text]] avec [[type]]",
+          "it": "Imposta [[variable]] su [[text]] con [[type]]"
         },
         "hint": {
           "en": "Standardise capitalisation and store the result in \"{variable} formatted text\".",
           "nl": "Uniformeer hoofdlettergebruik en sla het resultaat op in \"{variable} geformatteerde tekst\".",
           "de": "Vereinheitliche die Großschreibung und speichere das Ergebnis in \"{variable} formatierter Text\".",
-          "no": "Uniformer bruken av store bokstaver. Utfallet blir lagret i \"{variable} formatert tekst\"."
+          "no": "Uniformer bruken av store bokstaver. Utfallet blir lagret i \"{variable} formatert tekst\".",
+          "sv": "Gör versaler och gemener enhetliga och spara resultatet i \"{variable} formaterad text\".",
+          "da": "Ensret brugen af store og små bogstaver og gem resultatet i \"{variable} formateret tekst\".",
+          "es": "Unifica el uso de mayúsculas y guarda el resultado en \"{variable} formatted text\".",
+          "fr": "Uniformise les majuscules et enregistre le résultat dans \"{variable} formatted text\".",
+          "it": "Uniforma le maiuscole e salva il risultato in \"{variable} formatted text\"."
         },
         "args": [
           {
@@ -379,7 +524,12 @@
               "en": "Text",
               "nl": "Tekst",
               "de": "Text",
-              "no": "Tekst"
+              "no": "Tekst",
+              "sv": "Text",
+              "da": "Tekst",
+              "es": "Texto",
+              "fr": "Texte",
+              "it": "Testo"
             }
           },
           {
@@ -389,7 +539,12 @@
               "en": "Capitalization",
               "nl": "Hoofdlettergebruik",
               "de": "Großschreibung",
-              "no": "Bruk av store bokstaver"
+              "no": "Bruk av store bokstaver",
+              "sv": "Versaler/gemener",
+              "da": "Store/små bogstaver",
+              "es": "Mayúsculas",
+              "fr": "Majuscules",
+              "it": "Maiuscole"
             },
             "values": [
               {
@@ -398,7 +553,12 @@
                   "en": "UPPERCASE",
                   "nl": "HOOFDLETTERS",
                   "de": "GROßBUCHSTABEN",
-                  "no": "STORE BOKSTAVER"
+                  "no": "STORE BOKSTAVER",
+                  "sv": "VERSALER",
+                  "da": "STORE BOGSTAVER",
+                  "es": "MAYÚSCULAS",
+                  "fr": "MAJUSCULES",
+                  "it": "MAIUSCOLO"
                 }
               },
               {
@@ -407,7 +567,12 @@
                   "en": "lowercase",
                   "nl": "kleine letters",
                   "de": "Kleinbuchstaben",
-                  "no": "små bokstaver"
+                  "no": "små bokstaver",
+                  "sv": "gemener",
+                  "da": "små bogstaver",
+                  "es": "minúsculas",
+                  "fr": "minuscules",
+                  "it": "minuscolo"
                 }
               },
               {
@@ -416,7 +581,12 @@
                   "en": "Capitalize first letter",
                   "nl": "Eerste letter hoofdletter",
                   "de": "Anfangsbuchstaben groß schreiben",
-                  "no": "Stor forbokstav"
+                  "no": "Stor forbokstav",
+                  "sv": "Stor första bokstav",
+                  "da": "Stort forbogstav",
+                  "es": "Primera letra en mayúscula",
+                  "fr": "Première lettre en majuscule",
+                  "it": "Prima lettera maiuscola"
                 }
               },
               {
@@ -425,7 +595,12 @@
                   "en": "Capitalize First Letter Every Word",
                   "nl": "Begin Elk Woord Met Hoofdletter",
                   "de": "Anfangsbuchstaben jedes Wortes groß schreiben",
-                  "no": "Stor forbokstav i hvert ord"
+                  "no": "Stor forbokstav i hvert ord",
+                  "sv": "Stor Första Bokstav I Varje Ord",
+                  "da": "Stort Forbogstav I Hvert Ord",
+                  "es": "Primera Letra De Cada Palabra En Mayúscula",
+                  "fr": "Première Lettre De Chaque Mot En Majuscule",
+                  "it": "Prima Lettera Di Ogni Parola Maiuscola"
                 }
               }
             ]
@@ -437,7 +612,12 @@
               "en": "Variable formatted text",
               "nl": "Variabele geformatteerde tekst",
               "de": "Variable formatierter Text",
-              "no": "Variabel formatert tekst"
+              "no": "Variabel formatert tekst",
+              "sv": "Variabel för formaterad text",
+              "da": "Variabel for formateret tekst",
+              "es": "Variable de texto formateado",
+              "fr": "Variable de texte formaté",
+              "it": "Variabile del testo formattato"
             }
           }
         ]
@@ -448,13 +628,23 @@
           "en": "Convert boolean to Yes/No flow tag",
           "nl": "Converteer boolean naar Ja/Nee flow tag",
           "de": "Boolean in Ja/Nein Flow-Tag umrechnen",
-          "no": "Konverter boolean til Ja/Nei flow tag"
+          "no": "Konverter boolean til Ja/Nei flow tag",
+          "sv": "Konvertera boolesk till Ja/Nej Flow-tagg",
+          "da": "Konverter boolean til Ja/Nej Flow-tag",
+          "es": "Convertir booleano en etiqueta de Flow Sí/No",
+          "fr": "Convertir un booléen en tag de Flow Oui/Non",
+          "it": "Converti booleano in tag Flow Sì/No"
         },
         "titleFormatted": {
           "en": "Convert [[booleanInput]] to yes/no flow tag",
           "nl": "Converteer [[booleanInput]] naar ja/nee flow tag",
           "de": "Konvertiere [[booleanInput]] in ja/nein Flow-Tag",
-          "no": "Konverter [[booleanInput]] til ja/nei flow tag"
+          "no": "Konverter [[booleanInput]] til ja/nei flow tag",
+          "sv": "Konvertera [[booleanInput]] till ja/nej Flow-tagg",
+          "da": "Konverter [[booleanInput]] til ja/nej Flow-tag",
+          "es": "Convertir [[booleanInput]] en etiqueta de Flow sí/no",
+          "fr": "Convertir [[booleanInput]] en tag de Flow oui/non",
+          "it": "Converti [[booleanInput]] in tag Flow sì/no"
         },
         "args": [
           {
@@ -464,7 +654,12 @@
               "en": "Yes/No",
               "nl": "Ja/Nee",
               "de": "Ja/Nein",
-              "no": "Ja/Nei"
+              "no": "Ja/Nei",
+              "sv": "Ja/Nej",
+              "da": "Ja/Nej",
+              "es": "Sí/No",
+              "fr": "Oui/Non",
+              "it": "Sì/No"
             },
             "values": [
               {
@@ -473,7 +668,12 @@
                   "en": "Yes",
                   "nl": "Ja",
                   "de": "Ja",
-                  "no": "Ja"
+                  "no": "Ja",
+                  "sv": "Ja",
+                  "da": "Ja",
+                  "es": "Sí",
+                  "fr": "Oui",
+                  "it": "Sì"
                 }
               },
               {
@@ -482,7 +682,12 @@
                   "en": "No",
                   "nl": "Nee",
                   "de": "Nein",
-                  "no": "Nei"
+                  "no": "Nei",
+                  "sv": "Nej",
+                  "da": "Nej",
+                  "es": "No",
+                  "fr": "Non",
+                  "it": "No"
                 }
               }
             ]
@@ -495,7 +700,12 @@
               "en": "Yes/No flow value",
               "nl": "Ja/Nee flowwaarde",
               "de": "Yes/No flow Wert",
-              "no": "Ja/Nei flow verdi"
+              "no": "Ja/Nei flow verdi",
+              "sv": "Ja/Nej Flow-värde",
+              "da": "Ja/Nej Flow-værdi",
+              "es": "Valor de Flow Sí/No",
+              "fr": "Valeur de Flow Oui/Non",
+              "it": "Valore Flow Sì/No"
             },
             "type": "boolean"
           }
@@ -507,19 +717,34 @@
           "en": "Convert number to currency flow tag",
           "nl": "Converteer getal naar valuta flow tag",
           "de": "Zahl in Währung Flow-Tag umrechnen",
-          "no": "Konverter nummer til valuta flow tag"
+          "no": "Konverter nummer til valuta flow tag",
+          "sv": "Konvertera tal till Flow-tagg i valuta",
+          "da": "Konverter tal til Flow-tag i valuta",
+          "es": "Convertir número en etiqueta de Flow de moneda",
+          "fr": "Convertir un nombre en tag de Flow monétaire",
+          "it": "Converti numero in tag Flow di valuta"
         },
         "titleFormatted": {
           "en": "Convert [[numberInput]] to [[currency]] notation",
           "nl": "Converteer [[numberInput]] naar [[currency]]-notatie",
           "de": "Konvertiere [[numberInput]] in [[currency]]",
-          "no": "Konverter [[numberInput]] til [[currency]] notering"
+          "no": "Konverter [[numberInput]] til [[currency]] notering",
+          "sv": "Konvertera [[numberInput]] till [[currency]]-format",
+          "da": "Konverter [[numberInput]] til [[currency]]-format",
+          "es": "Convertir [[numberInput]] a formato [[currency]]",
+          "fr": "Convertir [[numberInput]] au format [[currency]]",
+          "it": "Converti [[numberInput]] nel formato [[currency]]"
         },
         "hint": {
           "en": "Convert a number value to the selected currency notation.",
           "nl": "Converteer een getalswaarde naar de geselecteerde valutanotatie.",
           "de": "Konvertiere einen Zahlenwert in die ausgewählte Währungsnotation.",
-          "no": "Konverter en nummerverdi til valgt valutanotering."
+          "no": "Konverter en nummerverdi til valgt valutanotering.",
+          "sv": "Konverterar ett talvärde till valt valutaformat.",
+          "da": "Konverterer en talværdi til det valgte valutaformat.",
+          "es": "Convierte un valor numérico al formato de moneda seleccionado.",
+          "fr": "Convertit une valeur numérique au format monétaire sélectionné.",
+          "it": "Converte un valore numerico nel formato di valuta selezionato."
         },
         "args": [
           {
@@ -529,7 +754,12 @@
               "en": "Number",
               "nl": "Getal",
               "de": "Zahl",
-              "no": "Nummer"
+              "no": "Nummer",
+              "sv": "Tal",
+              "da": "Tal",
+              "es": "Número",
+              "fr": "Nombre",
+              "it": "Numero"
             }
           },
           {
@@ -539,7 +769,12 @@
               "en": "Currency",
               "nl": "Valuta",
               "de": "Währung",
-              "no": "Valuta"
+              "no": "Valuta",
+              "sv": "Valuta",
+              "da": "Valuta",
+              "es": "Moneda",
+              "fr": "Devise",
+              "it": "Valuta"
             },
             "values": [
               {
@@ -588,7 +823,12 @@
               "en": "Number in currency",
               "nl": "Getal in valuta",
               "de": "Zahl in Währung",
-              "no": "Nummer in valuta"
+              "no": "Nummer in valuta",
+              "sv": "Tal i valuta",
+              "da": "Tal i valuta",
+              "es": "Número en moneda",
+              "fr": "Nombre en devise",
+              "it": "Numero in valuta"
             },
             "type": "string",
             "example": "€ 0,00"
@@ -601,13 +841,23 @@
           "en": "Convert number to numeric flow tag with decimals",
           "nl": "Converteer getal naar numerieke flow tag met decimalen",
           "de": "Zahl in numerischen Flow-Tag mit Dezimalstellen umrechnen",
-          "no": "Konverter nummer til nummer flow tag med desimaler"
+          "no": "Konverter nummer til nummer flow tag med desimaler",
+          "sv": "Konvertera tal till numerisk Flow-tagg med decimaler",
+          "da": "Konverter tal til numerisk Flow-tag med decimaler",
+          "es": "Convertir número en etiqueta de Flow numérica con decimales",
+          "fr": "Convertir un nombre en tag de Flow numérique avec décimales",
+          "it": "Converti numero in tag Flow numerico con decimali"
         },
         "titleFormatted": {
           "en": "Convert [[numberInput]] to number flow tag with [[decimals]] decimals",
           "nl": "Converteer [[numberInput]] naar numerieke flow tag met [[decimals]] decimalen",
           "de": "Konvertiere [[numberInput]] in einen numerischen Flow-Tag mit [[decimals]] Dezimalstellen",
-          "no": "Konverter [[numberInput]] til nummer flow tag med [[decimals]] desimaler"
+          "no": "Konverter [[numberInput]] til nummer flow tag med [[decimals]] desimaler",
+          "sv": "Konvertera [[numberInput]] till numerisk Flow-tagg med [[decimals]] decimaler",
+          "da": "Konverter [[numberInput]] til numerisk Flow-tag med [[decimals]] decimaler",
+          "es": "Convertir [[numberInput]] en etiqueta de Flow numérica con [[decimals]] decimales",
+          "fr": "Convertir [[numberInput]] en tag de Flow numérique avec [[decimals]] décimales",
+          "it": "Converti [[numberInput]] in tag Flow numerico con [[decimals]] decimali"
         },
         "args": [
           {
@@ -617,7 +867,12 @@
               "en": "Number",
               "nl": "Getal",
               "de": "Zahl",
-              "no": "Nummer"
+              "no": "Nummer",
+              "sv": "Tal",
+              "da": "Tal",
+              "es": "Número",
+              "fr": "Nombre",
+              "it": "Numero"
             }
           },
           {
@@ -628,7 +883,12 @@
               "en": "Decimals (optional)",
               "nl": "Decimalen (optioneel)",
               "de": "Dezimalstellen (optional)",
-              "no": "Desimaler (valgfritt)"
+              "no": "Desimaler (valgfritt)",
+              "sv": "Decimaler (valfritt)",
+              "da": "Decimaler (valgfrit)",
+              "es": "Decimales (opcional)",
+              "fr": "Décimales (facultatif)",
+              "it": "Decimali (facoltativo)"
             }
           }
         ],
@@ -639,7 +899,12 @@
               "en": "Number flow value",
               "nl": "Numerieke flowwaarde",
               "de": "Numerischer Flow-Wert",
-              "no": "Nummer flow verdi"
+              "no": "Nummer flow verdi",
+              "sv": "Numeriskt Flow-värde",
+              "da": "Numerisk Flow-værdi",
+              "es": "Valor numérico de Flow",
+              "fr": "Valeur numérique de Flow",
+              "it": "Valore numerico Flow"
             },
             "type": "number",
             "example": "0"
@@ -652,19 +917,34 @@
           "en": "Set end value and compare",
           "nl": "Zet eindwaarde en vergelijk",
           "de": "Endwert festlegen und vergleichen",
-          "no": "Sett sluttverdi og sammenlign"
+          "no": "Sett sluttverdi og sammenlign",
+          "sv": "Sätt slutvärde och jämför",
+          "da": "Sæt slutværdi og sammenlign",
+          "es": "Establecer valor final y comparar",
+          "fr": "Définir la valeur finale et comparer",
+          "it": "Imposta valore finale e confronta"
         },
         "titleFormatted": {
           "en": "Compare [[value]] with start value for [[variable]]",
           "nl": "Vergelijk [[value]] met beginwaarde voor [[variable]]",
           "de": "Vergleiche [[value]] mit Startwert für [[variable]]",
-          "no": "Sammenlign [[value]] med startverdi for [[variable]]"
+          "no": "Sammenlign [[value]] med startverdi for [[variable]]",
+          "sv": "Jämför [[value]] med startvärdet för [[variable]]",
+          "da": "Sammenlign [[value]] med startværdien for [[variable]]",
+          "es": "Comparar [[value]] con el valor inicial de [[variable]]",
+          "fr": "Comparer [[value]] avec la valeur de départ de [[variable]]",
+          "it": "Confronta [[value]] con il valore iniziale di [[variable]]"
         },
         "hint": {
           "en": "Calculate the difference value and store the result in \"{variable} difference\". Run the start value card before this card.",
           "nl": "Bereken het verschil en sla het resultaat op in \"{variable} verschil\". Voer eerst de kaart voor de beginwaarde uit.",
           "de": "Berechne die Differenz und speichere das Ergebnis in \"{variable} Differenz\". Führe zuerst die Startwertkarte aus.",
-          "no": "Beregn forskjellen og lagre utfallet i \"{variable} forskjell\". Sørg for at startverdikortet har blitt satt tidligere."
+          "no": "Beregn forskjellen og lagre utfallet i \"{variable} forskjell\". Sørg for at startverdikortet har blitt satt tidligere.",
+          "sv": "Beräknar skillnaden och sparar resultatet i \"{variable} difference\". Kör kortet för startvärde före detta kort.",
+          "da": "Beregner forskellen og gemmer resultatet i \"{variable} difference\". Kør kortet for startværdi før dette kort.",
+          "es": "Calcula la diferencia y guarda el resultado en \"{variable} difference\". Ejecuta la tarjeta de valor inicial antes de esta tarjeta.",
+          "fr": "Calcule la différence et enregistre le résultat dans \"{variable} difference\". Exécutez la carte de valeur de départ avant cette carte.",
+          "it": "Calcola la differenza e salva il risultato in \"{variable} difference\". Esegui la scheda del valore iniziale prima di questa scheda."
         },
         "args": [
           {
@@ -674,7 +954,12 @@
               "en": "End value",
               "nl": "Eindwaarde",
               "de": "Endwert",
-              "no": "Endeverdi"
+              "no": "Endeverdi",
+              "sv": "Slutvärde",
+              "da": "Slutværdi",
+              "es": "Valor final",
+              "fr": "Valeur finale",
+              "it": "Valore finale"
             }
           },
           {
@@ -684,7 +969,12 @@
               "en": "Variable",
               "nl": "Variabele",
               "de": "Variable",
-              "no": "Variabel"
+              "no": "Variabel",
+              "sv": "Variabel",
+              "da": "Variabel",
+              "es": "Variable",
+              "fr": "Variable",
+              "it": "Variabile"
             }
           }
         ]
@@ -695,19 +985,34 @@
           "en": "Measure the duration time and compare with start value",
           "nl": "Meet looptijd en vergelijk met beginwaarde",
           "de": "Laufzeit messen und mit Startwert vergleichen",
-          "no": "Mål varighetstid og sammenlign med startverdi"
+          "no": "Mål varighetstid og sammenlign med startverdi",
+          "sv": "Mät varaktigheten och jämför med startvärdet",
+          "da": "Mål varigheden og sammenlign med startværdien",
+          "es": "Medir la duración y comparar con el valor inicial",
+          "fr": "Mesurer la durée et comparer avec la valeur de départ",
+          "it": "Misura la durata e confronta con il valore iniziale"
         },
         "titleFormatted": {
           "en": "Measure duration for [[variable]]",
           "nl": "Meet looptijd voor [[variable]]",
           "de": "Laufzeit für [[variable]] messen",
-          "no": "Mål varighet for [[variable]]"
+          "no": "Mål varighet for [[variable]]",
+          "sv": "Mät varaktighet för [[variable]]",
+          "da": "Mål varighed for [[variable]]",
+          "es": "Medir la duración de [[variable]]",
+          "fr": "Mesurer la durée de [[variable]]",
+          "it": "Misura la durata di [[variable]]"
         },
         "hint": {
           "en": "Compare with the start value set earlier and store the result in \"{variable} duration\". Run the start value card before this card.",
           "nl": "Vergelijk met de eerder gezette beginwaarde en sla het resultaat op in \"{variable} looptijd\". Voer eerst de kaart voor de beginwaarde uit.",
           "de": "Vergleiche mit dem zuvor festgelegten Startwert und speichere das Ergebnis in \"{variable} Laufzeit\". Führe zuerst die Startwertkarte aus.",
-          "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\". Sørg for at startverdikortet har blitt satt tidligere."
+          "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\". Sørg for at startverdikortet har blitt satt tidligere.",
+          "sv": "Jämför med startvärdet som satts tidigare och sparar resultatet i \"{variable} duration\". Kör kortet för startvärde före detta kort.",
+          "da": "Sammenligner med den tidligere satte startværdi og gemmer resultatet i \"{variable} duration\". Kør kortet for startværdi før dette kort.",
+          "es": "Compara con el valor inicial establecido antes y guarda el resultado en \"{variable} duration\". Ejecuta la tarjeta de valor inicial antes de esta tarjeta.",
+          "fr": "Compare avec la valeur de départ définie précédemment et enregistre le résultat dans \"{variable} duration\". Exécutez la carte de valeur de départ avant cette carte.",
+          "it": "Confronta con il valore iniziale impostato in precedenza e salva il risultato in \"{variable} duration\". Esegui la scheda del valore iniziale prima di questa scheda."
         },
         "args": [
           {
@@ -717,7 +1022,12 @@
               "en": "Variable",
               "nl": "Variabele",
               "de": "Variable",
-              "no": "Variabel"
+              "no": "Variabel",
+              "sv": "Variabel",
+              "da": "Variabel",
+              "es": "Variable",
+              "fr": "Variable",
+              "it": "Variabile"
             }
           }
         ]
@@ -728,19 +1038,34 @@
           "en": "Replace string content",
           "nl": "Vervang tekst",
           "de": "Text ersetzen",
-          "no": "Erstatt strenginnhold"
+          "no": "Erstatt strenginnhold",
+          "sv": "Ersätt textinnehåll",
+          "da": "Erstat tekstindhold",
+          "es": "Reemplazar contenido de texto",
+          "fr": "Remplacer le contenu du texte",
+          "it": "Sostituisci contenuto del testo"
         },
         "titleFormatted": {
           "en": "Set [[variable]] to [[inputString]] with [[stringContains]] replaced by [[replacementString]]",
           "nl": "Zet [[variable]] naar [[inputString]] met [[stringContains]] vervangen door [[replacementString]]",
           "de": "[[variable]] auf [[inputString]] setzen, mit [[stringContains]] ersetzt durch [[replacementString]]",
-          "no": "Sett [[variable]] til [[inputString]] med [[stringContains]] erstattet av [[replacementString]]"
+          "no": "Sett [[variable]] til [[inputString]] med [[stringContains]] erstattet av [[replacementString]]",
+          "sv": "Sätt [[variable]] till [[inputString]] med [[stringContains]] ersatt med [[replacementString]]",
+          "da": "Sæt [[variable]] til [[inputString]] med [[stringContains]] erstattet af [[replacementString]]",
+          "es": "Establecer [[variable]] en [[inputString]] con [[stringContains]] reemplazado por [[replacementString]]",
+          "fr": "Définir [[variable]] sur [[inputString]] en remplaçant [[stringContains]] par [[replacementString]]",
+          "it": "Imposta [[variable]] su [[inputString]] sostituendo [[stringContains]] con [[replacementString]]"
         },
         "hint": {
           "en": "Replace string content and store the result in \"{variable} replaced text\".",
           "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangen tekst\".",
           "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Text ersetzt\".",
-          "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstattet tekst\"."
+          "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstattet tekst\".",
+          "sv": "Ersätter textinnehåll och sparar resultatet i \"{variable} ersatt text\".",
+          "da": "Erstatter tekstindhold og gemmer resultatet i \"{variable} erstattet tekst\".",
+          "es": "Reemplaza contenido de texto y guarda el resultado en \"{variable} replaced text\".",
+          "fr": "Remplace le contenu du texte et enregistre le résultat dans \"{variable} replaced text\".",
+          "it": "Sostituisce il contenuto del testo e salva il risultato in \"{variable} replaced text\"."
         },
         "args": [
           {
@@ -750,7 +1075,12 @@
               "en": "Search text",
               "nl": "Zoektekst",
               "de": "Suchtext",
-              "no": "Søk etter tekst"
+              "no": "Søk etter tekst",
+              "sv": "Söktext",
+              "da": "Søgetekst",
+              "es": "Texto a buscar",
+              "fr": "Texte à rechercher",
+              "it": "Testo da cercare"
             }
           },
           {
@@ -760,7 +1090,12 @@
               "en": "Sentence",
               "nl": "Zin",
               "de": "Satz",
-              "no": "Setning"
+              "no": "Setning",
+              "sv": "Mening",
+              "da": "Sætning",
+              "es": "Frase",
+              "fr": "Phrase",
+              "it": "Frase"
             }
           },
           {
@@ -770,7 +1105,12 @@
               "en": "Replacement text",
               "nl": "Vervangende tekst",
               "de": "Ersatztext",
-              "no": "Erstatningstekst"
+              "no": "Erstatningstekst",
+              "sv": "Ersättningstext",
+              "da": "Erstatningstekst",
+              "es": "Texto de reemplazo",
+              "fr": "Texte de remplacement",
+              "it": "Testo sostitutivo"
             }
           },
           {
@@ -780,7 +1120,12 @@
               "en": "Variable replaced text",
               "nl": "Variabele vervangen tekst",
               "de": "Variable Text ersetzt",
-              "no": "Variabel erstattet tekst"
+              "no": "Variabel erstattet tekst",
+              "sv": "Variabel för ersatt text",
+              "da": "Variabel for erstattet tekst",
+              "es": "Variable de texto reemplazado",
+              "fr": "Variable de texte remplacé",
+              "it": "Variabile del testo sostituito"
             }
           }
         ]
@@ -791,19 +1136,34 @@
           "en": "Convert number to currency",
           "nl": "Converteer getal naar valuta",
           "de": "Zahl in Währung umrechnen",
-          "no": "Konverter nummer til valuta"
+          "no": "Konverter nummer til valuta",
+          "sv": "Konvertera tal till valuta",
+          "da": "Konverter tal til valuta",
+          "es": "Convertir número en moneda",
+          "fr": "Convertir un nombre en devise",
+          "it": "Converti numero in valuta"
         },
         "titleFormatted": {
           "en": "Set [[variable]] to [[value]] with [[currency]] notation",
           "nl": "Zet [[variable]] naar [[value]] met [[currency]]-notatie",
           "de": "[[variable]] auf [[value]] in [[currency]]-Notation setzen",
-          "no": "Sett [[variable]] til [[value]] med [[currency]] notering"
+          "no": "Sett [[variable]] til [[value]] med [[currency]] notering",
+          "sv": "Sätt [[variable]] till [[value]] i [[currency]]-format",
+          "da": "Sæt [[variable]] til [[value]] i [[currency]]-format",
+          "es": "Establecer [[variable]] en [[value]] con formato [[currency]]",
+          "fr": "Définir [[variable]] sur [[value]] au format [[currency]]",
+          "it": "Imposta [[variable]] su [[value]] nel formato [[currency]]"
         },
         "hint": {
           "en": "Convert a number value to the selected currency notation and store the result in \"{variable} currency\".",
           "nl": "Converteer een getalswaarde naar de geselecteerde valutanotatie en sla het resultaat op in \"{variable} valuta\".",
           "de": "Wandle einen Zahlenwert in die ausgewählte Währungsnotation um und speichere das Ergebnis in \"{variable} Währung\".",
-          "no": "Konverter en nummerverdi til valgt valutanotering. Utfallet blir lagret i \"{variable} valuta\"."
+          "no": "Konverter en nummerverdi til valgt valutanotering. Utfallet blir lagret i \"{variable} valuta\".",
+          "sv": "Konverterar ett talvärde till valt valutaformat och sparar resultatet i \"{variable} currency\".",
+          "da": "Konverterer en talværdi til det valgte valutaformat og gemmer resultatet i \"{variable} currency\".",
+          "es": "Convierte un valor numérico al formato de moneda seleccionado y guarda el resultado en \"{variable} currency\".",
+          "fr": "Convertit une valeur numérique au format monétaire sélectionné et enregistre le résultat dans \"{variable} currency\".",
+          "it": "Converte un valore numerico nel formato di valuta selezionato e salva il risultato in \"{variable} currency\"."
         },
         "args": [
           {
@@ -813,7 +1173,12 @@
               "en": "Number",
               "nl": "Getal",
               "de": "Zahl",
-              "no": "Nummer"
+              "no": "Nummer",
+              "sv": "Tal",
+              "da": "Tal",
+              "es": "Número",
+              "fr": "Nombre",
+              "it": "Numero"
             }
           },
           {
@@ -823,7 +1188,12 @@
               "en": "Currency",
               "nl": "Valuta",
               "de": "Währung",
-              "no": "Valuta"
+              "no": "Valuta",
+              "sv": "Valuta",
+              "da": "Valuta",
+              "es": "Moneda",
+              "fr": "Devise",
+              "it": "Valuta"
             },
             "values": [
               {
@@ -871,7 +1241,12 @@
               "en": "Variable currency",
               "nl": "Variabele valuta",
               "de": "Variable Währung",
-              "no": "Variabel valuta"
+              "no": "Variabel valuta",
+              "sv": "Variabel för valuta",
+              "da": "Variabel for valuta",
+              "es": "Variable de moneda",
+              "fr": "Variable de devise",
+              "it": "Variabile della valuta"
             }
           }
         ]
@@ -882,19 +1257,34 @@
           "en": "Set start value for comparison",
           "nl": "Zet beginwaarde voor vergelijking",
           "de": "Startwert für den Vergleich festlegen",
-          "no": "Sett startverdi for sammenligning"
+          "no": "Sett startverdi for sammenligning",
+          "sv": "Sätt startvärde för jämförelse",
+          "da": "Sæt startværdi for sammenligning",
+          "es": "Establecer valor inicial para la comparación",
+          "fr": "Définir la valeur de départ pour la comparaison",
+          "it": "Imposta valore iniziale per il confronto"
         },
         "titleFormatted": {
           "en": "Start comparison with [[value]] for [[variable]]",
           "nl": "Start vergelijking met [[value]] voor [[variable]]",
           "de": "Start Vergleich mit [[value]] für [[variable]]",
-          "no": "Start sammenligning med [[value]] for [[variable]]"
+          "no": "Start sammenligning med [[value]] for [[variable]]",
+          "sv": "Starta jämförelse med [[value]] för [[variable]]",
+          "da": "Start sammenligning med [[value]] for [[variable]]",
+          "es": "Iniciar comparación con [[value]] para [[variable]]",
+          "fr": "Démarrer la comparaison avec [[value]] pour [[variable]]",
+          "it": "Avvia confronto con [[value]] per [[variable]]"
         },
         "hint": {
           "en": "Set the start value for the comparison in the end card.",
           "nl": "Zet de beginwaarde, voor de vergelijking in de eindkaart.",
           "de": "Speichere den Startwert für den Vergleich in der Endwertkarte.",
-          "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet."
+          "no": "Sett startverdi for sammenlingning, denne kan bli brukt i endekortet.",
+          "sv": "Sätter startvärdet för jämförelsen i slutkortet.",
+          "da": "Sætter startværdien for sammenligningen i slutkortet.",
+          "es": "Establece el valor inicial para la comparación en la tarjeta final.",
+          "fr": "Définit la valeur de départ pour la comparaison dans la carte de fin.",
+          "it": "Imposta il valore iniziale per il confronto nella scheda finale."
         },
         "args": [
           {
@@ -904,7 +1294,12 @@
               "en": "Start value",
               "nl": "Beginwaarde",
               "de": "Startwert",
-              "no": "Startverdi"
+              "no": "Startverdi",
+              "sv": "Startvärde",
+              "da": "Startværdi",
+              "es": "Valor inicial",
+              "fr": "Valeur de départ",
+              "it": "Valore iniziale"
             }
           },
           {
@@ -914,7 +1309,12 @@
               "en": "Variable",
               "nl": "Variabele",
               "de": "Variable",
-              "no": "Variabel"
+              "no": "Variabel",
+              "sv": "Variabel",
+              "da": "Variabel",
+              "es": "Variable",
+              "fr": "Variable",
+              "it": "Variabile"
             }
           }
         ]
@@ -925,19 +1325,34 @@
           "en": "Start duration for variable",
           "nl": "Start looptijd voor variabele",
           "de": "Laufzeit für Variable starten",
-          "no": "Start varighet for variabel"
+          "no": "Start varighet for variabel",
+          "sv": "Starta varaktighet för variabel",
+          "da": "Start varighed for variabel",
+          "es": "Iniciar duración para variable",
+          "fr": "Démarrer la durée pour une variable",
+          "it": "Avvia durata per variabile"
         },
         "titleFormatted": {
           "en": "Start duration for [[variable]]",
           "nl": "Start looptijdmeting voor [[variable]]",
           "de": "Laufzeit für [[variable]] starten",
-          "no": "Start varighet for [[variable]]"
+          "no": "Start varighet for [[variable]]",
+          "sv": "Starta varaktighet för [[variable]]",
+          "da": "Start varighed for [[variable]]",
+          "es": "Iniciar duración para [[variable]]",
+          "fr": "Démarrer la durée pour [[variable]]",
+          "it": "Avvia durata per [[variable]]"
         },
         "hint": {
           "en": "Set the start value for the duration comparison in the end card.",
           "nl": "Zet de begintijd van de looptijd, voor de vergelijking in de eindkaart.",
           "de": "Speichere den Startwert für den Laufzeitvergleich in der Endwertkarte.",
-          "no": "Sett startverdi for varighet sammenligning i endekortet."
+          "no": "Sett startverdi for varighet sammenligning i endekortet.",
+          "sv": "Sätter startvärdet för varaktighetsjämförelsen i slutkortet.",
+          "da": "Sætter startværdien for varighedssammenligningen i slutkortet.",
+          "es": "Establece el valor inicial para la comparación de duración en la tarjeta final.",
+          "fr": "Définit la valeur de départ pour la comparaison de durée dans la carte de fin.",
+          "it": "Imposta il valore iniziale per il confronto della durata nella scheda finale."
         },
         "args": [
           {
@@ -947,7 +1362,12 @@
               "en": "Variable",
               "nl": "Variabele",
               "de": "Variable",
-              "no": "Variabel"
+              "no": "Variabel",
+              "sv": "Variabel",
+              "da": "Variabel",
+              "es": "Variable",
+              "fr": "Variable",
+              "it": "Variabile"
             }
           }
         ]
@@ -970,7 +1390,10 @@
             "de": "Variable auswählen",
             "sv": "Välj variabel",
             "no": "Velg variabel",
-            "da": "Vælg variabel"
+            "da": "Vælg variabel",
+            "es": "Seleccionar variable",
+            "fr": "Sélectionner une variable",
+            "it": "Seleziona variabile"
           }
         },
         {
@@ -983,11 +1406,21 @@
             "de": "Zeige Dauer",
             "sv": "Visa varaktighet",
             "no": "Vis varighet",
-            "da": "Vis varighed"
+            "da": "Vis varighed",
+            "es": "Mostrar duración",
+            "fr": "Afficher la durée",
+            "it": "Mostra durata"
           },
           "hint": {
             "en": "Shows the value for this variable",
-            "nl": "Toont de waarde van deze variable"
+            "nl": "Toont de waarde van deze variable",
+            "de": "Zeigt den Wert dieser Variable",
+            "no": "Viser verdien for denne variabelen",
+            "sv": "Visar värdet för den här variabeln",
+            "da": "Viser værdien for denne variabel",
+            "es": "Muestra el valor de esta variable",
+            "fr": "Affiche la valeur de cette variable",
+            "it": "Mostra il valore di questa variabile"
           }
         },
         {
@@ -1000,11 +1433,21 @@
             "de": "Zeige Währung",
             "sv": "Visa valuta",
             "no": "Vis valuta",
-            "da": "Vis valuta"
+            "da": "Vis valuta",
+            "es": "Mostrar moneda",
+            "fr": "Afficher la devise",
+            "it": "Mostra valuta"
           },
           "hint": {
             "en": "Shows the value for this variable",
-            "nl": "Toont de waarde van deze variable"
+            "nl": "Toont de waarde van deze variable",
+            "de": "Zeigt den Wert dieser Variable",
+            "no": "Viser verdien for denne variabelen",
+            "sv": "Visar värdet för den här variabeln",
+            "da": "Viser værdien for denne variabel",
+            "es": "Muestra el valor de esta variable",
+            "fr": "Affiche la valeur de cette variable",
+            "it": "Mostra il valore di questa variabile"
           }
         },
         {
@@ -1017,11 +1460,21 @@
             "de": "Zeige Vergleich",
             "sv": "Visa jämförelse",
             "no": "Vis sammenligning",
-            "da": "Vis sammenligning"
+            "da": "Vis sammenligning",
+            "es": "Mostrar comparación",
+            "fr": "Afficher la comparaison",
+            "it": "Mostra confronto"
           },
           "hint": {
             "en": "Shows the value for this variable",
-            "nl": "Toont de waarde van deze variable"
+            "nl": "Toont de waarde van deze variable",
+            "de": "Zeigt den Wert dieser Variable",
+            "no": "Viser verdien for denne variabelen",
+            "sv": "Visar värdet för den här variabeln",
+            "da": "Viser værdien for denne variabel",
+            "es": "Muestra el valor de esta variable",
+            "fr": "Affiche la valeur de cette variable",
+            "it": "Mostra il valore di questa variabile"
           }
         },
         {
@@ -1034,11 +1487,21 @@
             "de": "Zeige Berechnung",
             "sv": "Visa beräkning",
             "no": "Vis beregning",
-            "da": "Vis beregning"
+            "da": "Vis beregning",
+            "es": "Mostrar cálculo",
+            "fr": "Afficher le calcul",
+            "it": "Mostra calcolo"
           },
           "hint": {
             "en": "Shows the value for this variable",
-            "nl": "Toont de waarde van deze variable"
+            "nl": "Toont de waarde van deze variable",
+            "de": "Zeigt den Wert dieser Variable",
+            "no": "Viser verdien for denne variabelen",
+            "sv": "Visar värdet för den här variabeln",
+            "da": "Viser værdien for denne variabel",
+            "es": "Muestra el valor de esta variable",
+            "fr": "Affiche la valeur de cette variable",
+            "it": "Mostra il valore di questa variabile"
           }
         },
         {
@@ -1047,11 +1510,25 @@
           "value": false,
           "title": {
             "en": "Show decimals",
-            "nl": "Toont decimalen"
+            "nl": "Toon decimalen",
+            "de": "Zeige Dezimalstellen",
+            "no": "Vis desimaler",
+            "sv": "Visa decimaler",
+            "da": "Vis decimaler",
+            "es": "Mostrar decimales",
+            "fr": "Afficher les décimales",
+            "it": "Mostra decimali"
           },
           "hint": {
             "en": "Shows the value for this variable",
-            "nl": "Toont de waarde van deze variable"
+            "nl": "Toont de waarde van deze variable",
+            "de": "Zeigt den Wert dieser Variable",
+            "no": "Viser verdien for denne variabelen",
+            "sv": "Visar värdet för den här variabeln",
+            "da": "Viser værdien for denne variabel",
+            "es": "Muestra el valor de esta variable",
+            "fr": "Affiche la valeur de cette variable",
+            "it": "Mostra il valore di questa variabile"
           }
         },
         {
@@ -1060,11 +1537,25 @@
           "value": false,
           "title": {
             "en": "Show formatted text",
-            "nl": "Toon geformatteerde tekst"
+            "nl": "Toon geformatteerde tekst",
+            "de": "Zeige formatierten Text",
+            "no": "Vis formatert tekst",
+            "sv": "Visa formaterad text",
+            "da": "Vis formateret tekst",
+            "es": "Mostrar texto formateado",
+            "fr": "Afficher le texte formaté",
+            "it": "Mostra testo formattato"
           },
           "hint": {
             "en": "Shows the value for this variable",
-            "nl": "Toont de waarde van deze variable"
+            "nl": "Toont de waarde van deze variable",
+            "de": "Zeigt den Wert dieser Variable",
+            "no": "Viser verdien for denne variabelen",
+            "sv": "Visar värdet för den här variabeln",
+            "da": "Viser værdien for denne variabel",
+            "es": "Muestra el valor de esta variable",
+            "fr": "Affiche la valeur de cette variable",
+            "it": "Mostra il valore di questa variabile"
           }
         },
         {
@@ -1073,11 +1564,25 @@
           "value": false,
           "title": {
             "en": "Show replacement string",
-            "nl": "Toon vervangen tekst"
+            "nl": "Toon vervangen tekst",
+            "de": "Zeige ersetzten Text",
+            "no": "Vis erstattet tekst",
+            "sv": "Visa ersatt text",
+            "da": "Vis erstattet tekst",
+            "es": "Mostrar texto reemplazado",
+            "fr": "Afficher le texte remplacé",
+            "it": "Mostra testo sostituito"
           },
           "hint": {
             "en": "Shows the value for this variable",
-            "nl": "Toont de waarde van deze variable"
+            "nl": "Toont de waarde van deze variable",
+            "de": "Zeigt den Wert dieser Variable",
+            "no": "Viser verdien for denne variabelen",
+            "sv": "Visar värdet för den här variabeln",
+            "da": "Viser værdien for denne variabel",
+            "es": "Muestra el valor de esta variable",
+            "fr": "Affiche la valeur de cette variable",
+            "it": "Mostra il valore di questa variabile"
           }
         }
       ],

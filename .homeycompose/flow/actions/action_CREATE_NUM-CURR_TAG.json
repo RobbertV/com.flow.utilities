@@ -4,19 +4,34 @@
     "en": "Convert number to currency flow tag",
     "nl": "Converteer getal naar valuta flow tag",
     "de": "Zahl in Währung Flow-Tag umrechnen",
-    "no": "Konverter nummer til valuta flow tag"
+    "no": "Konverter nummer til valuta flow tag",
+    "sv": "Konvertera tal till Flow-tagg i valuta",
+    "da": "Konverter tal til Flow-tag i valuta",
+    "es": "Convertir número en etiqueta de Flow de moneda",
+    "fr": "Convertir un nombre en tag de Flow monétaire",
+    "it": "Converti numero in tag Flow di valuta"
   },
   "titleFormatted": {
     "en": "Convert [[numberInput]] to [[currency]] notation",
     "nl": "Converteer [[numberInput]] naar [[currency]]-notatie",
     "de": "Konvertiere [[numberInput]] in [[currency]]",
-    "no": "Konverter [[numberInput]] til [[currency]] notering"
+    "no": "Konverter [[numberInput]] til [[currency]] notering",
+    "sv": "Konvertera [[numberInput]] till [[currency]]-format",
+    "da": "Konverter [[numberInput]] til [[currency]]-format",
+    "es": "Convertir [[numberInput]] a formato [[currency]]",
+    "fr": "Convertir [[numberInput]] au format [[currency]]",
+    "it": "Converti [[numberInput]] nel formato [[currency]]"
   },
   "hint": {
     "en": "Convert a number value to the selected currency notation.",
     "nl": "Converteer een getalswaarde naar de geselecteerde valutanotatie.",
     "de": "Konvertiere einen Zahlenwert in die ausgewählte Währungsnotation.",
-    "no": "Konverter en nummerverdi til valgt valutanotering."
+    "no": "Konverter en nummerverdi til valgt valutanotering.",
+    "sv": "Konverterar ett talvärde till valt valutaformat.",
+    "da": "Konverterer en talværdi til det valgte valutaformat.",
+    "es": "Convierte un valor numérico al formato de moneda seleccionado.",
+    "fr": "Convertit une valeur numérique au format monétaire sélectionné.",
+    "it": "Converte un valore numerico nel formato di valuta selezionato."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Number",
         "nl": "Getal",
         "de": "Zahl",
-        "no": "Nummer"
+        "no": "Nummer",
+        "sv": "Tal",
+        "da": "Tal",
+        "es": "Número",
+        "fr": "Nombre",
+        "it": "Numero"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Currency",
         "nl": "Valuta",
         "de": "Währung",
-        "no": "Valuta"
+        "no": "Valuta",
+        "sv": "Valuta",
+        "da": "Valuta",
+        "es": "Moneda",
+        "fr": "Devise",
+        "it": "Valuta"
       },
       "values": [
         {
@@ -85,7 +110,12 @@
         "en": "Number in currency",
         "nl": "Getal in valuta",
         "de": "Zahl in Währung",
-        "no": "Nummer in valuta"
+        "no": "Nummer in valuta",
+        "sv": "Tal i valuta",
+        "da": "Tal i valuta",
+        "es": "Número en moneda",
+        "fr": "Nombre en devise",
+        "it": "Numero in valuta"
       },
       "type": "string",
       "example": "€ 0,00"

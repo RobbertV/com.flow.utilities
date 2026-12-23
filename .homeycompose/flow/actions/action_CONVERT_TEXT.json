@@ -4,19 +4,34 @@
     "en": "Transform text",
     "nl": "Tekst transformeren",
     "de": "Text transformieren",
-    "no": "Transformere tekst"
+    "no": "Transformere tekst",
+    "sv": "Omvandla text",
+    "da": "Omform tekst",
+    "es": "Transformar texto",
+    "fr": "Transformer le texte",
+    "it": "Trasforma testo"
   },
   "titleFormatted": {
     "en": "Set [[variable]] to [[text]] with [[type]]",
     "nl": "Zet [[variable]] naar [[text]] met [[type]]",
     "de": "Setze [[variable]] als [[text]] mit [[type]]",
-    "no": "Sett [[variable]] til [[text]] med [[type]]"
+    "no": "Sett [[variable]] til [[text]] med [[type]]",
+    "sv": "Sätt [[variable]] till [[text]] med [[type]]",
+    "da": "Sæt [[variable]] til [[text]] med [[type]]",
+    "es": "Establecer [[variable]] en [[text]] con [[type]]",
+    "fr": "Définir [[variable]] sur [[text]] avec [[type]]",
+    "it": "Imposta [[variable]] su [[text]] con [[type]]"
   },
   "hint": {
     "en": "Standardise capitalisation and store the result in \"{variable} formatted text\".",
     "nl": "Uniformeer hoofdlettergebruik en sla het resultaat op in \"{variable} geformatteerde tekst\".",
     "de": "Vereinheitliche die Großschreibung und speichere das Ergebnis in \"{variable} formatierter Text\".",
-    "no": "Uniformer bruken av store bokstaver. Utfallet blir lagret i \"{variable} formatert tekst\"."
+    "no": "Uniformer bruken av store bokstaver. Utfallet blir lagret i \"{variable} formatert tekst\".",
+    "sv": "Gör versaler och gemener enhetliga och spara resultatet i \"{variable} formaterad text\".",
+    "da": "Ensret brugen af store og små bogstaver og gem resultatet i \"{variable} formateret tekst\".",
+    "es": "Unifica el uso de mayúsculas y guarda el resultado en \"{variable} formatted text\".",
+    "fr": "Uniformise les majuscules et enregistre le résultat dans \"{variable} formatted text\".",
+    "it": "Uniforma le maiuscole e salva il risultato in \"{variable} formatted text\"."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Text",
         "nl": "Tekst",
         "de": "Text",
-        "no": "Tekst"
+        "no": "Tekst",
+        "sv": "Text",
+        "da": "Tekst",
+        "es": "Texto",
+        "fr": "Texte",
+        "it": "Testo"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Capitalization",
         "nl": "Hoofdlettergebruik",
         "de": "Großschreibung",
-        "no": "Bruk av store bokstaver"
+        "no": "Bruk av store bokstaver",
+        "sv": "Versaler/gemener",
+        "da": "Store/små bogstaver",
+        "es": "Mayúsculas",
+        "fr": "Majuscules",
+        "it": "Maiuscole"
       },
       "values": [
         {
@@ -45,7 +70,12 @@
             "en": "UPPERCASE",
             "nl": "HOOFDLETTERS",
             "de": "GROßBUCHSTABEN",
-            "no": "STORE BOKSTAVER"
+            "no": "STORE BOKSTAVER",
+            "sv": "VERSALER",
+            "da": "STORE BOGSTAVER",
+            "es": "MAYÚSCULAS",
+            "fr": "MAJUSCULES",
+            "it": "MAIUSCOLO"
           }
         },
         {
@@ -54,7 +84,12 @@
             "en": "lowercase",
             "nl": "kleine letters",
             "de": "Kleinbuchstaben",
-            "no": "små bokstaver"
+            "no": "små bokstaver",
+            "sv": "gemener",
+            "da": "små bogstaver",
+            "es": "minúsculas",
+            "fr": "minuscules",
+            "it": "minuscolo"
           }
         },
         {
@@ -63,7 +98,12 @@
             "en": "Capitalize first letter",
             "nl": "Eerste letter hoofdletter",
             "de": "Anfangsbuchstaben groß schreiben",
-            "no": "Stor forbokstav"
+            "no": "Stor forbokstav",
+            "sv": "Stor första bokstav",
+            "da": "Stort forbogstav",
+            "es": "Primera letra en mayúscula",
+            "fr": "Première lettre en majuscule",
+            "it": "Prima lettera maiuscola"
           }
         },
         {
@@ -72,7 +112,12 @@
             "en": "Capitalize First Letter Every Word",
             "nl": "Begin Elk Woord Met Hoofdletter",
             "de": "Anfangsbuchstaben jedes Wortes groß schreiben",
-            "no": "Stor forbokstav i hvert ord"
+            "no": "Stor forbokstav i hvert ord",
+            "sv": "Stor Första Bokstav I Varje Ord",
+            "da": "Stort Forbogstav I Hvert Ord",
+            "es": "Primera Letra De Cada Palabra En Mayúscula",
+            "fr": "Première Lettre De Chaque Mot En Majuscule",
+            "it": "Prima Lettera Di Ogni Parola Maiuscola"
           }
         }
       ]
@@ -84,7 +129,12 @@
         "en": "Variable formatted text",
         "nl": "Variabele geformatteerde tekst",
         "de": "Variable formatierter Text",
-        "no": "Variabel formatert tekst"
+        "no": "Variabel formatert tekst",
+        "sv": "Variabel för formaterad text",
+        "da": "Variabel for formateret tekst",
+        "es": "Variable de texto formateado",
+        "fr": "Variable de texte formaté",
+        "it": "Variabile del testo formattato"
       }
     }
   ]

@@ -4,19 +4,34 @@
     "en": "Convert number to number with decimals",
     "nl": "Converteer getal naar getal met decimalen",
     "de": "Konvertiere Zahl in Zahl mit Dezimalstellen",
-    "no": "Konverter nummer til nummer med desimaler"
+    "no": "Konverter nummer til nummer med desimaler",
+    "sv": "Konvertera tal till tal med decimaler",
+    "da": "Konverter tal til tal med decimaler",
+    "es": "Convertir número en número con decimales",
+    "fr": "Convertir un nombre en nombre avec décimales",
+    "it": "Converti numero in numero con decimali"
   },
   "titleFormatted": {
     "en": "Set [[variable]] to [[number]] with [[decimals]] decimals",
     "nl": "Zet [[variable]] naar [[number]] met [[decimals]] decimalen",
     "de": "[[variable]] auf [[number]] mit [[decimals]] Dezimalstellen setzen",
-    "no": "Sett [[variable]] til [[number]] med [[decimals]] desimaler"
+    "no": "Sett [[variable]] til [[number]] med [[decimals]] desimaler",
+    "sv": "Sätt [[variable]] till [[number]] med [[decimals]] decimaler",
+    "da": "Sæt [[variable]] til [[number]] med [[decimals]] decimaler",
+    "es": "Establecer [[variable]] en [[number]] con [[decimals]] decimales",
+    "fr": "Définir [[variable]] sur [[number]] avec [[decimals]] décimales",
+    "it": "Imposta [[variable]] su [[number]] con [[decimals]] decimali"
   },
   "hint": {
     "en": "For example to convert numbers with 4 decimals to a number with only 2 decimals. Store the result in \"{variable} decimals\".",
     "nl": "Bijv. om een getal met 4 decimalen te converteren naar een getal met 2 decimalen. Sla het resultaat op in \"{variable} decimalen\".",
     "de": "Z.B. eine Zahl mit 4 Dezimalstellen in eine Zahl mit 2 Dezimalstellen umwandeln. Speichere das Ergebnis in \"{variable} Dezimalstellen\".",
-    "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler. Utfallet blir lagret i \"{variable} desimaler\"."
+    "no": "For eksempel å konvertere et nummer med 4 desimaler til et nummer med bare 2 desimaler. Utfallet blir lagret i \"{variable} desimaler\".",
+    "sv": "Till exempel för att konvertera tal med 4 decimaler till ett tal med bara 2 decimaler. Resultatet sparas i \"{variable} decimals\".",
+    "da": "For eksempel til at konvertere tal med 4 decimaler til et tal med kun 2 decimaler. Resultatet gemmes i \"{variable} decimals\".",
+    "es": "Por ejemplo, para convertir números con 4 decimales en un número con solo 2 decimales. El resultado se guarda en \"{variable} decimals\".",
+    "fr": "Par exemple, pour convertir des nombres à 4 décimales en un nombre à seulement 2 décimales. Le résultat est enregistré dans \"{variable} decimals\".",
+    "it": "Ad esempio, per convertire numeri con 4 decimali in un numero con solo 2 decimali. Il risultato viene salvato in \"{variable} decimals\"."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Number",
         "nl": "Getal",
         "de": "Zahl",
-        "no": "Nummer"
+        "no": "Nummer",
+        "sv": "Tal",
+        "da": "Tal",
+        "es": "Número",
+        "fr": "Nombre",
+        "it": "Numero"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Decimals",
         "nl": "Decimalen",
         "de": "Dezimalstellen",
-        "no": "Desimaler"
+        "no": "Desimaler",
+        "sv": "Decimaler",
+        "da": "Decimaler",
+        "es": "Decimales",
+        "fr": "Décimales",
+        "it": "Decimali"
       }
     },
     {
@@ -46,7 +71,12 @@
         "en": "Variable decimals",
         "nl": "Variabele decimalen",
         "de": "Variable Dezimalstellen",
-        "no": "Variabel desimaler"
+        "no": "Variabel desimaler",
+        "sv": "Variabel för decimaler",
+        "da": "Variabel for decimaler",
+        "es": "Variable de decimales",
+        "fr": "Variable de décimales",
+        "it": "Variabile dei decimali"
       }
     }
   ]

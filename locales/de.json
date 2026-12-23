@@ -34,6 +34,22 @@
     "decimals": "Dezimalstellen",
     "text": "formatierter Text",
     "replacementString": "Text ersetzt",
-    "all": "-Alle Variablen-"
+    "all": "-Alle Variablen-",
+    "noData": "Noch keine Daten..."
+  },
+  "errors": {
+    "invalidVariable": "Ungültige Variable: Wähle eine Variable aus der Liste",
+    "invalidNumber": "Ungültige Eingabe für __label__: Zahl erwartet",
+    "notFinite": "Das Ergebnis der Berechnung ist keine gültige Zahl (zum Beispiel Division durch null)",
+    "invalidText": "Ungültige Eingabe: Text erwartet",
+    "emptySearch": "Der Suchtext darf nicht leer sein",
+    "noStart": "Für __variable__ wurde nichts gestartet: Führe zuerst die Startkarte aus",
+    "invalidSettings": "Ungültige Einstellungen: Objekt erwartet",
+    "labels": {
+      "value": "Wert",
+      "number": "Zahl",
+      "firstNumber": "erste Zahl",
+      "secondNumber": "zweite Zahl"
+    }
   }
 }

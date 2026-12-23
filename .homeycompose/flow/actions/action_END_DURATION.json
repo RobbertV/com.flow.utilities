@@ -4,19 +4,34 @@
     "en": "Measure the duration time and compare with start value",
     "nl": "Meet looptijd en vergelijk met beginwaarde",
     "de": "Laufzeit messen und mit Startwert vergleichen",
-    "no": "Mål varighetstid og sammenlign med startverdi"
+    "no": "Mål varighetstid og sammenlign med startverdi",
+    "sv": "Mät varaktigheten och jämför med startvärdet",
+    "da": "Mål varigheden og sammenlign med startværdien",
+    "es": "Medir la duración y comparar con el valor inicial",
+    "fr": "Mesurer la durée et comparer avec la valeur de départ",
+    "it": "Misura la durata e confronta con il valore iniziale"
   },
   "titleFormatted": {
     "en": "Measure duration for [[variable]]",
     "nl": "Meet looptijd voor [[variable]]",
     "de": "Laufzeit für [[variable]] messen",
-    "no": "Mål varighet for [[variable]]"
+    "no": "Mål varighet for [[variable]]",
+    "sv": "Mät varaktighet för [[variable]]",
+    "da": "Mål varighed for [[variable]]",
+    "es": "Medir la duración de [[variable]]",
+    "fr": "Mesurer la durée de [[variable]]",
+    "it": "Misura la durata di [[variable]]"
   },
   "hint": {
     "en": "Compare with the start value set earlier and store the result in \"{variable} duration\". Run the start value card before this card.",
     "nl": "Vergelijk met de eerder gezette beginwaarde en sla het resultaat op in \"{variable} looptijd\". Voer eerst de kaart voor de beginwaarde uit.",
     "de": "Vergleiche mit dem zuvor festgelegten Startwert und speichere das Ergebnis in \"{variable} Laufzeit\". Führe zuerst die Startwertkarte aus.",
-    "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\". Sørg for at startverdikortet har blitt satt tidligere."
+    "no": "Gjør sammenligning med startverdien satt tidligere. Utfallet blir lagret i \"{variable} varighet\". Sørg for at startverdikortet har blitt satt tidligere.",
+    "sv": "Jämför med startvärdet som satts tidigare och sparar resultatet i \"{variable} duration\". Kör kortet för startvärde före detta kort.",
+    "da": "Sammenligner med den tidligere satte startværdi og gemmer resultatet i \"{variable} duration\". Kør kortet for startværdi før dette kort.",
+    "es": "Compara con el valor inicial establecido antes y guarda el resultado en \"{variable} duration\". Ejecuta la tarjeta de valor inicial antes de esta tarjeta.",
+    "fr": "Compare avec la valeur de départ définie précédemment et enregistre le résultat dans \"{variable} duration\". Exécutez la carte de valeur de départ avant cette carte.",
+    "it": "Confronta con il valore iniziale impostato in precedenza e salva il risultato in \"{variable} duration\". Esegui la scheda del valore iniziale prima di questa scheda."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Variable",
         "nl": "Variabele",
         "de": "Variable",
-        "no": "Variabel"
+        "no": "Variabel",
+        "sv": "Variabel",
+        "da": "Variabel",
+        "es": "Variable",
+        "fr": "Variable",
+        "it": "Variabile"
       }
     }
   ]

@@ -1,0 +1,55 @@
+{
+  "settings": {
+    "intro": "Pour chaque variable ajoutée, 8 tags sont créés : <ul><li>{variable} duration</li><li>{variable} duration in seconds</li><li>{variable} difference</li><li>{variable} currency</li><li>{variable} calculation</li><li>{variable} decimals</li><li>{variable} formatted text</li><li>{variable} replaced text</li></ul> Ils sont remplis par les différentes cartes Flow et peuvent ensuite être utilisés dans vos Flows.",
+    "variables": "Variables",
+    "set_variable": "Créer une variable",
+    "add": "Ajouter",
+    "clear": "Tout supprimer",
+    "delete-confirm": "Voulez-vous vraiment effectuer cette action ?",
+    "delete-confirm-single": "Voulez-vous vraiment supprimer '__var__' ?",
+    "loading": "Chargement...",
+    "saved": "Enregistré",
+    "removed": "Supprimé",
+    "cleared": "Effacé et enregistré",
+    "errors": {
+      "empty": "Nom de variable vide",
+      "duplicate": "Ce nom de variable existe déjà"
+    }
+  },
+  "helpers": {
+    "locale": "fr-FR",
+    "day": "jour",
+    "days": "jours",
+    "hour": "heure",
+    "hours": "heures",
+    "minute": "minute",
+    "minutes": "minutes",
+    "second": "seconde",
+    "seconds": "secondes",
+    "comparison": "difference",
+    "duration": "duration",
+    "durationInSeconds": "duration in seconds",
+    "currency": "currency",
+    "calculation": "calculation",
+    "decimals": "decimals",
+    "text": "formatted text",
+    "replacementString": "replaced text",
+    "all": "-All variables-",
+    "noData": "Pas encore de données..."
+  },
+  "errors": {
+    "invalidVariable": "Variable non valide : sélectionnez une variable dans la liste",
+    "invalidNumber": "Saisie non valide pour __label__ : un nombre est attendu",
+    "notFinite": "Le résultat du calcul n'est pas un nombre valide (par exemple une division par zéro)",
+    "invalidText": "Saisie non valide : du texte est attendu",
+    "emptySearch": "Le texte à rechercher ne peut pas être vide",
+    "noStart": "Rien n'a été démarré pour __variable__ : exécutez d'abord la carte de départ",
+    "invalidSettings": "Paramètres non valides : un objet est attendu",
+    "labels": {
+      "value": "valeur",
+      "number": "nombre",
+      "firstNumber": "premier nombre",
+      "secondNumber": "second nombre"
+    }
+  }
+}

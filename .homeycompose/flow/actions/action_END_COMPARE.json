@@ -4,19 +4,34 @@
     "en": "Set end value and compare",
     "nl": "Zet eindwaarde en vergelijk",
     "de": "Endwert festlegen und vergleichen",
-    "no": "Sett sluttverdi og sammenlign"
+    "no": "Sett sluttverdi og sammenlign",
+    "sv": "Sätt slutvärde och jämför",
+    "da": "Sæt slutværdi og sammenlign",
+    "es": "Establecer valor final y comparar",
+    "fr": "Définir la valeur finale et comparer",
+    "it": "Imposta valore finale e confronta"
   },
   "titleFormatted": {
     "en": "Compare [[value]] with start value for [[variable]]",
     "nl": "Vergelijk [[value]] met beginwaarde voor [[variable]]",
     "de": "Vergleiche [[value]] mit Startwert für [[variable]]",
-    "no": "Sammenlign [[value]] med startverdi for [[variable]]"
+    "no": "Sammenlign [[value]] med startverdi for [[variable]]",
+    "sv": "Jämför [[value]] med startvärdet för [[variable]]",
+    "da": "Sammenlign [[value]] med startværdien for [[variable]]",
+    "es": "Comparar [[value]] con el valor inicial de [[variable]]",
+    "fr": "Comparer [[value]] avec la valeur de départ de [[variable]]",
+    "it": "Confronta [[value]] con il valore iniziale di [[variable]]"
   },
   "hint": {
     "en": "Calculate the difference value and store the result in \"{variable} difference\". Run the start value card before this card.",
     "nl": "Bereken het verschil en sla het resultaat op in \"{variable} verschil\". Voer eerst de kaart voor de beginwaarde uit.",
     "de": "Berechne die Differenz und speichere das Ergebnis in \"{variable} Differenz\". Führe zuerst die Startwertkarte aus.",
-    "no": "Beregn forskjellen og lagre utfallet i \"{variable} forskjell\". Sørg for at startverdikortet har blitt satt tidligere."
+    "no": "Beregn forskjellen og lagre utfallet i \"{variable} forskjell\". Sørg for at startverdikortet har blitt satt tidligere.",
+    "sv": "Beräknar skillnaden och sparar resultatet i \"{variable} difference\". Kör kortet för startvärde före detta kort.",
+    "da": "Beregner forskellen og gemmer resultatet i \"{variable} difference\". Kør kortet for startværdi før dette kort.",
+    "es": "Calcula la diferencia y guarda el resultado en \"{variable} difference\". Ejecuta la tarjeta de valor inicial antes de esta tarjeta.",
+    "fr": "Calcule la différence et enregistre le résultat dans \"{variable} difference\". Exécutez la carte de valeur de départ avant cette carte.",
+    "it": "Calcola la differenza e salva il risultato in \"{variable} difference\". Esegui la scheda del valore iniziale prima di questa scheda."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "End value",
         "nl": "Eindwaarde",
         "de": "Endwert",
-        "no": "Endeverdi"
+        "no": "Endeverdi",
+        "sv": "Slutvärde",
+        "da": "Slutværdi",
+        "es": "Valor final",
+        "fr": "Valeur finale",
+        "it": "Valore finale"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Variable",
         "nl": "Variabele",
         "de": "Variable",
-        "no": "Variabel"
+        "no": "Variabel",
+        "sv": "Variabel",
+        "da": "Variabel",
+        "es": "Variable",
+        "fr": "Variable",
+        "it": "Variabile"
       }
     }
   ]

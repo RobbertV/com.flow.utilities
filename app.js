@@ -3,7 +3,7 @@
 const Homey = require('homey');
 const flowActions = require('./lib/flows/actions');
 const flowTriggers = require('./lib/flows/triggers');
-const { calculateDuration, calculateComparison, formatToken, calculationType, convertNumber, convertText, normalizeSettings, toFiniteNumber } = require('./lib/helpers');
+const { calculateDuration, calculateComparison, formatToken, calculationType, convertNumber, convertText, normalizeSettings, toFiniteNumber, setTranslator } = require('./lib/helpers');
 
 const _settingsKey = `${Homey.manifest.id}.settings`;
 
@@ -19,6 +19,7 @@ class App extends Homey.App {
     // -------------------- INIT ----------------------
 
     async onInit() {
+        setTranslator((key, tokens) => this.homey.__(key, tokens));
         this.TOKENS = {};
 
         this.SRC_LIST = [
@@ -298,7 +299,7 @@ class App extends Homey.App {
         const existing_comparison = this.appSettings.COMPARISONS.find((x) => x.token === token);
 
         if (!existing_comparison) {
-            throw new Error(`No comparison found for ${token}`);
+            throw new Error(this.homey.__('errors.noStart', { variable: token }));
         }
         this.homey.app.log('[action_END] - found existing comparison', existing_comparison, 'type', typeof existing_comparison.date);
 
@@ -368,19 +369,23 @@ class App extends Homey.App {
     }
 
     async action_REPLACE_STRING(token, stringContains, replacementString, inputString) {
-        if (typeof stringContains === 'string' && stringContains !== '' && typeof replacementString === 'string' && typeof inputString === 'string') {
-            const result = inputString.replaceAll(stringContains, replacementString);
-            this.homey.app.log('[action_REPLACE_STRING] - args', token, result);
+        if (typeof stringContains !== 'string' || typeof replacementString !== 'string' || typeof inputString !== 'string') {
+            throw new Error(this.homey.__('errors.invalidText'));
+        }
+        // replaceAll('') would insert the replacement between every character
+        if (stringContains === '') {
+            throw new Error(this.homey.__('errors.emptySearch'));
+        }
 
-            try {
-                await this.updateTotals(token, { replacementString: result });
+        const result = inputString.replaceAll(stringContains, replacementString);
+        this.homey.app.log('[action_REPLACE_STRING] - args', token, result);
 
-                await this.createToken(token, { src: 'replacementString', value: result });
-            } catch (error) {
-                this.error('[action_REPLACE_STRING]', error);
-            }
-        } else {
-            throw new Error('Invalid input: expected text values');
+        try {
+            await this.updateTotals(token, { replacementString: result });
+
+            await this.createToken(token, { src: 'replacementString', value: result });
+        } catch (error) {
+            this.error('[action_REPLACE_STRING]', error);
         }
     }
 

@@ -36,5 +36,20 @@
     "replacementString": "replaced text",
     "all": "-All variables-",
     "noData": "No data yet..."
+  },
+  "errors": {
+    "invalidVariable": "Invalid variable: select a variable from the list",
+    "invalidNumber": "Invalid input for __label__: expected a number",
+    "notFinite": "The calculation result is not a valid number (for example division by zero)",
+    "invalidText": "Invalid input: expected text",
+    "emptySearch": "The text to search for cannot be empty",
+    "noStart": "Nothing was started for __variable__: run the start card first",
+    "invalidSettings": "Invalid settings: expected an object",
+    "labels": {
+      "value": "value",
+      "number": "number",
+      "firstNumber": "first number",
+      "secondNumber": "second number"
+    }
   }
 }

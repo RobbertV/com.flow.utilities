@@ -36,5 +36,20 @@
     "replacementString": "Vervangen tekst",
     "all": "-Alle variabelen-",
     "noData": "Geen data..."
+  },
+  "errors": {
+    "invalidVariable": "Ongeldige variabele: kies een variabele uit de lijst",
+    "invalidNumber": "Ongeldige invoer voor __label__: een getal verwacht",
+    "notFinite": "De uitkomst van de berekening is geen geldig getal (bijvoorbeeld delen door nul)",
+    "invalidText": "Ongeldige invoer: tekst verwacht",
+    "emptySearch": "De tekst om naar te zoeken mag niet leeg zijn",
+    "noStart": "Er is niets gestart voor __variable__: voer eerst de startkaart uit",
+    "invalidSettings": "Ongeldige instellingen: object verwacht",
+    "labels": {
+      "value": "waarde",
+      "number": "getal",
+      "firstNumber": "eerste getal",
+      "secondNumber": "tweede getal"
+    }
   }
 }

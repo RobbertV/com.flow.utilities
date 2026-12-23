@@ -1,31 +1,31 @@
 {
   "settings": {
-    "intro": "For every added variable 8 tags will be made: <ul><li>{variable} duration</li><li>{variable} duration in seconds</li><li>{variable} difference</li><li>{variable} currency</li><li>{variable} calculation</li><li>{variable} decimals</li><li>{variable} text</li><li>{variable} replaced text</li></ul> These will be filled by the different flow cards and after that can be used inside flows.",
-    "variables": "Variables",
-    "set_variable": "Create variable",
-    "add": "Add",
-    "clear": "Remove all",
-    "delete-confirm": "Are you sure to execute this action?",
-    "delete-confirm-single": "Are you sure to execute this action? Delete '__var__'",
-    "loading": "Loading...",
-    "saved": "Saved",
-    "removed": "Removed",
-    "cleared": "Cleared & saved",
+    "intro": "For hver tilføjet variabel oprettes 8 tags: <ul><li>{variabel} duration</li><li>{variabel} duration in seconds</li><li>{variabel} difference</li><li>{variabel} currency</li><li>{variabel} calculation</li><li>{variabel} decimals</li><li>{variabel} formateret tekst</li><li>{variabel} erstattet tekst</li></ul> De udfyldes af de forskellige flowkort og kan derefter bruges i flows.",
+    "variables": "Variabler",
+    "set_variable": "Opret variabel",
+    "add": "Tilføj",
+    "clear": "Fjern alle",
+    "delete-confirm": "Er du sikker på, at du vil udføre denne handling?",
+    "delete-confirm-single": "Er du sikker på, at du vil slette '__var__'?",
+    "loading": "Indlæser...",
+    "saved": "Gemt",
+    "removed": "Fjernet",
+    "cleared": "Ryddet og gemt",
     "errors": {
-      "empty": "Empty variable name",
-      "duplicate": "Variable name already exists"
+      "empty": "Tomt variabelnavn",
+      "duplicate": "Variabelnavnet findes allerede"
     }
   },
   "helpers": {
     "locale": "da-DK",
-    "day": "day",
-    "days": "days",
-    "hour": "hour",
-    "hours": "hours",
-    "minute": "minute",
-    "minutes": "minutes",
-    "second": "second",
-    "seconds": "seconds",
+    "day": "dag",
+    "days": "dage",
+    "hour": "time",
+    "hours": "timer",
+    "minute": "minut",
+    "minutes": "minutter",
+    "second": "sekund",
+    "seconds": "sekunder",
     "comparison": "difference",
     "duration": "duration",
     "durationInSeconds": "duration in seconds",
@@ -35,5 +35,20 @@
     "text": "formateret tekst",
     "replacementString": "erstattet tekst",
     "all": "-All variables-"
+  },
+  "errors": {
+    "invalidVariable": "Ugyldig variabel: vælg en variabel fra listen",
+    "invalidNumber": "Ugyldigt input for __label__: forventede et tal",
+    "notFinite": "Resultatet af beregningen er ikke et gyldigt tal (for eksempel division med nul)",
+    "invalidText": "Ugyldigt input: forventede tekst",
+    "emptySearch": "Teksten, der skal søges efter, må ikke være tom",
+    "noStart": "Intet er startet for __variable__: kør startkortet først",
+    "invalidSettings": "Ugyldige indstillinger: forventede et objekt",
+    "labels": {
+      "value": "værdi",
+      "number": "tal",
+      "firstNumber": "første tal",
+      "secondNumber": "andet tal"
+    }
   }
 }

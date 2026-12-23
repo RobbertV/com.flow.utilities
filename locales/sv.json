@@ -1,31 +1,31 @@
 {
   "settings": {
-    "intro": "For every added variable 8 tags will be made: <ul><li>{variable} duration</li><li>{variable} duration in seconds</li><li>{variable} difference</li><li>{variable} currency</li><li>{variable} calculation</li><li>{variable} decimals</li><li>{variable} text</li><li>{variable} replaced text</li></ul> These will be filled by the different flow cards and after that can be used inside flows.",
-    "variables": "Variables",
-    "set_variable": "Create variable",
-    "add": "Add",
-    "clear": "Remove all",
-    "delete-confirm": "Are you sure to execute this action?",
-    "delete-confirm-single": "Are you sure to execute this action? Delete '__var__'",
-    "loading": "Loading...",
-    "saved": "Saved",
-    "removed": "Removed",
-    "cleared": "Cleared & saved",
+    "intro": "För varje tillagd variabel skapas 8 taggar: <ul><li>{variabel} duration</li><li>{variabel} duration in seconds</li><li>{variabel} difference</li><li>{variabel} currency</li><li>{variabel} calculation</li><li>{variabel} decimals</li><li>{variabel} formaterad text</li><li>{variabel} ersatt text</li></ul> De fylls i av de olika flödeskorten och kan sedan användas i flöden.",
+    "variables": "Variabler",
+    "set_variable": "Skapa variabel",
+    "add": "Lägg till",
+    "clear": "Ta bort alla",
+    "delete-confirm": "Är du säker på att du vill utföra den här åtgärden?",
+    "delete-confirm-single": "Är du säker på att du vill ta bort '__var__'?",
+    "loading": "Laddar...",
+    "saved": "Sparat",
+    "removed": "Borttaget",
+    "cleared": "Rensat och sparat",
     "errors": {
-      "empty": "Empty variable name",
-      "duplicate": "Variable name already exists"
+      "empty": "Tomt variabelnamn",
+      "duplicate": "Variabelnamnet finns redan"
     }
   },
   "helpers": {
     "locale": "sv-SE",
-    "day": "day",
-    "days": "days",
-    "hour": "hour",
-    "hours": "hours",
-    "minute": "minute",
-    "minutes": "minutes",
-    "second": "second",
-    "seconds": "seconds",
+    "day": "dag",
+    "days": "dagar",
+    "hour": "timme",
+    "hours": "timmar",
+    "minute": "minut",
+    "minutes": "minuter",
+    "second": "sekund",
+    "seconds": "sekunder",
     "comparison": "difference",
     "duration": "duration",
     "durationInSeconds": "duration in seconds",
@@ -35,5 +35,20 @@
     "text": "formaterad text",
     "replacementString": "ersatt text",
     "all": "-All variables-"
+  },
+  "errors": {
+    "invalidVariable": "Ogiltig variabel: välj en variabel från listan",
+    "invalidNumber": "Ogiltig inmatning för __label__: förväntade ett tal",
+    "notFinite": "Beräkningens resultat är inte ett giltigt tal (till exempel division med noll)",
+    "invalidText": "Ogiltig inmatning: förväntade text",
+    "emptySearch": "Texten att söka efter får inte vara tom",
+    "noStart": "Inget har startats för __variable__: kör startkortet först",
+    "invalidSettings": "Ogiltiga inställningar: förväntade ett objekt",
+    "labels": {
+      "value": "värde",
+      "number": "tal",
+      "firstNumber": "första talet",
+      "secondNumber": "andra talet"
+    }
   }
 }

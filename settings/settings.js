@@ -23,12 +23,12 @@ function onHomeyReady(Homey) {
 
 function initializeSettings(err, data) {
     if (err || !data) {
-        document.getElementById('error').innerHTML = err;
+        document.getElementById('error').textContent = err ? String(err) : '';
         return;
     }
 
     const variables = sanitizeVariables(data['VARIABLES']);
-    document.getElementById('variables_overview').innerHTML = variableMapper(variables);
+    renderVariables(variables);
 
     window.VARIABLES = variables;
     settingsStore = {
@@ -48,15 +48,27 @@ function initializeSettings(err, data) {
     });
 }
 
-function variableMapper(variables) {
-    let html = '';
-    variables
-        .sort((a, b) => a.localeCompare(b))
-        .forEach((f) => {
-            html += `<div id="row-${f}" class="row"><label>${f}</label><button onClick="remove(\`` + f + `\`)">X</button></div>`;
-        });
+function renderVariables(variables) {
+    const container = document.getElementById('variables_overview');
+    container.replaceChildren();
 
-    return html;
+    [...variables]
+        .sort((a, b) => a.localeCompare(b))
+        .forEach((name) => {
+            const row = document.createElement('div');
+            row.className = 'row';
+
+            const label = document.createElement('label');
+            label.textContent = name;
+
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.textContent = 'X';
+            button.addEventListener('click', () => remove(name));
+
+            row.append(label, button);
+            container.appendChild(row);
+        });
 }
 
 function remove(name) {
@@ -111,7 +123,7 @@ function initClear() {
         const clearAll = Homey.confirm(Homey.__('settings.delete-confirm'));
         clearAll.then((confirmResult) => {
             if (confirmResult) {
-                document.getElementById('variables_overview').innerHTML = '';
+                document.getElementById('variables_overview').replaceChildren();
                 document.getElementById('set_variable').value = '';
 
                 const settings = {
@@ -127,12 +139,12 @@ function initClear() {
 }
 
 function saveSettings(settings, notification) {
-    setNotification({ loadingMessage: `<i class="fa fa-spinner fa-spin fa-fw"></i>${Homey.__('settings.loading')}` });
+    setNotification({ loadingMessage: Homey.__('settings.loading') });
 
     Homey.api('PUT', '/settings', settings, function (err, result) {
         if (err) {
-            setNotification({ errorMessage: err });
-            return Homey.alert(err);
+            setNotification({ errorMessage: String(err) });
+            return Homey.alert(String(err));
         } else {
             setNotification(notification);
 
@@ -152,13 +164,8 @@ function capitalize(value) {
 }
 
 function setNotification({ inputErrorMessage = '', errorMessage = '', loadingMessage = '', successMessage = '' } = {}) {
-    inputError = document.getElementById('inputError');
-    error = document.getElementById('error');
-    loading = document.getElementById('loading');
-    success = document.getElementById('success');
-
-    inputError.innerHTML = inputErrorMessage;
-    error.innerHTML = errorMessage;
-    loading.innerHTML = loadingMessage;
-    success.innerHTML = successMessage;
+    document.getElementById('inputError').textContent = inputErrorMessage;
+    document.getElementById('error').textContent = errorMessage;
+    document.getElementById('loading').textContent = loadingMessage;
+    document.getElementById('success').textContent = successMessage;
 }

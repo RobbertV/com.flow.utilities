@@ -1,4 +1,5 @@
 let settingsStore = {};
+let isSaving = false;
 function onHomeyReady(Homey) {
     const _settingsKey = `com.flow.utilities.settings`;
 
@@ -138,10 +139,21 @@ function initClear() {
     });
 }
 
+function setSaving(saving) {
+    isSaving = saving;
+    document.getElementById('saving_overlay').classList.toggle('visible', saving);
+}
+
 function saveSettings(settings, notification) {
-    setNotification({ loadingMessage: Homey.__('settings.loading') });
+    // Ignore a second add or remove (e.g. Enter pressed twice) while one is still being saved.
+    if (isSaving) return;
+
+    setNotification();
+    setSaving(true);
 
     Homey.api('PUT', '/settings', settings, function (err, result) {
+        setSaving(false);
+
         if (err) {
             setNotification({ errorMessage: String(err) });
             return Homey.alert(String(err));

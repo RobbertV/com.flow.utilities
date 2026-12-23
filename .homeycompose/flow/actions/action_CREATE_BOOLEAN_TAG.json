@@ -4,13 +4,23 @@
     "en": "Convert boolean to Yes/No flow tag",
     "nl": "Converteer boolean naar Ja/Nee flow tag",
     "de": "Boolean in Ja/Nein Flow-Tag umrechnen",
-    "no": "Konverter boolean til Ja/Nei flow tag"
+    "no": "Konverter boolean til Ja/Nei flow tag",
+    "sv": "Konvertera boolesk till Ja/Nej Flow-tagg",
+    "da": "Konverter boolean til Ja/Nej Flow-tag",
+    "es": "Convertir booleano en etiqueta de Flow Sí/No",
+    "fr": "Convertir un booléen en tag de Flow Oui/Non",
+    "it": "Converti booleano in tag Flow Sì/No"
   },
   "titleFormatted": {
     "en": "Convert [[booleanInput]] to yes/no flow tag",
     "nl": "Converteer [[booleanInput]] naar ja/nee flow tag",
     "de": "Konvertiere [[booleanInput]] in ja/nein Flow-Tag",
-    "no": "Konverter [[booleanInput]] til ja/nei flow tag"
+    "no": "Konverter [[booleanInput]] til ja/nei flow tag",
+    "sv": "Konvertera [[booleanInput]] till ja/nej Flow-tagg",
+    "da": "Konverter [[booleanInput]] til ja/nej Flow-tag",
+    "es": "Convertir [[booleanInput]] en etiqueta de Flow sí/no",
+    "fr": "Convertir [[booleanInput]] en tag de Flow oui/non",
+    "it": "Converti [[booleanInput]] in tag Flow sì/no"
   },
   "args": [
     {
@@ -20,7 +30,12 @@
         "en": "Yes/No",
         "nl": "Ja/Nee",
         "de": "Ja/Nein",
-        "no": "Ja/Nei"
+        "no": "Ja/Nei",
+        "sv": "Ja/Nej",
+        "da": "Ja/Nej",
+        "es": "Sí/No",
+        "fr": "Oui/Non",
+        "it": "Sì/No"
       },
       "values": [
         {
@@ -29,7 +44,12 @@
             "en": "Yes",
             "nl": "Ja",
             "de": "Ja",
-            "no": "Ja"
+            "no": "Ja",
+            "sv": "Ja",
+            "da": "Ja",
+            "es": "Sí",
+            "fr": "Oui",
+            "it": "Sì"
           }
         },
         {
@@ -38,7 +58,12 @@
             "en": "No",
             "nl": "Nee",
             "de": "Nein",
-            "no": "Nei"
+            "no": "Nei",
+            "sv": "Nej",
+            "da": "Nej",
+            "es": "No",
+            "fr": "Non",
+            "it": "No"
           }
         }
       ]
@@ -51,7 +76,12 @@
         "en": "Yes/No flow value",
         "nl": "Ja/Nee flowwaarde",
         "de": "Yes/No flow Wert",
-        "no": "Ja/Nei flow verdi"
+        "no": "Ja/Nei flow verdi",
+        "sv": "Ja/Nej Flow-värde",
+        "da": "Ja/Nej Flow-værdi",
+        "es": "Valor de Flow Sí/No",
+        "fr": "Valeur de Flow Oui/Non",
+        "it": "Valore Flow Sì/No"
       },
       "type": "boolean"
     }

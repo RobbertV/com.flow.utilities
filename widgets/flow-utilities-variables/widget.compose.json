@@ -2,20 +2,23 @@
   "name": {
     "en": "Flow Utilities"
   },
-"transparent": true,
+  "transparent": true,
   "settings": [
     {
-        "id": "selectVariable",
-        "type": "autocomplete",
-        "title": {
-          "en": "Select variable",
-          "nl": "Selecteer variabele",
-          "de": "Variable auswählen",
-          "sv": "Välj variabel",
-          "no": "Velg variabel",
-          "da": "Vælg variabel"
-        }
-      },
+      "id": "selectVariable",
+      "type": "autocomplete",
+      "title": {
+        "en": "Select variable",
+        "nl": "Selecteer variabele",
+        "de": "Variable auswählen",
+        "sv": "Välj variabel",
+        "no": "Velg variabel",
+        "da": "Vælg variabel",
+        "es": "Seleccionar variable",
+        "fr": "Sélectionner une variable",
+        "it": "Seleziona variabile"
+      }
+    },
     {
       "id": "showDuration",
       "type": "checkbox",
@@ -26,11 +29,21 @@
         "de": "Zeige Dauer",
         "sv": "Visa varaktighet",
         "no": "Vis varighet",
-        "da": "Vis varighed"
+        "da": "Vis varighed",
+        "es": "Mostrar duración",
+        "fr": "Afficher la durée",
+        "it": "Mostra durata"
       },
       "hint": {
         "en": "Shows the value for this variable",
-        "nl": "Toont de waarde van deze variable"
+        "nl": "Toont de waarde van deze variable",
+        "de": "Zeigt den Wert dieser Variable",
+        "no": "Viser verdien for denne variabelen",
+        "sv": "Visar värdet för den här variabeln",
+        "da": "Viser værdien for denne variabel",
+        "es": "Muestra el valor de esta variable",
+        "fr": "Affiche la valeur de cette variable",
+        "it": "Mostra il valore di questa variabile"
       }
     },
     {
@@ -43,11 +56,21 @@
         "de": "Zeige Währung",
         "sv": "Visa valuta",
         "no": "Vis valuta",
-        "da": "Vis valuta"
+        "da": "Vis valuta",
+        "es": "Mostrar moneda",
+        "fr": "Afficher la devise",
+        "it": "Mostra valuta"
       },
       "hint": {
         "en": "Shows the value for this variable",
-        "nl": "Toont de waarde van deze variable"
+        "nl": "Toont de waarde van deze variable",
+        "de": "Zeigt den Wert dieser Variable",
+        "no": "Viser verdien for denne variabelen",
+        "sv": "Visar värdet för den här variabeln",
+        "da": "Viser værdien for denne variabel",
+        "es": "Muestra el valor de esta variable",
+        "fr": "Affiche la valeur de cette variable",
+        "it": "Mostra il valore di questa variabile"
       }
     },
     {
@@ -60,11 +83,21 @@
         "de": "Zeige Vergleich",
         "sv": "Visa jämförelse",
         "no": "Vis sammenligning",
-        "da": "Vis sammenligning"
+        "da": "Vis sammenligning",
+        "es": "Mostrar comparación",
+        "fr": "Afficher la comparaison",
+        "it": "Mostra confronto"
       },
       "hint": {
         "en": "Shows the value for this variable",
-        "nl": "Toont de waarde van deze variable"
+        "nl": "Toont de waarde van deze variable",
+        "de": "Zeigt den Wert dieser Variable",
+        "no": "Viser verdien for denne variabelen",
+        "sv": "Visar värdet för den här variabeln",
+        "da": "Viser værdien for denne variabel",
+        "es": "Muestra el valor de esta variable",
+        "fr": "Affiche la valeur de cette variable",
+        "it": "Mostra il valore di questa variabile"
       }
     },
     {
@@ -77,11 +110,21 @@
         "de": "Zeige Berechnung",
         "sv": "Visa beräkning",
         "no": "Vis beregning",
-        "da": "Vis beregning"
+        "da": "Vis beregning",
+        "es": "Mostrar cálculo",
+        "fr": "Afficher le calcul",
+        "it": "Mostra calcolo"
       },
       "hint": {
         "en": "Shows the value for this variable",
-        "nl": "Toont de waarde van deze variable"
+        "nl": "Toont de waarde van deze variable",
+        "de": "Zeigt den Wert dieser Variable",
+        "no": "Viser verdien for denne variabelen",
+        "sv": "Visar värdet för den här variabeln",
+        "da": "Viser værdien for denne variabel",
+        "es": "Muestra el valor de esta variable",
+        "fr": "Affiche la valeur de cette variable",
+        "it": "Mostra il valore di questa variabile"
       }
     },
     {
@@ -90,11 +133,25 @@
       "value": false,
       "title": {
         "en": "Show decimals",
-        "nl": "Toont decimalen"
+        "nl": "Toon decimalen",
+        "de": "Zeige Dezimalstellen",
+        "no": "Vis desimaler",
+        "sv": "Visa decimaler",
+        "da": "Vis decimaler",
+        "es": "Mostrar decimales",
+        "fr": "Afficher les décimales",
+        "it": "Mostra decimali"
       },
       "hint": {
         "en": "Shows the value for this variable",
-        "nl": "Toont de waarde van deze variable"
+        "nl": "Toont de waarde van deze variable",
+        "de": "Zeigt den Wert dieser Variable",
+        "no": "Viser verdien for denne variabelen",
+        "sv": "Visar värdet för den här variabeln",
+        "da": "Viser værdien for denne variabel",
+        "es": "Muestra el valor de esta variable",
+        "fr": "Affiche la valeur de cette variable",
+        "it": "Mostra il valore di questa variabile"
       }
     },
     {
@@ -103,11 +160,25 @@
       "value": false,
       "title": {
         "en": "Show formatted text",
-        "nl": "Toon geformatteerde tekst"
+        "nl": "Toon geformatteerde tekst",
+        "de": "Zeige formatierten Text",
+        "no": "Vis formatert tekst",
+        "sv": "Visa formaterad text",
+        "da": "Vis formateret tekst",
+        "es": "Mostrar texto formateado",
+        "fr": "Afficher le texte formaté",
+        "it": "Mostra testo formattato"
       },
       "hint": {
         "en": "Shows the value for this variable",
-        "nl": "Toont de waarde van deze variable"
+        "nl": "Toont de waarde van deze variable",
+        "de": "Zeigt den Wert dieser Variable",
+        "no": "Viser verdien for denne variabelen",
+        "sv": "Visar värdet för den här variabeln",
+        "da": "Viser værdien for denne variabel",
+        "es": "Muestra el valor de esta variable",
+        "fr": "Affiche la valeur de cette variable",
+        "it": "Mostra il valore di questa variabile"
       }
     },
     {
@@ -116,11 +187,25 @@
       "value": false,
       "title": {
         "en": "Show replacement string",
-        "nl": "Toon vervangen tekst"
+        "nl": "Toon vervangen tekst",
+        "de": "Zeige ersetzten Text",
+        "no": "Vis erstattet tekst",
+        "sv": "Visa ersatt text",
+        "da": "Vis erstattet tekst",
+        "es": "Mostrar texto reemplazado",
+        "fr": "Afficher le texte remplacé",
+        "it": "Mostra testo sostituito"
       },
       "hint": {
         "en": "Shows the value for this variable",
-        "nl": "Toont de waarde van deze variable"
+        "nl": "Toont de waarde van deze variable",
+        "de": "Zeigt den Wert dieser Variable",
+        "no": "Viser verdien for denne variabelen",
+        "sv": "Visar värdet för den här variabeln",
+        "da": "Viser værdien for denne variabel",
+        "es": "Muestra el valor de esta variable",
+        "fr": "Affiche la valeur de cette variable",
+        "it": "Mostra il valore di questa variabile"
       }
     }
   ],

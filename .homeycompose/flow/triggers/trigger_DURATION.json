@@ -4,13 +4,23 @@
     "en": "Duration is set",
     "nl": "Looptijd is berekend",
     "de": "Laufzeit wird berechnet",
-    "no": "Varighet er innstilt"
+    "no": "Varighet er innstilt",
+    "sv": "Varaktighet har beräknats",
+    "da": "Varighed er beregnet",
+    "es": "Se ha calculado la duración",
+    "fr": "La durée a été calculée",
+    "it": "La durata è stata calcolata"
   },
   "titleFormatted": {
     "en": "Duration is set for [[variable]]",
     "nl": "Looptijd is berekend voor [[variable]]",
     "de": "Laufzeit wird berechnet für [[variable]]",
-    "no": "Varighet er innstilt for [[variable]]"
+    "no": "Varighet er innstilt for [[variable]]",
+    "sv": "Varaktighet har beräknats för [[variable]]",
+    "da": "Varighed er beregnet for [[variable]]",
+    "es": "Se ha calculado la duración para [[variable]]",
+    "fr": "La durée a été calculée pour [[variable]]",
+    "it": "La durata è stata calcolata per [[variable]]"
   },
   "tokens": [
     {
@@ -20,7 +30,12 @@
         "en": "variable",
         "nl": "variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "variabel",
+        "sv": "variabel",
+        "da": "variabel",
+        "es": "variable",
+        "fr": "variable",
+        "it": "variabile"
       }
     },
     {
@@ -30,7 +45,12 @@
         "en": "Duration",
         "nl": "Looptijd",
         "de": "Laufzeit",
-        "no": "Varighet"
+        "no": "Varighet",
+        "sv": "Varaktighet",
+        "da": "Varighed",
+        "es": "Duración",
+        "fr": "Durée",
+        "it": "Durata"
       }
     },
     {
@@ -40,7 +60,12 @@
         "en": "Duration in seconds",
         "nl": "Looptijd in seconden",
         "de": "Laufzeit in Sekunde",
-        "no": "Varighet i sekunder"
+        "no": "Varighet i sekunder",
+        "sv": "Varaktighet i sekunder",
+        "da": "Varighed i sekunder",
+        "es": "Duración en segundos",
+        "fr": "Durée en secondes",
+        "it": "Durata in secondi"
       }
     }
   ],
@@ -52,7 +77,12 @@
         "en": "variable",
         "nl": "variabele",
         "de": "Variable",
-        "no": "variabel"
+        "no": "variabel",
+        "sv": "variabel",
+        "da": "variabel",
+        "es": "variable",
+        "fr": "variable",
+        "it": "variabile"
       }
     }
   ]

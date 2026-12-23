@@ -4,19 +4,34 @@
     "en": "Convert number to currency",
     "nl": "Converteer getal naar valuta",
     "de": "Zahl in Währung umrechnen",
-    "no": "Konverter nummer til valuta"
+    "no": "Konverter nummer til valuta",
+    "sv": "Konvertera tal till valuta",
+    "da": "Konverter tal til valuta",
+    "es": "Convertir número en moneda",
+    "fr": "Convertir un nombre en devise",
+    "it": "Converti numero in valuta"
   },
   "titleFormatted": {
     "en": "Set [[variable]] to [[value]] with [[currency]] notation",
     "nl": "Zet [[variable]] naar [[value]] met [[currency]]-notatie",
     "de": "[[variable]] auf [[value]] in [[currency]]-Notation setzen",
-    "no": "Sett [[variable]] til [[value]] med [[currency]] notering"
+    "no": "Sett [[variable]] til [[value]] med [[currency]] notering",
+    "sv": "Sätt [[variable]] till [[value]] i [[currency]]-format",
+    "da": "Sæt [[variable]] til [[value]] i [[currency]]-format",
+    "es": "Establecer [[variable]] en [[value]] con formato [[currency]]",
+    "fr": "Définir [[variable]] sur [[value]] au format [[currency]]",
+    "it": "Imposta [[variable]] su [[value]] nel formato [[currency]]"
   },
   "hint": {
     "en": "Convert a number value to the selected currency notation and store the result in \"{variable} currency\".",
     "nl": "Converteer een getalswaarde naar de geselecteerde valutanotatie en sla het resultaat op in \"{variable} valuta\".",
     "de": "Wandle einen Zahlenwert in die ausgewählte Währungsnotation um und speichere das Ergebnis in \"{variable} Währung\".",
-    "no": "Konverter en nummerverdi til valgt valutanotering. Utfallet blir lagret i \"{variable} valuta\"."
+    "no": "Konverter en nummerverdi til valgt valutanotering. Utfallet blir lagret i \"{variable} valuta\".",
+    "sv": "Konverterar ett talvärde till valt valutaformat och sparar resultatet i \"{variable} currency\".",
+    "da": "Konverterer en talværdi til det valgte valutaformat og gemmer resultatet i \"{variable} currency\".",
+    "es": "Convierte un valor numérico al formato de moneda seleccionado y guarda el resultado en \"{variable} currency\".",
+    "fr": "Convertit une valeur numérique au format monétaire sélectionné et enregistre le résultat dans \"{variable} currency\".",
+    "it": "Converte un valore numerico nel formato di valuta selezionato e salva il risultato in \"{variable} currency\"."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Number",
         "nl": "Getal",
         "de": "Zahl",
-        "no": "Nummer"
+        "no": "Nummer",
+        "sv": "Tal",
+        "da": "Tal",
+        "es": "Número",
+        "fr": "Nombre",
+        "it": "Numero"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Currency",
         "nl": "Valuta",
         "de": "Währung",
-        "no": "Valuta"
+        "no": "Valuta",
+        "sv": "Valuta",
+        "da": "Valuta",
+        "es": "Moneda",
+        "fr": "Devise",
+        "it": "Valuta"
       },
       "values": [
         {
@@ -84,7 +109,12 @@
         "en": "Variable currency",
         "nl": "Variabele valuta",
         "de": "Variable Währung",
-        "no": "Variabel valuta"
+        "no": "Variabel valuta",
+        "sv": "Variabel för valuta",
+        "da": "Variabel for valuta",
+        "es": "Variable de moneda",
+        "fr": "Variable de devise",
+        "it": "Variabile della valuta"
       }
     }
   ]

@@ -34,7 +34,8 @@
     "decimals": "Dezimalstellen",
     "text": "formatierter Text",
     "replacementString": "Text ersetzt",
-    "all": "-Alle Variablen-"
+    "all": "-Alle Variablen-",
+    "noData": "Noch keine Daten..."
   },
   "errors": {
     "invalidVariable": "Ungültige Variable: Wähle eine Variable aus der Liste",

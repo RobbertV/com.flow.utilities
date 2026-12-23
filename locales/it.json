@@ -1,0 +1,55 @@
+{
+  "settings": {
+    "intro": "Per ogni variabile aggiunta vengono creati 8 tag: <ul><li>{variable} duration</li><li>{variable} duration in seconds</li><li>{variable} difference</li><li>{variable} currency</li><li>{variable} calculation</li><li>{variable} decimals</li><li>{variable} formatted text</li><li>{variable} replaced text</li></ul> Vengono compilati dalle diverse schede Flow e possono poi essere usati nei tuoi Flow.",
+    "variables": "Variabili",
+    "set_variable": "Crea variabile",
+    "add": "Aggiungi",
+    "clear": "Rimuovi tutto",
+    "delete-confirm": "Sei sicuro di voler eseguire questa azione?",
+    "delete-confirm-single": "Sei sicuro di voler eliminare '__var__'?",
+    "loading": "Caricamento...",
+    "saved": "Salvato",
+    "removed": "Rimosso",
+    "cleared": "Cancellato e salvato",
+    "errors": {
+      "empty": "Nome variabile vuoto",
+      "duplicate": "Il nome della variabile esiste già"
+    }
+  },
+  "helpers": {
+    "locale": "it-IT",
+    "day": "giorno",
+    "days": "giorni",
+    "hour": "ora",
+    "hours": "ore",
+    "minute": "minuto",
+    "minutes": "minuti",
+    "second": "secondo",
+    "seconds": "secondi",
+    "comparison": "difference",
+    "duration": "duration",
+    "durationInSeconds": "duration in seconds",
+    "currency": "currency",
+    "calculation": "calculation",
+    "decimals": "decimals",
+    "text": "formatted text",
+    "replacementString": "replaced text",
+    "all": "-All variables-",
+    "noData": "Ancora nessun dato..."
+  },
+  "errors": {
+    "invalidVariable": "Variabile non valida: seleziona una variabile dall'elenco",
+    "invalidNumber": "Input non valido per __label__: è previsto un numero",
+    "notFinite": "Il risultato del calcolo non è un numero valido (ad esempio divisione per zero)",
+    "invalidText": "Input non valido: è previsto del testo",
+    "emptySearch": "Il testo da cercare non può essere vuoto",
+    "noStart": "Nulla è stato avviato per __variable__: esegui prima la scheda di avvio",
+    "invalidSettings": "Impostazioni non valide: è previsto un oggetto",
+    "labels": {
+      "value": "valore",
+      "number": "numero",
+      "firstNumber": "primo numero",
+      "secondNumber": "secondo numero"
+    }
+  }
+}

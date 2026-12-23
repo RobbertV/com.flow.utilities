@@ -34,7 +34,8 @@
     "decimals": "desimaler",
     "text": "formatert tekst",
     "replacementString": "erstattet tekst",
-    "all": "-Alle varabler-"
+    "all": "-Alle varabler-",
+    "noData": "Ingen data ennå..."
   },
   "errors": {
     "invalidVariable": "Ugyldig variabel: velg en variabel fra listen",

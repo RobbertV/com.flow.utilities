@@ -4,19 +4,34 @@
     "en": "Start duration for variable",
     "nl": "Start looptijd voor variabele",
     "de": "Laufzeit für Variable starten",
-    "no": "Start varighet for variabel"
+    "no": "Start varighet for variabel",
+    "sv": "Starta varaktighet för variabel",
+    "da": "Start varighed for variabel",
+    "es": "Iniciar duración para variable",
+    "fr": "Démarrer la durée pour une variable",
+    "it": "Avvia durata per variabile"
   },
   "titleFormatted": {
     "en": "Start duration for [[variable]]",
     "nl": "Start looptijdmeting voor [[variable]]",
     "de": "Laufzeit für [[variable]] starten",
-    "no": "Start varighet for [[variable]]"
+    "no": "Start varighet for [[variable]]",
+    "sv": "Starta varaktighet för [[variable]]",
+    "da": "Start varighed for [[variable]]",
+    "es": "Iniciar duración para [[variable]]",
+    "fr": "Démarrer la durée pour [[variable]]",
+    "it": "Avvia durata per [[variable]]"
   },
   "hint": {
     "en": "Set the start value for the duration comparison in the end card.",
     "nl": "Zet de begintijd van de looptijd, voor de vergelijking in de eindkaart.",
     "de": "Speichere den Startwert für den Laufzeitvergleich in der Endwertkarte.",
-    "no": "Sett startverdi for varighet sammenligning i endekortet."
+    "no": "Sett startverdi for varighet sammenligning i endekortet.",
+    "sv": "Sätter startvärdet för varaktighetsjämförelsen i slutkortet.",
+    "da": "Sætter startværdien for varighedssammenligningen i slutkortet.",
+    "es": "Establece el valor inicial para la comparación de duración en la tarjeta final.",
+    "fr": "Définit la valeur de départ pour la comparaison de durée dans la carte de fin.",
+    "it": "Imposta il valore iniziale per il confronto della durata nella scheda finale."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Variable",
         "nl": "Variabele",
         "de": "Variable",
-        "no": "Variabel"
+        "no": "Variabel",
+        "sv": "Variabel",
+        "da": "Variabel",
+        "es": "Variable",
+        "fr": "Variable",
+        "it": "Variabile"
       }
     }
   ]

@@ -4,19 +4,34 @@
     "en": "Replace string content",
     "nl": "Vervang tekst",
     "de": "Text ersetzen",
-    "no": "Erstatt strenginnhold"
+    "no": "Erstatt strenginnhold",
+    "sv": "Ersätt textinnehåll",
+    "da": "Erstat tekstindhold",
+    "es": "Reemplazar contenido de texto",
+    "fr": "Remplacer le contenu du texte",
+    "it": "Sostituisci contenuto del testo"
   },
   "titleFormatted": {
     "en": "Set [[variable]] to [[inputString]] with [[stringContains]] replaced by [[replacementString]]",
     "nl": "Zet [[variable]] naar [[inputString]] met [[stringContains]] vervangen door [[replacementString]]",
     "de": "[[variable]] auf [[inputString]] setzen, mit [[stringContains]] ersetzt durch [[replacementString]]",
-    "no": "Sett [[variable]] til [[inputString]] med [[stringContains]] erstattet av [[replacementString]]"
+    "no": "Sett [[variable]] til [[inputString]] med [[stringContains]] erstattet av [[replacementString]]",
+    "sv": "Sätt [[variable]] till [[inputString]] med [[stringContains]] ersatt med [[replacementString]]",
+    "da": "Sæt [[variable]] til [[inputString]] med [[stringContains]] erstattet af [[replacementString]]",
+    "es": "Establecer [[variable]] en [[inputString]] con [[stringContains]] reemplazado por [[replacementString]]",
+    "fr": "Définir [[variable]] sur [[inputString]] en remplaçant [[stringContains]] par [[replacementString]]",
+    "it": "Imposta [[variable]] su [[inputString]] sostituendo [[stringContains]] con [[replacementString]]"
   },
   "hint": {
     "en": "Replace string content and store the result in \"{variable} replaced text\".",
     "nl": "Vervang tekst en sla het resultaat op in \"{variable} vervangen tekst\".",
     "de": "Ersetze Text und speichere das Ergebnis in \"{variable} Text ersetzt\".",
-    "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstattet tekst\"."
+    "no": "Erstatt strenginnhold. Utfallet blir lagret i \"{variable} erstattet tekst\".",
+    "sv": "Ersätter textinnehåll och sparar resultatet i \"{variable} ersatt text\".",
+    "da": "Erstatter tekstindhold og gemmer resultatet i \"{variable} erstattet tekst\".",
+    "es": "Reemplaza contenido de texto y guarda el resultado en \"{variable} replaced text\".",
+    "fr": "Remplace le contenu du texte et enregistre le résultat dans \"{variable} replaced text\".",
+    "it": "Sostituisce il contenuto del testo e salva il risultato in \"{variable} replaced text\"."
   },
   "args": [
     {
@@ -26,7 +41,12 @@
         "en": "Search text",
         "nl": "Zoektekst",
         "de": "Suchtext",
-        "no": "Søk etter tekst"
+        "no": "Søk etter tekst",
+        "sv": "Söktext",
+        "da": "Søgetekst",
+        "es": "Texto a buscar",
+        "fr": "Texte à rechercher",
+        "it": "Testo da cercare"
       }
     },
     {
@@ -36,7 +56,12 @@
         "en": "Sentence",
         "nl": "Zin",
         "de": "Satz",
-        "no": "Setning"
+        "no": "Setning",
+        "sv": "Mening",
+        "da": "Sætning",
+        "es": "Frase",
+        "fr": "Phrase",
+        "it": "Frase"
       }
     },
     {
@@ -46,7 +71,12 @@
         "en": "Replacement text",
         "nl": "Vervangende tekst",
         "de": "Ersatztext",
-        "no": "Erstatningstekst"
+        "no": "Erstatningstekst",
+        "sv": "Ersättningstext",
+        "da": "Erstatningstekst",
+        "es": "Texto de reemplazo",
+        "fr": "Texte de remplacement",
+        "it": "Testo sostitutivo"
       }
     },
     {
@@ -56,7 +86,12 @@
         "en": "Variable replaced text",
         "nl": "Variabele vervangen tekst",
         "de": "Variable Text ersetzt",
-        "no": "Variabel erstattet tekst"
+        "no": "Variabel erstattet tekst",
+        "sv": "Variabel för ersatt text",
+        "da": "Variabel for erstattet tekst",
+        "es": "Variable de texto reemplazado",
+        "fr": "Variable de texte remplacé",
+        "it": "Variabile del testo sostituito"
       }
     }
   ]

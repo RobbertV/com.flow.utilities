@@ -1,0 +1,55 @@
+{
+  "settings": {
+    "intro": "Por cada variable añadida se crean 8 etiquetas: <ul><li>{variable} duration</li><li>{variable} duration in seconds</li><li>{variable} difference</li><li>{variable} currency</li><li>{variable} calculation</li><li>{variable} decimals</li><li>{variable} formatted text</li><li>{variable} replaced text</li></ul> Las distintas tarjetas de Flow las rellenan y después se pueden usar en tus Flows.",
+    "variables": "Variables",
+    "set_variable": "Crear variable",
+    "add": "Añadir",
+    "clear": "Eliminar todo",
+    "delete-confirm": "¿Seguro que quieres realizar esta acción?",
+    "delete-confirm-single": "¿Seguro que quieres eliminar '__var__'?",
+    "loading": "Cargando...",
+    "saved": "Guardado",
+    "removed": "Eliminado",
+    "cleared": "Borrado y guardado",
+    "errors": {
+      "empty": "Nombre de variable vacío",
+      "duplicate": "El nombre de variable ya existe"
+    }
+  },
+  "helpers": {
+    "locale": "es-ES",
+    "day": "día",
+    "days": "días",
+    "hour": "hora",
+    "hours": "horas",
+    "minute": "minuto",
+    "minutes": "minutos",
+    "second": "segundo",
+    "seconds": "segundos",
+    "comparison": "difference",
+    "duration": "duration",
+    "durationInSeconds": "duration in seconds",
+    "currency": "currency",
+    "calculation": "calculation",
+    "decimals": "decimals",
+    "text": "formatted text",
+    "replacementString": "replaced text",
+    "all": "-All variables-",
+    "noData": "Aún no hay datos..."
+  },
+  "errors": {
+    "invalidVariable": "Variable no válida: selecciona una variable de la lista",
+    "invalidNumber": "Entrada no válida para __label__: se esperaba un número",
+    "notFinite": "El resultado del cálculo no es un número válido (por ejemplo, división entre cero)",
+    "invalidText": "Entrada no válida: se esperaba texto",
+    "emptySearch": "El texto a buscar no puede estar vacío",
+    "noStart": "No se ha iniciado nada para __variable__: ejecuta primero la tarjeta de inicio",
+    "invalidSettings": "Ajustes no válidos: se esperaba un objeto",
+    "labels": {
+      "value": "valor",
+      "number": "número",
+      "firstNumber": "primer número",
+      "secondNumber": "segundo número"
+    }
+  }
+}

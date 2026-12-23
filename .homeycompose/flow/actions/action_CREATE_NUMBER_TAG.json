@@ -4,13 +4,23 @@
     "en": "Convert number to numeric flow tag with decimals",
     "nl": "Converteer getal naar numerieke flow tag met decimalen",
     "de": "Zahl in numerischen Flow-Tag mit Dezimalstellen umrechnen",
-    "no": "Konverter nummer til nummer flow tag med desimaler"
+    "no": "Konverter nummer til nummer flow tag med desimaler",
+    "sv": "Konvertera tal till numerisk Flow-tagg med decimaler",
+    "da": "Konverter tal til numerisk Flow-tag med decimaler",
+    "es": "Convertir número en etiqueta de Flow numérica con decimales",
+    "fr": "Convertir un nombre en tag de Flow numérique avec décimales",
+    "it": "Converti numero in tag Flow numerico con decimali"
   },
   "titleFormatted": {
     "en": "Convert [[numberInput]] to number flow tag with [[decimals]] decimals",
     "nl": "Converteer [[numberInput]] naar numerieke flow tag met [[decimals]] decimalen",
     "de": "Konvertiere [[numberInput]] in einen numerischen Flow-Tag mit [[decimals]] Dezimalstellen",
-    "no": "Konverter [[numberInput]] til nummer flow tag med [[decimals]] desimaler"
+    "no": "Konverter [[numberInput]] til nummer flow tag med [[decimals]] desimaler",
+    "sv": "Konvertera [[numberInput]] till numerisk Flow-tagg med [[decimals]] decimaler",
+    "da": "Konverter [[numberInput]] til numerisk Flow-tag med [[decimals]] decimaler",
+    "es": "Convertir [[numberInput]] en etiqueta de Flow numérica con [[decimals]] decimales",
+    "fr": "Convertir [[numberInput]] en tag de Flow numérique avec [[decimals]] décimales",
+    "it": "Converti [[numberInput]] in tag Flow numerico con [[decimals]] decimali"
   },
   "args": [
     {
@@ -20,7 +30,12 @@
         "en": "Number",
         "nl": "Getal",
         "de": "Zahl",
-        "no": "Nummer"
+        "no": "Nummer",
+        "sv": "Tal",
+        "da": "Tal",
+        "es": "Número",
+        "fr": "Nombre",
+        "it": "Numero"
       }
     },
     {
@@ -31,7 +46,12 @@
         "en": "Decimals (optional)",
         "nl": "Decimalen (optioneel)",
         "de": "Dezimalstellen (optional)",
-        "no": "Desimaler (valgfritt)"
+        "no": "Desimaler (valgfritt)",
+        "sv": "Decimaler (valfritt)",
+        "da": "Decimaler (valgfrit)",
+        "es": "Decimales (opcional)",
+        "fr": "Décimales (facultatif)",
+        "it": "Decimali (facoltativo)"
       }
     }
   ],
@@ -42,7 +62,12 @@
         "en": "Number flow value",
         "nl": "Numerieke flowwaarde",
         "de": "Numerischer Flow-Wert",
-        "no": "Nummer flow verdi"
+        "no": "Nummer flow verdi",
+        "sv": "Numeriskt Flow-värde",
+        "da": "Numerisk Flow-værdi",
+        "es": "Valor numérico de Flow",
+        "fr": "Valeur numérique de Flow",
+        "it": "Valore numerico Flow"
       },
       "type": "number",
       "example": "0"
